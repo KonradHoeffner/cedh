@@ -720,7 +720,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 16,
-    "rank": 220,
+    "rank": 219,
     "superrank": 236,
     "identity_rank": 24
   },
@@ -2030,7 +2030,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 22,
-    "rank": 221,
+    "rank": 220,
     "superrank": 200,
     "identity_rank": 25
   },
@@ -2866,7 +2866,7 @@ const cards =
       "Instant"
     ],
     "supercent": 13,
-    "rank": 240,
+    "rank": 239,
     "superrank": 275,
     "identity_rank": 59
   },
@@ -4995,7 +4995,7 @@ const cards =
       "Land"
     ],
     "supercent": 10,
-    "rank": 217,
+    "rank": 216,
     "superrank": 311,
     "identity_rank": 45
   },
@@ -5480,7 +5480,7 @@ const cards =
       "Creature"
     ],
     "supercent": 16,
-    "rank": 222,
+    "rank": 221,
     "superrank": 240,
     "identity_rank": 25
   },
@@ -5791,7 +5791,7 @@ const cards =
     ],
     "supercent": 66,
     "rank": 88,
-    "superrank": 71,
+    "superrank": 72,
     "identity_rank": 5
   },
   "Delightful Discovery": {
@@ -5839,7 +5839,7 @@ const cards =
       "Creature"
     ],
     "supercent": 18,
-    "rank": 228,
+    "rank": 227,
     "superrank": 223,
     "identity_rank": 16
   },
@@ -7782,7 +7782,7 @@ const cards =
       "Creature"
     ],
     "supercent": 20,
-    "rank": 237,
+    "rank": 236,
     "superrank": 213,
     "identity_rank": 28
   },
@@ -8045,7 +8045,7 @@ const cards =
       "Creature"
     ],
     "supercent": 35,
-    "rank": 238,
+    "rank": 237,
     "superrank": 143,
     "identity_rank": 4
   },
@@ -8427,7 +8427,7 @@ const cards =
       "Land"
     ],
     "supercent": 28,
-    "rank": 231,
+    "rank": 230,
     "superrank": 171,
     "identity_rank": 5
   },
@@ -9181,7 +9181,7 @@ const cards =
       "Instant"
     ],
     "supercent": 20,
-    "rank": 235,
+    "rank": 234,
     "superrank": 211,
     "identity_rank": 26
   },
@@ -9464,7 +9464,7 @@ const cards =
     ],
     "supercent": 72,
     "rank": 67,
-    "superrank": 60,
+    "superrank": 59,
     "identity_rank": 4
   },
   "Gavony Township": {
@@ -10165,7 +10165,7 @@ const cards =
       "Land"
     ],
     "supercent": 28,
-    "rank": 224,
+    "rank": 223,
     "superrank": 169,
     "identity_rank": 3
   },
@@ -10359,7 +10359,7 @@ const cards =
     ],
     "supercent": 75,
     "rank": 65,
-    "superrank": 58,
+    "superrank": 57,
     "identity_rank": 5
   },
   "Grapeshot": {
@@ -10713,7 +10713,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 15,
-    "rank": 232,
+    "rank": 231,
     "superrank": 250,
     "identity_rank": 28
   },
@@ -11861,14 +11861,14 @@ const cards =
     "power": "0",
     "toughness": "1",
     "name": "Ignoble Hierarch",
-    "count": 11,
-    "percent": 10,
+    "count": 10,
+    "percent": 9,
     "types": [
       "Creature"
     ],
-    "supercent": 78,
-    "rank": 216,
-    "superrank": 54,
+    "supercent": 71,
+    "rank": 243,
+    "superrank": 62,
     "identity_rank": 1
   },
   "Imp's Mischief": {
@@ -12447,7 +12447,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 9,
-    "rank": 223,
+    "rank": 222,
     "superrank": 330,
     "identity_rank": 47
   },
@@ -14524,7 +14524,7 @@ const cards =
       "Instant"
     ],
     "supercent": 13,
-    "rank": 225,
+    "rank": 224,
     "superrank": 268,
     "identity_rank": 57
   },
@@ -15726,7 +15726,7 @@ const cards =
       "Land"
     ],
     "supercent": 32,
-    "rank": 233,
+    "rank": 232,
     "superrank": 153,
     "identity_rank": 4
   },
@@ -15985,7 +15985,7 @@ const cards =
     ],
     "supercent": 71,
     "rank": 42,
-    "superrank": 61,
+    "superrank": 60,
     "identity_rank": 12
   },
   "Naban, Dean of Iteration": {
@@ -18328,7 +18328,7 @@ const cards =
       "Instant"
     ],
     "supercent": 13,
-    "rank": 241,
+    "rank": 240,
     "superrank": 276,
     "identity_rank": 60
   },
@@ -18996,7 +18996,7 @@ const cards =
     ],
     "supercent": 76,
     "rank": 64,
-    "superrank": 57,
+    "superrank": 56,
     "identity_rank": 3
   },
   "Rain of Filth": {
@@ -19951,7 +19951,7 @@ const cards =
     ],
     "supercent": 67,
     "rank": 73,
-    "superrank": 69,
+    "superrank": 70,
     "identity_rank": 5
   },
   "Riverpyre Verge": {
@@ -20300,7 +20300,7 @@ const cards =
       "Instant"
     ],
     "supercent": 15,
-    "rank": 229,
+    "rank": 228,
     "superrank": 248,
     "identity_rank": 27
   },
@@ -20689,7 +20689,7 @@ const cards =
       "Instant"
     ],
     "supercent": 15,
-    "rank": 234,
+    "rank": 233,
     "superrank": 251,
     "identity_rank": 29
   },
@@ -21231,7 +21231,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 10,
-    "rank": 218,
+    "rank": 217,
     "superrank": 312,
     "identity_rank": 46
   },
@@ -22957,7 +22957,7 @@ const cards =
       "Instant"
     ],
     "supercent": 13,
-    "rank": 243,
+    "rank": 242,
     "superrank": 279,
     "identity_rank": 61
   },
@@ -23748,7 +23748,7 @@ const cards =
       "Instant"
     ],
     "supercent": 13,
-    "rank": 226,
+    "rank": 225,
     "superrank": 270,
     "identity_rank": 58
   },
@@ -24176,7 +24176,7 @@ const cards =
     ],
     "supercent": 71,
     "rank": 71,
-    "superrank": 62,
+    "superrank": 61,
     "identity_rank": 6
   },
   "Sylvan Library": {
@@ -24223,7 +24223,7 @@ const cards =
       "Creature"
     ],
     "supercent": 20,
-    "rank": 236,
+    "rank": 235,
     "superrank": 212,
     "identity_rank": 27
   },
@@ -24315,7 +24315,7 @@ const cards =
     ],
     "supercent": 76,
     "rank": 46,
-    "superrank": 56,
+    "superrank": 55,
     "identity_rank": 6
   },
   "Takenuma, Abandoned Mire": {
@@ -24839,7 +24839,7 @@ const cards =
       "Land"
     ],
     "supercent": 35,
-    "rank": 239,
+    "rank": 238,
     "superrank": 144,
     "identity_rank": 5
   },
@@ -25119,15 +25119,15 @@ const cards =
     "type_line": "Legendary Artifact",
     "color_identity": [],
     "name": "The One Ring",
-    "count": 71,
-    "percent": 66,
+    "count": 72,
+    "percent": 67,
     "types": [
       "Legendary",
       "Artifact"
     ],
-    "supercent": 66,
+    "supercent": 67,
     "rank": 24,
-    "superrank": 72,
+    "superrank": 69,
     "identity_rank": 19
   },
   "The Sibsig Ceremony": {
@@ -25845,7 +25845,7 @@ const cards =
       "Creature"
     ],
     "supercent": 47,
-    "rank": 230,
+    "rank": 229,
     "superrank": 116,
     "identity_rank": 2
   },
@@ -26097,7 +26097,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 15,
-    "rank": 227,
+    "rank": 226,
     "superrank": 243,
     "identity_rank": 26
   },
@@ -26146,7 +26146,7 @@ const cards =
       "Land"
     ],
     "supercent": 31,
-    "rank": 219,
+    "rank": 218,
     "superrank": 158,
     "identity_rank": 4
   },
@@ -26762,7 +26762,7 @@ const cards =
     ],
     "supercent": 67,
     "rank": 74,
-    "superrank": 70,
+    "superrank": 71,
     "identity_rank": 6
   },
   "Undying Malice": {
@@ -27505,7 +27505,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 9,
-    "rank": 242,
+    "rank": 241,
     "superrank": 347,
     "identity_rank": 48
   },
@@ -28264,7 +28264,7 @@ const cards =
     ],
     "supercent": 73,
     "rank": 82,
-    "superrank": 59,
+    "superrank": 58,
     "identity_rank": 2
   },
   "Wax // Wane": {
@@ -28831,7 +28831,7 @@ const cards =
     ],
     "supercent": 77,
     "rank": 75,
-    "superrank": 55,
+    "superrank": 54,
     "identity_rank": 4
   },
   "Xorn": {
