@@ -22,8 +22,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1084,
-    "superrank": 1086,
+    "rank": 1083,
+    "superrank": 1085,
     "identity_rank": 100
   },
   "Abrade": {
@@ -46,7 +46,7 @@ const cards =
     ],
     "supercent": 12,
     "rank": 297,
-    "superrank": 288,
+    "superrank": 289,
     "identity_rank": 24
   },
   "Abrupt Decay": {
@@ -90,7 +90,7 @@ const cards =
       "Land"
     ],
     "supercent": 1,
-    "rank": 624,
+    "rank": 623,
     "superrank": 905,
     "identity_rank": 129
   },
@@ -138,8 +138,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 1135,
-    "superrank": 1110,
+    "rank": 1134,
+    "superrank": 1109,
     "identity_rank": 198
   },
   "Activated Sleeper": {
@@ -163,8 +163,8 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 637,
-    "superrank": 621,
+    "rank": 636,
+    "superrank": 620,
     "identity_rank": 87
   },
   "Ad Nauseam": {
@@ -208,7 +208,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 520,
+    "rank": 521,
     "superrank": 798,
     "identity_rank": 97
   },
@@ -230,7 +230,7 @@ const cards =
       "Land"
     ],
     "supercent": 15,
-    "rank": 322,
+    "rank": 323,
     "superrank": 254,
     "identity_rank": 7
   },
@@ -251,7 +251,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 3,
-    "rank": 613,
+    "rank": 612,
     "superrank": 725,
     "identity_rank": 115
   },
@@ -270,8 +270,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1018,
-    "superrank": 1231,
+    "rank": 1017,
+    "superrank": 1230,
     "identity_rank": 187
   },
   "Aetherflux Reservoir": {
@@ -289,8 +289,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1056,
-    "superrank": 1237,
+    "rank": 1055,
+    "superrank": 1236,
     "identity_rank": 192
   },
   "Aftermath Analyst": {
@@ -314,8 +314,8 @@ const cards =
       "Creature"
     ],
     "supercent": 4,
-    "rank": 649,
-    "superrank": 563,
+    "rank": 648,
+    "superrank": 562,
     "identity_rank": 57
   },
   "Agadeem's Awakening": {
@@ -335,9 +335,9 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1246,
-    "superrank": 1207,
-    "identity_rank": 174
+    "rank": 1245,
+    "superrank": 1206,
+    "identity_rank": 173
   },
   "Agatha of the Vile Cauldron": {
     "img": "https://cards.scryfall.io/large/front/d/6/d6c48f07-63b7-4a60-8da6-ce77405abf1e.jpg?1783915073",
@@ -363,8 +363,8 @@ const cards =
       "Creature"
     ],
     "supercent": 4,
-    "rank": 1133,
-    "superrank": 601,
+    "rank": 1132,
+    "superrank": 600,
     "identity_rank": 16
   },
   "Agatha's Soul Cauldron": {
@@ -406,8 +406,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 947,
-    "superrank": 995,
+    "rank": 946,
+    "superrank": 994,
     "identity_rank": 159
   },
   "Alexios, Deimos of Kosmos": {
@@ -457,7 +457,7 @@ const cards =
       "Creature"
     ],
     "supercent": 6,
-    "rank": 609,
+    "rank": 608,
     "superrank": 474,
     "identity_rank": 53
   },
@@ -483,8 +483,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1214,
-    "superrank": 1154,
+    "rank": 1213,
+    "superrank": 1153,
     "identity_rank": 113
   },
   "Altar of Dementia": {
@@ -502,7 +502,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 2,
-    "rank": 473,
+    "rank": 474,
     "superrank": 754,
     "identity_rank": 84
   },
@@ -522,7 +522,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 890,
-    "superrank": 1204,
+    "superrank": 1203,
     "identity_rank": 176
   },
   "Altar of the Wretched": {
@@ -542,9 +542,9 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1233,
-    "superrank": 1170,
-    "identity_rank": 173
+    "rank": 1232,
+    "superrank": 1169,
+    "identity_rank": 172
   },
   "Aminatou, the Fateshifter": {
     "img": "https://cards.scryfall.io/large/front/c/5/c562ff50-f74b-4311-972a-ba62366411d5.jpg?1783934351",
@@ -571,7 +571,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 586,
-    "superrank": 330,
+    "superrank": 332,
     "identity_rank": 1
   },
   "Amphibian Downpour": {
@@ -613,7 +613,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 853,
-    "superrank": 1182,
+    "superrank": 1181,
     "identity_rank": 156
   },
   "An Offer You Can't Refuse": {
@@ -658,8 +658,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 1011,
-    "superrank": 1043,
+    "rank": 1010,
+    "superrank": 1042,
     "identity_rank": 166
   },
   "Ancient Tomb": {
@@ -725,8 +725,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1208,
-    "superrank": 1144,
+    "rank": 1207,
+    "superrank": 1143,
     "identity_rank": 176
   },
   "Animate Dead": {
@@ -748,7 +748,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 16,
-    "rank": 219,
+    "rank": 220,
     "superrank": 237,
     "identity_rank": 24
   },
@@ -773,8 +773,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1191,
-    "superrank": 1140,
+    "rank": 1190,
+    "superrank": 1139,
     "identity_rank": 172
   },
   "Aphetto Alchemist": {
@@ -823,7 +823,7 @@ const cards =
       "Creature"
     ],
     "supercent": 6,
-    "rank": 517,
+    "rank": 518,
     "superrank": 450,
     "identity_rank": 51
   },
@@ -866,7 +866,7 @@ const cards =
     ],
     "supercent": 8,
     "rank": 405,
-    "superrank": 366,
+    "superrank": 367,
     "identity_rank": 43
   },
   "Archivist of Oghma": {
@@ -967,7 +967,7 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 982,
+    "rank": 981,
     "superrank": 682,
     "identity_rank": 21
   },
@@ -1032,8 +1032,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1192,
-    "superrank": 1249,
+    "rank": 1191,
+    "superrank": 1248,
     "identity_rank": 203
   },
   "Arid Archway": {
@@ -1052,7 +1052,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 854,
-    "superrank": 1183,
+    "superrank": 1182,
     "identity_rank": 157
   },
   "Arid Mesa": {
@@ -1093,8 +1093,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 966,
-    "superrank": 1005,
+    "rank": 965,
+    "superrank": 1004,
     "identity_rank": 165
   },
   "Artist's Talent": {
@@ -1116,8 +1116,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 5,
-    "rank": 508,
-    "superrank": 502,
+    "rank": 509,
+    "superrank": 503,
     "identity_rank": 62
   },
   "Ashaya, Soul of the Wild": {
@@ -1168,8 +1168,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1160,
-    "superrank": 1122,
+    "rank": 1159,
+    "superrank": 1121,
     "identity_rank": 162
   },
   "Ashnod's Altar": {
@@ -1187,7 +1187,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 2,
-    "rank": 511,
+    "rank": 512,
     "superrank": 791,
     "identity_rank": 95
   },
@@ -1263,7 +1263,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 3,
-    "rank": 1098,
+    "rank": 1097,
     "superrank": 718,
     "identity_rank": 25
   },
@@ -1311,8 +1311,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 1099,
-    "superrank": 1095,
+    "rank": 1098,
+    "superrank": 1094,
     "identity_rank": 103
   },
   "Auriok Salvagers": {
@@ -1359,8 +1359,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 983,
-    "superrank": 1014,
+    "rank": 982,
+    "superrank": 1013,
     "identity_rank": 94
   },
   "Autumn's Veil": {
@@ -1383,7 +1383,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 769,
-    "superrank": 602,
+    "superrank": 601,
     "identity_rank": 73
   },
   "Avacyn's Pilgrim": {
@@ -1408,7 +1408,7 @@ const cards =
       "Creature"
     ],
     "supercent": 42,
-    "rank": 207,
+    "rank": 208,
     "superrank": 125,
     "identity_rank": 3
   },
@@ -1433,8 +1433,8 @@ const cards =
       "Creature"
     ],
     "supercent": 11,
-    "rank": 335,
-    "superrank": 306,
+    "rank": 336,
+    "superrank": 307,
     "identity_rank": 25
   },
   "Aven Mindcensor": {
@@ -1459,7 +1459,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 315,
-    "superrank": 299,
+    "superrank": 300,
     "identity_rank": 23
   },
   "Axgard Cavalry": {
@@ -1483,9 +1483,9 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 691,
-    "superrank": 664,
-    "identity_rank": 110
+    "rank": 690,
+    "superrank": 663,
+    "identity_rank": 109
   },
   "Azorius Chancery": {
     "img": "https://cards.scryfall.io/large/front/d/7/d70df0a7-8a09-4715-9a31-8016511c3feb.jpg?1783919652",
@@ -1527,7 +1527,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 15,
-    "rank": 324,
+    "rank": 325,
     "superrank": 257,
     "identity_rank": 8
   },
@@ -1550,8 +1550,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 1136,
-    "superrank": 1111,
+    "rank": 1135,
+    "superrank": 1110,
     "identity_rank": 199
   },
   "Badlands": {
@@ -1664,7 +1664,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 521,
+    "rank": 522,
     "superrank": 799,
     "identity_rank": 98
   },
@@ -1689,9 +1689,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1116,
-    "superrank": 1099,
-    "identity_rank": 163
+    "rank": 1115,
+    "superrank": 1098,
+    "identity_rank": 162
   },
   "Bartolom\u00e9 del Presidio": {
     "img": "https://cards.scryfall.io/large/front/f/8/f82bb486-7009-4b53-973f-477fc13ad7e7.jpg?1783913707",
@@ -1759,7 +1759,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1117,
+    "rank": 1116,
     "superrank": 877,
     "identity_rank": 123
   },
@@ -1782,7 +1782,7 @@ const cards =
     ],
     "supercent": 3,
     "rank": 423,
-    "superrank": 659,
+    "superrank": 658,
     "identity_rank": 76
   },
   "Battlefield Forge": {
@@ -1826,7 +1826,7 @@ const cards =
     ],
     "supercent": 96,
     "rank": 89,
-    "superrank": 13,
+    "superrank": 12,
     "identity_rank": 1
   },
   "Bazaar of Baghdad": {
@@ -1844,7 +1844,7 @@ const cards =
       "Land"
     ],
     "supercent": 2,
-    "rank": 495,
+    "rank": 496,
     "superrank": 770,
     "identity_rank": 88
   },
@@ -1869,8 +1869,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1209,
-    "superrank": 1145,
+    "rank": 1208,
+    "superrank": 1144,
     "identity_rank": 110
   },
   "Beseech the Mirror": {
@@ -1886,13 +1886,13 @@ const cards =
       "B"
     ],
     "name": "Beseech the Mirror",
-    "count": 29,
-    "percent": 27,
+    "count": 28,
+    "percent": 26,
     "types": [
       "Sorcery"
     ],
-    "supercent": 44,
-    "rank": 96,
+    "supercent": 43,
+    "rank": 98,
     "superrank": 120,
     "identity_rank": 15
   },
@@ -1961,9 +1961,9 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 993,
-    "superrank": 1023,
-    "identity_rank": 136
+    "rank": 992,
+    "superrank": 1022,
+    "identity_rank": 135
   },
   "Biomancer's Familiar": {
     "img": "https://cards.scryfall.io/large/front/d/3/d38c9891-36d1-4565-9c4a-1cd9dbf8c048.jpg?1783933657",
@@ -1988,8 +1988,8 @@ const cards =
       "Creature"
     ],
     "supercent": 8,
-    "rank": 518,
-    "superrank": 370,
+    "rank": 519,
+    "superrank": 371,
     "identity_rank": 11
   },
   "Biophagus": {
@@ -2013,7 +2013,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1019,
+    "rank": 1018,
     "superrank": 837,
     "identity_rank": 108
   },
@@ -2039,7 +2039,7 @@ const cards =
     ],
     "supercent": 97,
     "rank": 51,
-    "superrank": 7,
+    "superrank": 6,
     "identity_rank": 1
   },
   "Birgi, God of Storytelling": {
@@ -2058,8 +2058,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1234,
-    "superrank": 1171,
+    "rank": 1233,
+    "superrank": 1170,
     "identity_rank": 184
   },
   "Birthing Pod": {
@@ -2081,7 +2081,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 22,
-    "rank": 221,
+    "rank": 222,
     "superrank": 202,
     "identity_rank": 26
   },
@@ -2149,7 +2149,7 @@ const cards =
       "Land"
     ],
     "supercent": 3,
-    "rank": 1176,
+    "rank": 1175,
     "superrank": 734,
     "identity_rank": 15
   },
@@ -2240,7 +2240,7 @@ const cards =
       "Land"
     ],
     "supercent": 6,
-    "rank": 681,
+    "rank": 680,
     "superrank": 445,
     "identity_rank": 12
   },
@@ -2262,8 +2262,8 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1247,
-    "superrank": 1208,
+    "rank": 1246,
+    "superrank": 1207,
     "identity_rank": 18
   },
   "Blind Obedience": {
@@ -2285,7 +2285,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 20,
-    "rank": 210,
+    "rank": 211,
     "superrank": 209,
     "identity_rank": 15
   },
@@ -2425,7 +2425,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 296,
-    "superrank": 322,
+    "superrank": 324,
     "identity_rank": 37
   },
   "Blood Vassal": {
@@ -2449,9 +2449,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 926,
-    "superrank": 975,
-    "identity_rank": 124
+    "rank": 925,
+    "superrank": 974,
+    "identity_rank": 123
   },
   "Bloodchief Ascension": {
     "img": "https://cards.scryfall.io/large/front/a/a/aa213dbb-c52a-4084-92aa-d0b5d97a97d9.jpg?1783942156",
@@ -2497,8 +2497,8 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 522,
-    "superrank": 509,
+    "rank": 523,
+    "superrank": 510,
     "identity_rank": 66
   },
   "Bloodline Necromancer": {
@@ -2522,9 +2522,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1129,
-    "superrank": 1105,
-    "identity_rank": 166
+    "rank": 1128,
+    "superrank": 1104,
+    "identity_rank": 165
   },
   "Bloodstained Mire": {
     "img": "https://cards.scryfall.io/large/front/6/8/68c72226-6f52-4322-8b14-18737293dfa0.jpg?1783945030",
@@ -2616,8 +2616,8 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 638,
-    "superrank": 622,
+    "rank": 637,
+    "superrank": 621,
     "identity_rank": 88
   },
   "Boggart Trawler": {
@@ -2635,9 +2635,9 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1249,
-    "superrank": 1210,
-    "identity_rank": 175
+    "rank": 1248,
+    "superrank": 1209,
+    "identity_rank": 174
   },
   "Bolas's Citadel": {
     "img": "https://cards.scryfall.io/large/front/d/2/d2124603-d20e-40eb-97f0-a66323397ac2.jpg?1783933451",
@@ -2731,7 +2731,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1146,
+    "rank": 1145,
     "superrank": 888,
     "identity_rank": 128
   },
@@ -2825,8 +2825,8 @@ const cards =
       "Instant"
     ],
     "supercent": 5,
-    "rank": 523,
-    "superrank": 510,
+    "rank": 524,
+    "superrank": 511,
     "identity_rank": 67
   },
   "Bountiful Promenade": {
@@ -2848,7 +2848,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 572,
-    "superrank": 329,
+    "superrank": 331,
     "identity_rank": 11
   },
   "Bovine Intervention": {
@@ -2870,8 +2870,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1215,
-    "superrank": 1155,
+    "rank": 1214,
+    "superrank": 1154,
     "identity_rank": 114
   },
   "Braids, Arisen Nightmare": {
@@ -2920,8 +2920,8 @@ const cards =
     ],
     "supercent": 35,
     "rank": 104,
-    "superrank": 139,
-    "identity_rank": 21
+    "superrank": 140,
+    "identity_rank": 22
   },
   "Brainstorm": {
     "img": "https://cards.scryfall.io/large/front/8/d/8d42d7aa-7f53-4cfc-842a-086aab2448d1.jpg?1783947518",
@@ -2943,7 +2943,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 255,
-    "superrank": 300,
+    "superrank": 301,
     "identity_rank": 64
   },
   "Branchloft Pathway": {
@@ -2964,8 +2964,8 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1258,
-    "superrank": 1225,
+    "rank": 1257,
+    "superrank": 1224,
     "identity_rank": 28
   },
   "Brass Squire": {
@@ -2986,8 +2986,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1193,
-    "superrank": 1250,
+    "rank": 1192,
+    "superrank": 1249,
     "identity_rank": 204
   },
   "Brass's Tunnel-Grinder": {
@@ -3009,8 +3009,8 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1250,
-    "superrank": 1211,
+    "rank": 1249,
+    "superrank": 1210,
     "identity_rank": 187
   },
   "Breeding Pool": {
@@ -3059,34 +3059,9 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1100,
+    "rank": 1099,
     "superrank": 868,
     "identity_rank": 16
-  },
-  "Briarblade Adept": {
-    "img": "https://cards.scryfall.io/large/front/9/d/9d3fb5f1-baf5-4934-aac7-ffbaa85b2428.jpg?1783928844",
-    "date": "2020-11-20",
-    "colors": [
-      "B"
-    ],
-    "mana_cost": "{4}{B}",
-    "cmc": 5,
-    "type_line": "Creature \u2014 Elf Assassin",
-    "color_identity": [
-      "B"
-    ],
-    "power": "3",
-    "toughness": "4",
-    "name": "Briarblade Adept",
-    "count": 1,
-    "percent": 0,
-    "types": [
-      "Creature"
-    ],
-    "supercent": 1,
-    "rank": 920,
-    "superrank": 970,
-    "identity_rank": 119
   },
   "Bribery": {
     "img": "https://cards.scryfall.io/large/front/d/f/dfc0ea8a-62f6-49e8-8eec-9748870bc596.jpg?1783945970",
@@ -3128,8 +3103,8 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1262,
-    "superrank": 1241,
+    "rank": 1261,
+    "superrank": 1240,
     "identity_rank": 143
   },
   "Brightglass Gearhulk": {
@@ -3156,8 +3131,8 @@ const cards =
       "Creature"
     ],
     "supercent": 10,
-    "rank": 485,
-    "superrank": 316,
+    "rank": 486,
+    "superrank": 318,
     "identity_rank": 8
   },
   "Bring to Light": {
@@ -3181,7 +3156,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 2,
-    "rank": 964,
+    "rank": 963,
     "superrank": 824,
     "identity_rank": 13
   },
@@ -3203,7 +3178,7 @@ const cards =
       "Land"
     ],
     "supercent": 3,
-    "rank": 967,
+    "rank": 966,
     "superrank": 669,
     "identity_rank": 16
   },
@@ -3269,7 +3244,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 858,
-    "superrank": 1184,
+    "superrank": 1183,
     "identity_rank": 158
   },
   "Burner Rocket": {
@@ -3293,8 +3268,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 1,
-    "rank": 939,
-    "superrank": 988,
+    "rank": 938,
+    "superrank": 987,
     "identity_rank": 153
   },
   "Burnt Offering": {
@@ -3384,8 +3359,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 3,
-    "rank": 639,
-    "superrank": 623,
+    "rank": 638,
+    "superrank": 622,
     "identity_rank": 89
   },
   "Calix, Guided by Fate": {
@@ -3413,7 +3388,7 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 968,
+    "rank": 967,
     "superrank": 670,
     "identity_rank": 17
   },
@@ -3432,8 +3407,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1050,
-    "superrank": 1235,
+    "rank": 1049,
+    "superrank": 1234,
     "identity_rank": 191
   },
   "Carnival of Souls": {
@@ -3455,9 +3430,9 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 921,
-    "superrank": 971,
-    "identity_rank": 120
+    "rank": 920,
+    "superrank": 970,
+    "identity_rank": 119
   },
   "Carpet of Flowers": {
     "img": "https://cards.scryfall.io/large/front/9/3/93abb48a-85f2-432d-8602-0a1d17fbb409.jpg?1783946318",
@@ -3478,7 +3453,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 56,
-    "rank": 106,
+    "rank": 107,
     "superrank": 91,
     "identity_rank": 8
   },
@@ -3504,7 +3479,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 314,
-    "superrank": 341,
+    "superrank": 342,
     "identity_rank": 41
   },
   "Castle Garenbrig": {
@@ -3594,7 +3569,7 @@ const cards =
     ],
     "supercent": 34,
     "rank": 73,
-    "superrank": 145,
+    "superrank": 146,
     "identity_rank": 30
   },
   "Centaur Garden": {
@@ -3614,7 +3589,7 @@ const cards =
       "Land"
     ],
     "supercent": 6,
-    "rank": 610,
+    "rank": 609,
     "superrank": 475,
     "identity_rank": 54
   },
@@ -3636,7 +3611,7 @@ const cards =
     ],
     "supercent": 17,
     "rank": 197,
-    "superrank": 231,
+    "superrank": 232,
     "identity_rank": 50
   },
   "Cerulean Wisps": {
@@ -3681,8 +3656,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 1194,
-    "superrank": 1141,
+    "rank": 1193,
+    "superrank": 1140,
     "identity_rank": 173
   },
   "Chain Stasis": {
@@ -3704,8 +3679,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1085,
-    "superrank": 1087,
+    "rank": 1084,
+    "superrank": 1086,
     "identity_rank": 191
   },
   "Chain of Smog": {
@@ -3727,9 +3702,9 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 1183,
-    "superrank": 1138,
-    "identity_rank": 172
+    "rank": 1182,
+    "superrank": 1137,
+    "identity_rank": 171
   },
   "Chain of Vapor": {
     "img": "https://cards.scryfall.io/large/front/c/a/ca7d8d4a-76bb-473b-80a4-d4c1a2f435bc.jpg?1783910570",
@@ -3777,7 +3752,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 576,
-    "superrank": 581,
+    "superrank": 580,
     "identity_rank": 77
   },
   "Chains of Mephistopheles": {
@@ -3799,9 +3774,9 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 1147,
-    "superrank": 1118,
-    "identity_rank": 167
+    "rank": 1146,
+    "superrank": 1117,
+    "identity_rank": 166
   },
   "Chance for Glory": {
     "img": "https://cards.scryfall.io/large/front/8/5/85edf6f9-b863-41e2-bb51-857ea2798090.jpg?1783934140",
@@ -3825,7 +3800,7 @@ const cards =
     ],
     "supercent": 12,
     "rank": 589,
-    "superrank": 290,
+    "superrank": 291,
     "identity_rank": 4
   },
   "Chandra, Flameshaper": {
@@ -3898,7 +3873,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 600,
-    "superrank": 593,
+    "superrank": 592,
     "identity_rank": 86
   },
   "Chaos Warp": {
@@ -3920,8 +3895,8 @@ const cards =
       "Instant"
     ],
     "supercent": 5,
-    "rank": 524,
-    "superrank": 511,
+    "rank": 525,
+    "superrank": 512,
     "identity_rank": 68
   },
   "Charismatic Conqueror": {
@@ -3968,8 +3943,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 1216,
-    "superrank": 1156,
+    "rank": 1215,
+    "superrank": 1155,
     "identity_rank": 115
   },
   "Charming Scoundrel": {
@@ -3993,9 +3968,9 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 665,
-    "superrank": 638,
-    "identity_rank": 101
+    "rank": 664,
+    "superrank": 637,
+    "identity_rank": 100
   },
   "Chatterfang, Squirrel General": {
     "img": "https://cards.scryfall.io/large/front/4/7/47ba5ac8-e8fa-4979-9ef9-c3d75ee7f982.jpg?1783926729",
@@ -4020,8 +3995,8 @@ const cards =
       "Creature"
     ],
     "supercent": 12,
-    "rank": 468,
-    "superrank": 292,
+    "rank": 469,
+    "superrank": 293,
     "identity_rank": 9
   },
   "Chatterstorm": {
@@ -4043,7 +4018,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 2,
-    "rank": 1051,
+    "rank": 1050,
     "superrank": 849,
     "identity_rank": 110
   },
@@ -4067,7 +4042,7 @@ const cards =
     ],
     "supercent": 41,
     "rank": 139,
-    "superrank": 131,
+    "superrank": 130,
     "identity_rank": 12
   },
   "Chromatic Orrery": {
@@ -4079,16 +4054,16 @@ const cards =
     "type_line": "Legendary Artifact",
     "color_identity": [],
     "name": "Chromatic Orrery",
-    "count": 5,
-    "percent": 4,
+    "count": 6,
+    "percent": 5,
     "types": [
       "Legendary",
       "Artifact"
     ],
-    "supercent": 4,
-    "rank": 349,
-    "superrank": 556,
-    "identity_rank": 66
+    "supercent": 5,
+    "rank": 316,
+    "superrank": 492,
+    "identity_rank": 59
   },
   "Chrome Mox": {
     "img": "https://cards.scryfall.io/large/front/e/0/e0d88029-2569-461b-a57d-1af10673f4cf.jpg?1783920231",
@@ -4106,7 +4081,7 @@ const cards =
     ],
     "supercent": 97,
     "rank": 2,
-    "superrank": 8,
+    "superrank": 7,
     "identity_rank": 2
   },
   "Chthonian Nightmare": {
@@ -4128,8 +4103,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 3,
-    "rank": 666,
-    "superrank": 639,
+    "rank": 665,
+    "superrank": 638,
     "identity_rank": 91
   },
   "City of Brass": {
@@ -4214,8 +4189,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 969,
-    "superrank": 1006,
+    "rank": 968,
+    "superrank": 1005,
     "identity_rank": 87
   },
   "Clearwater Pathway": {
@@ -4236,8 +4211,8 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1256,
-    "superrank": 1218,
+    "rank": 1255,
+    "superrank": 1217,
     "identity_rank": 27
   },
   "Clever Impersonator": {
@@ -4261,8 +4236,8 @@ const cards =
       "Creature"
     ],
     "supercent": 17,
-    "rank": 186,
-    "superrank": 225,
+    "rank": 185,
+    "superrank": 226,
     "identity_rank": 45
   },
   "Clock of Omens": {
@@ -4280,7 +4255,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 2,
-    "rank": 525,
+    "rank": 526,
     "superrank": 800,
     "identity_rank": 99
   },
@@ -4350,7 +4325,7 @@ const cards =
     ],
     "supercent": 3,
     "rank": 425,
-    "superrank": 660,
+    "superrank": 659,
     "identity_rank": 77
   },
   "Codex Shredder": {
@@ -4393,8 +4368,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1173,
-    "superrank": 1132,
+    "rank": 1172,
+    "superrank": 1131,
     "identity_rank": 168
   },
   "Collector Ouphe": {
@@ -4419,7 +4394,7 @@ const cards =
     ],
     "supercent": 8,
     "rank": 411,
-    "superrank": 367,
+    "superrank": 368,
     "identity_rank": 44
   },
   "Collector's Cage": {
@@ -4441,8 +4416,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 1,
-    "rank": 1101,
-    "superrank": 1096,
+    "rank": 1100,
+    "superrank": 1095,
     "identity_rank": 104
   },
   "Colossal Skyturtle": {
@@ -4470,7 +4445,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 433,
-    "superrank": 304,
+    "superrank": 305,
     "identity_rank": 10
   },
   "Combat Celebrant": {
@@ -4494,8 +4469,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1210,
-    "superrank": 1146,
+    "rank": 1209,
+    "superrank": 1145,
     "identity_rank": 177
   },
   "Command Beacon": {
@@ -4514,7 +4489,7 @@ const cards =
     ],
     "supercent": 8,
     "rank": 257,
-    "superrank": 368,
+    "superrank": 369,
     "identity_rank": 50
   },
   "Command Tower": {
@@ -4577,8 +4552,8 @@ const cards =
       "Land"
     ],
     "supercent": 9,
-    "rank": 643,
-    "superrank": 345,
+    "rank": 642,
+    "superrank": 346,
     "identity_rank": 7
   },
   "Concordant Crossroads": {
@@ -4601,7 +4576,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 2,
-    "rank": 1171,
+    "rank": 1170,
     "superrank": 896,
     "identity_rank": 134
   },
@@ -4621,7 +4596,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 860,
-    "superrank": 1185,
+    "superrank": 1184,
     "identity_rank": 159
   },
   "Conqueror's Flail": {
@@ -4665,7 +4640,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 242,
-    "superrank": 293,
+    "superrank": 294,
     "identity_rank": 60
   },
   "Consider": {
@@ -4687,8 +4662,8 @@ const cards =
       "Instant"
     ],
     "supercent": 3,
-    "rank": 490,
-    "superrank": 627,
+    "rank": 491,
+    "superrank": 626,
     "identity_rank": 100
   },
   "Contagion": {
@@ -4710,9 +4685,9 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1061,
-    "superrank": 1067,
-    "identity_rank": 155
+    "rank": 1060,
+    "superrank": 1066,
+    "identity_rank": 154
   },
   "Containment Priest": {
     "img": "https://cards.scryfall.io/large/front/6/5/65975f50-70b1-4d64-8d81-5ef2da479c48.jpg?1787739978",
@@ -4735,8 +4710,8 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 625,
-    "superrank": 610,
+    "rank": 624,
+    "superrank": 609,
     "identity_rank": 52
   },
   "Copy Artifact": {
@@ -4781,7 +4756,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 15,
-    "rank": 201,
+    "rank": 202,
     "superrank": 252,
     "identity_rank": 52
   },
@@ -4830,8 +4805,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1020,
-    "superrank": 1047,
+    "rank": 1019,
+    "superrank": 1046,
     "identity_rank": 169
   },
   "Coruscation Mage": {
@@ -4855,9 +4830,9 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 630,
-    "superrank": 616,
-    "identity_rank": 91
+    "rank": 629,
+    "superrank": 615,
+    "identity_rank": 90
   },
   "Counterbalance": {
     "img": "https://cards.scryfall.io/large/front/c/3/c329ff2b-0331-4934-a8df-870dd7bf402b.jpg?1783943361",
@@ -4879,7 +4854,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 267,
-    "superrank": 313,
+    "superrank": 315,
     "identity_rank": 66
   },
   "Counterspell": {
@@ -4924,9 +4899,9 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 1062,
-    "superrank": 1068,
-    "identity_rank": 156
+    "rank": 1061,
+    "superrank": 1067,
+    "identity_rank": 155
   },
   "Coveted Jewel": {
     "img": "https://cards.scryfall.io/large/front/f/8/f83ed433-fae3-4fa5-acad-bb8a5b535ce3.jpg?1783934324",
@@ -4943,8 +4918,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1034,
-    "superrank": 1232,
+    "rank": 1033,
+    "superrank": 1231,
     "identity_rank": 188
   },
   "Crimson Wisps": {
@@ -4966,9 +4941,9 @@ const cards =
       "Instant"
     ],
     "supercent": 3,
-    "rank": 642,
-    "superrank": 628,
-    "identity_rank": 96
+    "rank": 641,
+    "superrank": 627,
+    "identity_rank": 95
   },
   "Crop Rotation": {
     "img": "https://cards.scryfall.io/large/front/6/5/6563f790-862c-465a-b963-7a61f2385516.jpg?1783946231",
@@ -5009,7 +4984,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 861,
-    "superrank": 1186,
+    "superrank": 1185,
     "identity_rank": 160
   },
   "Cryptic Trilobite": {
@@ -5029,8 +5004,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1195,
-    "superrank": 1251,
+    "rank": 1194,
+    "superrank": 1250,
     "identity_rank": 205
   },
   "Cryptolith Rite": {
@@ -5052,7 +5027,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 2,
-    "rank": 1102,
+    "rank": 1101,
     "superrank": 869,
     "identity_rank": 115
   },
@@ -5071,9 +5046,9 @@ const cards =
       "Land"
     ],
     "supercent": 10,
-    "rank": 216,
-    "superrank": 311,
-    "identity_rank": 45
+    "rank": 217,
+    "superrank": 313,
+    "identity_rank": 46
   },
   "Culling Ritual": {
     "img": "https://cards.scryfall.io/large/front/8/f/8f6f91d3-cc07-4a42-99a0-5fb83b29cc25.jpg?1783927321",
@@ -5144,7 +5119,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 587,
-    "superrank": 590,
+    "superrank": 589,
     "identity_rank": 84
   },
   "Curiosity": {
@@ -5167,7 +5142,7 @@ const cards =
     ],
     "supercent": 5,
     "rank": 422,
-    "superrank": 508,
+    "superrank": 509,
     "identity_rank": 91
   },
   "Curse of Opulence": {
@@ -5231,9 +5206,9 @@ const cards =
       "Artifact"
     ],
     "supercent": 10,
-    "rank": 213,
-    "superrank": 309,
-    "identity_rank": 43
+    "rank": 214,
+    "superrank": 311,
+    "identity_rank": 44
   },
   "Cut Down": {
     "img": "https://cards.scryfall.io/large/front/7/5/753db072-5d6a-4f37-8f7d-255572ecd3bd.jpg?1783921335",
@@ -5255,7 +5230,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 577,
-    "superrank": 582,
+    "superrank": 581,
     "identity_rank": 78
   },
   "Cyclonic Rift": {
@@ -5298,9 +5273,9 @@ const cards =
       "Land"
     ],
     "supercent": 1,
-    "rank": 1148,
-    "superrank": 1119,
-    "identity_rank": 168
+    "rank": 1147,
+    "superrank": 1118,
+    "identity_rank": 167
   },
   "Damn": {
     "img": "https://cards.scryfall.io/large/front/2/3/23b95b26-0bbf-4fa1-80c1-f621f1a1b947.jpg?1783926735",
@@ -5322,7 +5297,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 2,
-    "rank": 1039,
+    "rank": 1038,
     "superrank": 846,
     "identity_rank": 14
   },
@@ -5342,7 +5317,7 @@ const cards =
     ],
     "supercent": 3,
     "rank": 426,
-    "superrank": 661,
+    "superrank": 660,
     "identity_rank": 78
   },
   "Dance of Many": {
@@ -5388,7 +5363,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 578,
-    "superrank": 583,
+    "superrank": 582,
     "identity_rank": 79
   },
   "Dargo, the Shipwrecker": {
@@ -5413,9 +5388,9 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 667,
-    "superrank": 640,
-    "identity_rank": 102
+    "rank": 666,
+    "superrank": 639,
+    "identity_rank": 101
   },
   "Dark Confidant": {
     "img": "https://cards.scryfall.io/large/front/8/8/888597ce-c780-461b-a619-32c14636fc76.jpg?1783913236",
@@ -5556,7 +5531,7 @@ const cards =
       "Creature"
     ],
     "supercent": 16,
-    "rank": 222,
+    "rank": 223,
     "superrank": 242,
     "identity_rank": 25
   },
@@ -5579,7 +5554,7 @@ const cards =
       "Instant"
     ],
     "supercent": 7,
-    "rank": 316,
+    "rank": 317,
     "superrank": 395,
     "identity_rank": 75
   },
@@ -5602,9 +5577,9 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 927,
-    "superrank": 976,
-    "identity_rank": 125
+    "rank": 926,
+    "superrank": 975,
+    "identity_rank": 124
   },
   "Deadly Rollick": {
     "img": "https://cards.scryfall.io/large/front/c/6/c61fa2c0-63c0-4dc2-9f17-5a00530e3348.jpg?1783931217",
@@ -5625,8 +5600,8 @@ const cards =
       "Instant"
     ],
     "supercent": 40,
-    "rank": 109,
-    "superrank": 132,
+    "rank": 110,
+    "superrank": 131,
     "identity_rank": 16
   },
   "Deadpool, Trading Card": {
@@ -5653,7 +5628,7 @@ const cards =
       "Creature"
     ],
     "supercent": 16,
-    "rank": 340,
+    "rank": 341,
     "superrank": 235,
     "identity_rank": 8
   },
@@ -5728,8 +5703,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1021,
-    "superrank": 1048,
+    "rank": 1020,
+    "superrank": 1047,
     "identity_rank": 170
   },
   "Deep Gnome Terramancer": {
@@ -5753,8 +5728,8 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 657,
-    "superrank": 632,
+    "rank": 656,
+    "superrank": 631,
     "identity_rank": 56
   },
   "Defense Grid": {
@@ -5819,7 +5794,7 @@ const cards =
     ],
     "supercent": 5,
     "rank": 421,
-    "superrank": 507,
+    "superrank": 508,
     "identity_rank": 90
   },
   "Delayed Blast Fireball": {
@@ -5841,7 +5816,7 @@ const cards =
       "Instant"
     ],
     "supercent": 5,
-    "rank": 478,
+    "rank": 479,
     "superrank": 485,
     "identity_rank": 56
   },
@@ -6014,7 +5989,7 @@ const cards =
       "Creature"
     ],
     "supercent": 31,
-    "rank": 338,
+    "rank": 339,
     "superrank": 159,
     "identity_rank": 2
   },
@@ -6033,7 +6008,7 @@ const cards =
       "Land"
     ],
     "supercent": 1,
-    "rank": 650,
+    "rank": 649,
     "superrank": 936,
     "identity_rank": 131
   },
@@ -6057,7 +6032,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 352,
-    "superrank": 346,
+    "superrank": 347,
     "identity_rank": 31
   },
   "Destiny Spinner": {
@@ -6082,7 +6057,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 984,
+    "rank": 983,
     "superrank": 829,
     "identity_rank": 104
   },
@@ -6108,7 +6083,7 @@ const cards =
     ],
     "supercent": 18,
     "rank": 259,
-    "superrank": 224,
+    "superrank": 225,
     "identity_rank": 33
   },
   "Diabolic Intent": {
@@ -6179,7 +6154,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 579,
-    "superrank": 584,
+    "superrank": 583,
     "identity_rank": 80
   },
   "Dimir Machinations": {
@@ -6201,9 +6176,9 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 1001,
-    "superrank": 1033,
-    "identity_rank": 144
+    "rank": 1000,
+    "superrank": 1032,
+    "identity_rank": 143
   },
   "Dimir Signet": {
     "img": "https://cards.scryfall.io/large/front/3/5/35148573-7788-4023-a63c-4a09f48273c1.jpg?1783926555",
@@ -6223,7 +6198,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 6,
-    "rank": 514,
+    "rank": 515,
     "superrank": 447,
     "identity_rank": 12
   },
@@ -6242,8 +6217,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1241,
-    "superrank": 1179,
+    "rank": 1240,
+    "superrank": 1178,
     "identity_rank": 139
   },
   "Dismember": {
@@ -6288,9 +6263,9 @@ const cards =
       "Instant"
     ],
     "supercent": 34,
-    "rank": 110,
-    "superrank": 144,
-    "identity_rank": 23
+    "rank": 111,
+    "superrank": 145,
+    "identity_rank": 24
   },
   "Displacer Kitten": {
     "img": "https://cards.scryfall.io/large/front/c/7/c7a401b8-29fb-46ef-a663-427f66724d5c.jpg?1797249765",
@@ -6355,7 +6330,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 2,
-    "rank": 526,
+    "rank": 527,
     "superrank": 801,
     "identity_rank": 100
   },
@@ -6380,9 +6355,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1087,
-    "superrank": 1089,
-    "identity_rank": 162
+    "rank": 1086,
+    "superrank": 1088,
+    "identity_rank": 161
   },
   "Doom Whisperer": {
     "img": "https://cards.scryfall.io/large/front/0/a/0a11ee0d-ff8d-4648-8b4e-29440c135c30.jpg?1783934176",
@@ -6405,9 +6380,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 922,
-    "superrank": 972,
-    "identity_rank": 121
+    "rank": 921,
+    "superrank": 971,
+    "identity_rank": 120
   },
   "Doomsday": {
     "img": "https://cards.scryfall.io/large/front/d/c/dcc9dbfa-0043-47d2-acfe-f636841afc2c.jpg?1783946186",
@@ -6479,8 +6454,8 @@ const cards =
       "Creature"
     ],
     "supercent": 10,
-    "rank": 347,
-    "superrank": 314,
+    "rank": 348,
+    "superrank": 316,
     "identity_rank": 37
   },
   "Dour Port-Mage": {
@@ -6529,7 +6504,7 @@ const cards =
       "Instant"
     ],
     "supercent": 2,
-    "rank": 1090,
+    "rank": 1089,
     "superrank": 862,
     "identity_rank": 18
   },
@@ -6554,8 +6529,8 @@ const cards =
       "Creature"
     ],
     "supercent": 9,
-    "rank": 344,
-    "superrank": 339,
+    "rank": 345,
+    "superrank": 340,
     "identity_rank": 30
   },
   "Dragonologist": {
@@ -6630,7 +6605,7 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 621,
+    "rank": 620,
     "superrank": 477,
     "identity_rank": 5
   },
@@ -6678,9 +6653,9 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 957,
-    "superrank": 1002,
-    "identity_rank": 132
+    "rank": 956,
+    "superrank": 1001,
+    "identity_rank": 131
   },
   "Dress Down": {
     "img": "https://cards.scryfall.io/large/front/9/b/9b0c8057-bac5-4160-9b30-bfe0cfc37602.jpg?1783911471",
@@ -6701,7 +6676,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 7,
-    "rank": 329,
+    "rank": 330,
     "superrank": 413,
     "identity_rank": 78
   },
@@ -6726,8 +6701,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 952,
-    "superrank": 998,
+    "rank": 951,
+    "superrank": 997,
     "identity_rank": 162
   },
   "Drown in the Loch": {
@@ -6751,7 +6726,7 @@ const cards =
       "Instant"
     ],
     "supercent": 2,
-    "rank": 932,
+    "rank": 931,
     "superrank": 792,
     "identity_rank": 18
   },
@@ -6777,7 +6752,7 @@ const cards =
       "Creature"
     ],
     "supercent": 6,
-    "rank": 612,
+    "rank": 611,
     "superrank": 476,
     "identity_rank": 55
   },
@@ -6804,7 +6779,7 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 985,
+    "rank": 984,
     "superrank": 683,
     "identity_rank": 22
   },
@@ -6855,7 +6830,7 @@ const cards =
       "Creature"
     ],
     "supercent": 20,
-    "rank": 220,
+    "rank": 221,
     "superrank": 211,
     "identity_rank": 18
   },
@@ -6878,8 +6853,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 1,
-    "rank": 1118,
-    "superrank": 1100,
+    "rank": 1117,
+    "superrank": 1099,
     "identity_rank": 107
   },
   "Dwarven Armorer": {
@@ -6903,8 +6878,8 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 527,
-    "superrank": 512,
+    "rank": 528,
+    "superrank": 513,
     "identity_rank": 69
   },
   "Dwarven Bloodboiler": {
@@ -6928,8 +6903,8 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 528,
-    "superrank": 513,
+    "rank": 529,
+    "superrank": 514,
     "identity_rank": 70
   },
   "Dwarven Grunt": {
@@ -6953,8 +6928,8 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 529,
-    "superrank": 514,
+    "rank": 530,
+    "superrank": 515,
     "identity_rank": 71
   },
   "Dwarven Ruins": {
@@ -6974,9 +6949,9 @@ const cards =
       "Land"
     ],
     "supercent": 3,
-    "rank": 631,
-    "superrank": 617,
-    "identity_rank": 92
+    "rank": 630,
+    "superrank": 616,
+    "identity_rank": 91
   },
   "Dwarven Scorcher": {
     "img": "https://cards.scryfall.io/large/front/0/9/099873b1-7181-4b9d-8ce1-8ec63c814afe.jpg?1783945118",
@@ -6999,8 +6974,8 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 530,
-    "superrank": 515,
+    "rank": 531,
+    "superrank": 516,
     "identity_rank": 72
   },
   "Dwarven Trader": {
@@ -7024,8 +6999,8 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 531,
-    "superrank": 516,
+    "rank": 532,
+    "superrank": 517,
     "identity_rank": 73
   },
   "Earthcraft": {
@@ -7048,7 +7023,7 @@ const cards =
     ],
     "supercent": 8,
     "rank": 462,
-    "superrank": 375,
+    "superrank": 376,
     "identity_rank": 47
   },
   "Echoing Deeps": {
@@ -7067,7 +7042,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 862,
-    "superrank": 1187,
+    "superrank": 1186,
     "identity_rank": 161
   },
   "Eidolon of Rhetoric": {
@@ -7093,7 +7068,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 381,
-    "superrank": 358,
+    "superrank": 359,
     "identity_rank": 31
   },
   "Eidolon of the Great Revel": {
@@ -7140,8 +7115,8 @@ const cards =
       "Land"
     ],
     "supercent": 11,
-    "rank": 336,
-    "superrank": 307,
+    "rank": 337,
+    "superrank": 308,
     "identity_rank": 26
   },
   "Eladamri's Call": {
@@ -7165,7 +7140,7 @@ const cards =
       "Instant"
     ],
     "supercent": 42,
-    "rank": 202,
+    "rank": 203,
     "superrank": 124,
     "identity_rank": 2
   },
@@ -7184,7 +7159,7 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 644,
+    "rank": 643,
     "superrank": 932,
     "identity_rank": 130
   },
@@ -7207,7 +7182,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 56,
-    "rank": 107,
+    "rank": 108,
     "superrank": 92,
     "identity_rank": 9
   },
@@ -7230,9 +7205,9 @@ const cards =
       "Sorcery"
     ],
     "supercent": 3,
-    "rank": 645,
-    "superrank": 629,
-    "identity_rank": 97
+    "rank": 644,
+    "superrank": 628,
+    "identity_rank": 96
   },
   "Elegant Parlor": {
     "img": "https://cards.scryfall.io/large/front/7/2/72c6d541-e2cb-4d6e-acac-90a8f53b7006.jpg?1783912824",
@@ -7252,8 +7227,8 @@ const cards =
       "Land"
     ],
     "supercent": 4,
-    "rank": 1217,
-    "superrank": 606,
+    "rank": 1216,
+    "superrank": 605,
     "identity_rank": 11
   },
   "Elesh Norn, Grand Cenobite": {
@@ -7304,8 +7279,8 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 626,
-    "superrank": 611,
+    "rank": 625,
+    "superrank": 610,
     "identity_rank": 53
   },
   "Elves of Deep Shadow": {
@@ -7355,7 +7330,7 @@ const cards =
       "Creature"
     ],
     "supercent": 27,
-    "rank": 198,
+    "rank": 199,
     "superrank": 181,
     "identity_rank": 24
   },
@@ -7424,7 +7399,7 @@ const cards =
       "Land"
     ],
     "supercent": 24,
-    "rank": 111,
+    "rank": 112,
     "superrank": 190,
     "identity_rank": 33
   },
@@ -7477,7 +7452,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 595,
-    "superrank": 592,
+    "superrank": 591,
     "identity_rank": 85
   },
   "Emrakul, the Promised End": {
@@ -7498,7 +7473,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 484,
+    "rank": 485,
     "superrank": 762,
     "identity_rank": 86
   },
@@ -7521,8 +7496,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 1161,
-    "superrank": 1123,
+    "rank": 1160,
+    "superrank": 1122,
     "identity_rank": 163
   },
   "Endurance": {
@@ -7572,7 +7547,7 @@ const cards =
       "Creature"
     ],
     "supercent": 25,
-    "rank": 206,
+    "rank": 207,
     "superrank": 189,
     "identity_rank": 25
   },
@@ -7591,8 +7566,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 948,
-    "superrank": 1222,
+    "rank": 947,
+    "superrank": 1221,
     "identity_rank": 181
   },
   "Enlightened Tutor": {
@@ -7639,8 +7614,8 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 532,
-    "superrank": 517,
+    "rank": 533,
+    "superrank": 518,
     "identity_rank": 74
   },
   "Entomb": {
@@ -7663,7 +7638,7 @@ const cards =
     ],
     "supercent": 35,
     "rank": 123,
-    "superrank": 141,
+    "superrank": 142,
     "identity_rank": 18
   },
   "Ephemerate": {
@@ -7713,7 +7688,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1025,
+    "rank": 1024,
     "superrank": 839,
     "identity_rank": 20
   },
@@ -7783,8 +7758,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 963,
-    "superrank": 1224,
+    "rank": 962,
+    "superrank": 1223,
     "identity_rank": 183
   },
   "Eternal Witness": {
@@ -7834,8 +7809,8 @@ const cards =
       "Creature"
     ],
     "supercent": 11,
-    "rank": 333,
-    "superrank": 305,
+    "rank": 334,
+    "superrank": 306,
     "identity_rank": 24
   },
   "Everflowing Chalice": {
@@ -7853,9 +7828,9 @@ const cards =
       "Artifact"
     ],
     "supercent": 5,
-    "rank": 337,
+    "rank": 338,
     "superrank": 540,
-    "identity_rank": 63
+    "identity_rank": 64
   },
   "Exhume": {
     "img": "https://cards.scryfall.io/large/front/a/8/a88b23ce-ce19-47da-b9f2-055a4d6bdc79.jpg?1783946344",
@@ -7876,9 +7851,9 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 1002,
-    "superrank": 1034,
-    "identity_rank": 145
+    "rank": 1001,
+    "superrank": 1033,
+    "identity_rank": 144
   },
   "Exotic Orchard": {
     "img": "https://cards.scryfall.io/large/front/f/9/f9083583-6fa9-4b8a-86bb-59e51ad06b33.jpg?1783937280",
@@ -7918,8 +7893,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1162,
-    "superrank": 1124,
+    "rank": 1161,
+    "superrank": 1123,
     "identity_rank": 164
   },
   "Expedition Map": {
@@ -7938,7 +7913,7 @@ const cards =
     ],
     "supercent": 1,
     "rank": 745,
-    "superrank": 1062,
+    "superrank": 1061,
     "identity_rank": 147
   },
   "Exploration": {
@@ -7961,7 +7936,7 @@ const cards =
     ],
     "supercent": 8,
     "rank": 399,
-    "superrank": 364,
+    "superrank": 365,
     "identity_rank": 41
   },
   "Exsanguinate": {
@@ -8002,8 +7977,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 0,
-    "rank": 1248,
-    "superrank": 1209,
+    "rank": 1247,
+    "superrank": 1208,
     "identity_rank": 186
   },
   "Fabled Passage": {
@@ -8022,7 +7997,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 864,
-    "superrank": 1188,
+    "superrank": 1187,
     "identity_rank": 162
   },
   "Fabricate": {
@@ -8045,7 +8020,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 299,
-    "superrank": 353,
+    "superrank": 354,
     "identity_rank": 71
   },
   "Faeburrow Elder": {
@@ -8072,7 +8047,7 @@ const cards =
     ],
     "supercent": 35,
     "rank": 236,
-    "superrank": 142,
+    "superrank": 143,
     "identity_rank": 4
   },
   "Faerie Dreamthief": {
@@ -8096,9 +8071,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1063,
-    "superrank": 1069,
-    "identity_rank": 157
+    "rank": 1062,
+    "superrank": 1068,
+    "identity_rank": 156
   },
   "Faerie Mastermind": {
     "img": "https://cards.scryfall.io/large/front/d/d/ddb3321c-6b3f-4e7e-8557-b90855ff48cd.jpg?1783916893",
@@ -8115,15 +8090,15 @@ const cards =
     "power": "2",
     "toughness": "1",
     "name": "Faerie Mastermind",
-    "count": 26,
-    "percent": 24,
+    "count": 27,
+    "percent": 25,
     "types": [
       "Creature"
     ],
-    "supercent": 34,
-    "rank": 113,
-    "superrank": 146,
-    "identity_rank": 24
+    "supercent": 35,
+    "rank": 102,
+    "superrank": 139,
+    "identity_rank": 21
   },
   "Faerie Seer": {
     "img": "https://cards.scryfall.io/large/front/3/9/3989e920-05df-4b30-9ec3-e6ecaa436fce.jpg?1787739339",
@@ -8173,7 +8148,7 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 1119,
+    "rank": 1118,
     "superrank": 722,
     "identity_rank": 27
   },
@@ -8203,7 +8178,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 774,
-    "superrank": 603,
+    "superrank": 602,
     "identity_rank": 74
   },
   "Fanatic of Rhonas": {
@@ -8227,7 +8202,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1022,
+    "rank": 1021,
     "superrank": 838,
     "identity_rank": 109
   },
@@ -8252,7 +8227,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 958,
+    "rank": 957,
     "superrank": 820,
     "identity_rank": 99
   },
@@ -8301,9 +8276,9 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 996,
-    "superrank": 1027,
-    "identity_rank": 139
+    "rank": 995,
+    "superrank": 1026,
+    "identity_rank": 138
   },
   "Felidar Guardian": {
     "img": "https://cards.scryfall.io/large/front/4/4/44bdbed8-5d21-4bf5-8a32-9623b1139c85.jpg?1783936780",
@@ -8347,9 +8322,9 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1251,
-    "superrank": 1212,
-    "identity_rank": 176
+    "rank": 1250,
+    "superrank": 1211,
+    "identity_rank": 175
   },
   "Fellwar Stone": {
     "img": "https://cards.scryfall.io/large/front/d/c/dc47e322-f8b8-4685-b035-fda0cc433e6b.jpg?1783947926",
@@ -8409,7 +8384,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 865,
-    "superrank": 1189,
+    "superrank": 1188,
     "identity_rank": 163
   },
   "Fierce Guardianship": {
@@ -8476,8 +8451,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1177,
-    "superrank": 1133,
+    "rank": 1176,
+    "superrank": 1132,
     "identity_rank": 210
   },
   "Final Fortune": {
@@ -8499,7 +8474,7 @@ const cards =
       "Instant"
     ],
     "supercent": 52,
-    "rank": 98,
+    "rank": 97,
     "superrank": 104,
     "identity_rank": 9
   },
@@ -8545,7 +8520,7 @@ const cards =
       "Instant"
     ],
     "supercent": 5,
-    "rank": 472,
+    "rank": 473,
     "superrank": 479,
     "identity_rank": 41
   },
@@ -8593,7 +8568,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 56,
-    "rank": 108,
+    "rank": 109,
     "superrank": 93,
     "identity_rank": 10
   },
@@ -8616,8 +8591,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 1130,
-    "superrank": 1106,
+    "rank": 1129,
+    "superrank": 1105,
     "identity_rank": 161
   },
   "Fire Covenant": {
@@ -8666,8 +8641,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1042,
-    "superrank": 1058,
+    "rank": 1041,
+    "superrank": 1057,
     "identity_rank": 158
   },
   "Firestorm": {
@@ -8689,9 +8664,9 @@ const cards =
       "Instant"
     ],
     "supercent": 3,
-    "rank": 632,
-    "superrank": 618,
-    "identity_rank": 93
+    "rank": 631,
+    "superrank": 617,
+    "identity_rank": 92
   },
   "Flagstones of Trokair": {
     "img": "https://cards.scryfall.io/large/front/a/d/ad23cd0e-6871-4ba6-b5bf-cfd14f8f71b2.jpg?1783943194",
@@ -8711,8 +8686,8 @@ const cards =
       "Land"
     ],
     "supercent": 1,
-    "rank": 970,
-    "superrank": 1007,
+    "rank": 969,
+    "superrank": 1006,
     "identity_rank": 88
   },
   "Flame Rift": {
@@ -8759,9 +8734,9 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 668,
-    "superrank": 641,
-    "identity_rank": 103
+    "rank": 667,
+    "superrank": 640,
+    "identity_rank": 102
   },
   "Flamescroll Celebrant": {
     "img": "https://cards.scryfall.io/large/front/8/c/8c917201-4691-4f31-a8e4-ca0192d5ff71.jpg?1783927249",
@@ -8779,8 +8754,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1238,
-    "superrank": 1175,
+    "rank": 1237,
+    "superrank": 1174,
     "identity_rank": 13
   },
   "Flare of Denial": {
@@ -8803,7 +8778,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 287,
-    "superrank": 342,
+    "superrank": 343,
     "identity_rank": 69
   },
   "Flare of Duplication": {
@@ -8871,9 +8846,9 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1064,
-    "superrank": 1070,
-    "identity_rank": 158
+    "rank": 1063,
+    "superrank": 1069,
+    "identity_rank": 157
   },
   "Flesh Duplicate": {
     "img": "https://cards.scryfall.io/large/front/b/0/b017dead-b202-400d-ab08-e0081ac0f39f.jpg?1783914422",
@@ -8985,7 +8960,7 @@ const cards =
       "Land"
     ],
     "supercent": 7,
-    "rank": 499,
+    "rank": 500,
     "superrank": 401,
     "identity_rank": 9
   },
@@ -9010,7 +8985,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1120,
+    "rank": 1119,
     "superrank": 878,
     "identity_rank": 124
   },
@@ -9034,7 +9009,7 @@ const cards =
     ],
     "supercent": 96,
     "rank": 18,
-    "superrank": 14,
+    "superrank": 13,
     "identity_rank": 3
   },
   "Flywheel Racer": {
@@ -9054,7 +9029,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 2,
-    "rank": 533,
+    "rank": 534,
     "superrank": 802,
     "identity_rank": 101
   },
@@ -9155,14 +9130,14 @@ const cards =
     "type_line": "Land",
     "color_identity": [],
     "name": "Forbidden Orchard",
-    "count": 19,
-    "percent": 17,
+    "count": 20,
+    "percent": 18,
     "types": [
       "Land"
     ],
-    "supercent": 17,
-    "rank": 146,
-    "superrank": 232,
+    "supercent": 18,
+    "rank": 140,
+    "superrank": 224,
     "identity_rank": 34
   },
   "Force of Negation": {
@@ -9231,7 +9206,7 @@ const cards =
     ],
     "supercent": 96,
     "rank": 19,
-    "superrank": 15,
+    "superrank": 14,
     "identity_rank": 4
   },
   "Forensic Gadgeteer": {
@@ -9255,8 +9230,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1144,
-    "superrank": 1116,
+    "rank": 1143,
+    "superrank": 1115,
     "identity_rank": 204
   },
   "Forest": {
@@ -9302,7 +9277,7 @@ const cards =
       "Creature"
     ],
     "supercent": 4,
-    "rank": 482,
+    "rank": 483,
     "superrank": 555,
     "identity_rank": 73
   },
@@ -9348,8 +9323,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 1086,
-    "superrank": 1088,
+    "rank": 1085,
+    "superrank": 1087,
     "identity_rank": 192
   },
   "Fury": {
@@ -9373,8 +9348,8 @@ const cards =
       "Creature"
     ],
     "supercent": 10,
-    "rank": 326,
-    "superrank": 323,
+    "rank": 327,
+    "superrank": 325,
     "identity_rank": 27
   },
   "Fyndhorn Elves": {
@@ -9466,8 +9441,8 @@ const cards =
       "Instant"
     ],
     "supercent": 5,
-    "rank": 534,
-    "superrank": 518,
+    "rank": 535,
+    "superrank": 519,
     "identity_rank": 75
   },
   "Gamble": {
@@ -9531,7 +9506,7 @@ const cards =
       "Land"
     ],
     "supercent": 1,
-    "rank": 651,
+    "rank": 650,
     "superrank": 937,
     "identity_rank": 132
   },
@@ -9570,9 +9545,9 @@ const cards =
       "Land"
     ],
     "supercent": 4,
-    "rank": 341,
+    "rank": 342,
     "superrank": 554,
-    "identity_rank": 65
+    "identity_rank": 66
   },
   "Generous Plunderer": {
     "img": "https://cards.scryfall.io/large/front/4/c/4c6cf93a-d073-48ac-88db-c46bf3e10beb.jpg?1783912000",
@@ -9595,7 +9570,7 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 479,
+    "rank": 480,
     "superrank": 487,
     "identity_rank": 57
   },
@@ -9615,7 +9590,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 866,
-    "superrank": 1190,
+    "superrank": 1189,
     "identity_rank": 164
   },
   "Ghost Vacuum": {
@@ -9634,7 +9609,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 829,
-    "superrank": 1178,
+    "superrank": 1177,
     "identity_rank": 154
   },
   "Ghostfire Slice": {
@@ -9654,8 +9629,8 @@ const cards =
       "Instant"
     ],
     "supercent": 5,
-    "rank": 535,
-    "superrank": 519,
+    "rank": 536,
+    "superrank": 520,
     "identity_rank": 76
   },
   "Ghostly Flicker": {
@@ -9702,8 +9677,8 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 469,
-    "superrank": 608,
+    "rank": 470,
+    "superrank": 607,
     "identity_rank": 97
   },
   "Gifts Ungiven": {
@@ -9750,8 +9725,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1134,
-    "superrank": 1109,
+    "rank": 1133,
+    "superrank": 1108,
     "identity_rank": 197
   },
   "Gilded Drake": {
@@ -9800,7 +9775,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 971,
+    "rank": 970,
     "superrank": 827,
     "identity_rank": 102
   },
@@ -9826,8 +9801,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 943,
-    "superrank": 991,
+    "rank": 942,
+    "superrank": 990,
     "identity_rank": 155
   },
   "Gingerbrute": {
@@ -9849,7 +9824,7 @@ const cards =
     ],
     "supercent": 1,
     "rank": 790,
-    "superrank": 1147,
+    "superrank": 1146,
     "identity_rank": 150
   },
   "Gitaxian Probe": {
@@ -9897,7 +9872,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 358,
-    "superrank": 348,
+    "superrank": 349,
     "identity_rank": 29
   },
   "Glaring Fleshraker": {
@@ -9917,8 +9892,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1043,
-    "superrank": 1233,
+    "rank": 1042,
+    "superrank": 1232,
     "identity_rank": 189
   },
   "Glasses of Urza": {
@@ -9936,8 +9911,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1013,
-    "superrank": 1230,
+    "rank": 1012,
+    "superrank": 1229,
     "identity_rank": 186
   },
   "Glen Elendra Archmage": {
@@ -9961,8 +9936,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 945,
-    "superrank": 994,
+    "rank": 944,
+    "superrank": 993,
     "identity_rank": 158
   },
   "Glimmervoid": {
@@ -9981,7 +9956,7 @@ const cards =
     ],
     "supercent": 1,
     "rank": 717,
-    "superrank": 1018,
+    "superrank": 1017,
     "identity_rank": 141
   },
   "Glimpse the Impossible": {
@@ -10050,8 +10025,8 @@ const cards =
       "Land"
     ],
     "supercent": 4,
-    "rank": 688,
-    "superrank": 572,
+    "rank": 687,
+    "superrank": 571,
     "identity_rank": 14
   },
   "Glowrider": {
@@ -10075,8 +10050,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1218,
-    "superrank": 1157,
+    "rank": 1217,
+    "superrank": 1156,
     "identity_rank": 116
   },
   "Gl\u00f3in, Dwarf Emissary": {
@@ -10101,9 +10076,9 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 689,
-    "superrank": 662,
-    "identity_rank": 109
+    "rank": 688,
+    "superrank": 661,
+    "identity_rank": 108
   },
   "Goblin Bombardment": {
     "img": "https://cards.scryfall.io/large/front/1/7/179e954f-1d90-4ef4-b800-25845cc338e2.jpg?1783946629",
@@ -10149,7 +10124,7 @@ const cards =
       "Creature"
     ],
     "supercent": 20,
-    "rank": 214,
+    "rank": 215,
     "superrank": 210,
     "identity_rank": 17
   },
@@ -10194,7 +10169,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 2,
-    "rank": 536,
+    "rank": 537,
     "superrank": 803,
     "identity_rank": 102
   },
@@ -10216,7 +10191,7 @@ const cards =
       "Land"
     ],
     "supercent": 28,
-    "rank": 226,
+    "rank": 227,
     "superrank": 168,
     "identity_rank": 3
   },
@@ -10242,8 +10217,8 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 537,
-    "superrank": 520,
+    "rank": 538,
+    "superrank": 521,
     "identity_rank": 77
   },
   "Golbez, Crystal Collector": {
@@ -10295,8 +10270,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1219,
-    "superrank": 1158,
+    "rank": 1218,
+    "superrank": 1157,
     "identity_rank": 117
   },
   "Golgari Grave-Troll": {
@@ -10320,7 +10295,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1149,
+    "rank": 1148,
     "superrank": 889,
     "identity_rank": 129
   },
@@ -10345,9 +10320,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 928,
-    "superrank": 977,
-    "identity_rank": 126
+    "rank": 927,
+    "superrank": 976,
+    "identity_rank": 125
   },
   "Gorilla Shaman": {
     "img": "https://cards.scryfall.io/large/front/b/f/bf8b213e-31ca-4eb5-bf0b-515a0ad4fd31.jpg?1783947178",
@@ -10370,8 +10345,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1220,
-    "superrank": 1159,
+    "rank": 1219,
+    "superrank": 1158,
     "identity_rank": 179
   },
   "Goryo's Vengeance": {
@@ -10393,9 +10368,9 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1003,
-    "superrank": 1035,
-    "identity_rank": 146
+    "rank": 1002,
+    "superrank": 1034,
+    "identity_rank": 145
   },
   "Grafdigger's Cage": {
     "img": "https://cards.scryfall.io/large/front/2/a/2a6240e7-d3aa-40e9-a627-58e7bf62525c.jpg?1783940792",
@@ -10508,8 +10483,8 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 682,
-    "superrank": 655,
+    "rank": 681,
+    "superrank": 654,
     "identity_rank": 99
   },
   "Gray Merchant of Asphodel": {
@@ -10556,7 +10531,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 362,
-    "superrank": 349,
+    "superrank": 350,
     "identity_rank": 33
   },
   "Greater Auramancy": {
@@ -10605,7 +10580,7 @@ const cards =
     "supercent": 5,
     "rank": 564,
     "superrank": 535,
-    "identity_rank": 88
+    "identity_rank": 87
   },
   "Greater Good": {
     "img": "https://cards.scryfall.io/large/front/a/3/a327e66f-0cd7-46f7-b20f-35c5084b158c.jpg?1783943933",
@@ -10627,7 +10602,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 747,
-    "superrank": 596,
+    "superrank": 595,
     "identity_rank": 68
   },
   "Greedy Freebooter": {
@@ -10651,8 +10626,8 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 669,
-    "superrank": 642,
+    "rank": 668,
+    "superrank": 641,
     "identity_rank": 92
   },
   "Green Sun's Zenith": {
@@ -10725,8 +10700,8 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 670,
-    "superrank": 643,
+    "rank": 669,
+    "superrank": 642,
     "identity_rank": 93
   },
   "Grim Hireling": {
@@ -10837,7 +10812,7 @@ const cards =
       "Planeswalker"
     ],
     "supercent": 3,
-    "rank": 1150,
+    "rank": 1149,
     "superrank": 727,
     "identity_rank": 16
   },
@@ -10860,7 +10835,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 844,
-    "superrank": 557,
+    "superrank": 556,
     "identity_rank": 10
   },
   "Growing Rites of Itlimoc": {
@@ -10882,8 +10857,8 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1261,
-    "superrank": 1236,
+    "rank": 1260,
+    "superrank": 1235,
     "identity_rank": 142
   },
   "Guild Artisan": {
@@ -10906,8 +10881,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 1178,
-    "superrank": 1134,
+    "rank": 1177,
+    "superrank": 1133,
     "identity_rank": 169
   },
   "Gush": {
@@ -10978,7 +10953,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1055,
+    "rank": 1054,
     "superrank": 851,
     "identity_rank": 112
   },
@@ -11020,8 +10995,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1259,
-    "superrank": 1226,
+    "rank": 1258,
+    "superrank": 1225,
     "identity_rank": 121
   },
   "Hammer of Nazahn": {
@@ -11040,8 +11015,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1196,
-    "superrank": 1252,
+    "rank": 1195,
+    "superrank": 1251,
     "identity_rank": 206
   },
   "Hammerheim": {
@@ -11062,8 +11037,8 @@ const cards =
       "Land"
     ],
     "supercent": 5,
-    "rank": 538,
-    "superrank": 521,
+    "rank": 539,
+    "superrank": 522,
     "identity_rank": 78
   },
   "Harmonic Prodigy": {
@@ -11088,7 +11063,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 386,
-    "superrank": 360,
+    "superrank": 361,
     "identity_rank": 38
   },
   "Harsh Mentor": {
@@ -11134,7 +11109,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 760,
-    "superrank": 598,
+    "superrank": 597,
     "identity_rank": 70
   },
   "Havenwood Battleground": {
@@ -11179,8 +11154,8 @@ const cards =
       "Creature"
     ],
     "supercent": 9,
-    "rank": 332,
-    "superrank": 354,
+    "rank": 333,
+    "superrank": 355,
     "identity_rank": 42
   },
   "Heartless Summoning": {
@@ -11203,7 +11178,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 580,
-    "superrank": 585,
+    "superrank": 584,
     "identity_rank": 81
   },
   "Heartwood Storyteller": {
@@ -11250,8 +11225,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 5,
-    "rank": 491,
-    "superrank": 495,
+    "rank": 492,
+    "superrank": 496,
     "identity_rank": 60
   },
   "Hedge Maze": {
@@ -11272,7 +11247,7 @@ const cards =
       "Land"
     ],
     "supercent": 2,
-    "rank": 1049,
+    "rank": 1048,
     "superrank": 848,
     "identity_rank": 14
   },
@@ -11336,8 +11311,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1197,
-    "superrank": 1253,
+    "rank": 1196,
+    "superrank": 1252,
     "identity_rank": 207
   },
   "Hengegate Pathway": {
@@ -11358,8 +11333,8 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1245,
-    "superrank": 1206,
+    "rank": 1244,
+    "superrank": 1205,
     "identity_rank": 19
   },
   "Herigast, Erupting Nullkite": {
@@ -11407,7 +11382,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 959,
+    "rank": 958,
     "superrank": 821,
     "identity_rank": 100
   },
@@ -11432,7 +11407,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1103,
+    "rank": 1102,
     "superrank": 870,
     "identity_rank": 116
   },
@@ -11453,8 +11428,8 @@ const cards =
       "Land"
     ],
     "supercent": 4,
-    "rank": 652,
-    "superrank": 564,
+    "rank": 651,
+    "superrank": 563,
     "identity_rank": 58
   },
   "High Fae Trickster": {
@@ -11478,7 +11453,7 @@ const cards =
       "Creature"
     ],
     "supercent": 6,
-    "rank": 348,
+    "rank": 349,
     "superrank": 437,
     "identity_rank": 80
   },
@@ -11498,7 +11473,7 @@ const cards =
     ],
     "supercent": 1,
     "rank": 727,
-    "superrank": 1028,
+    "superrank": 1027,
     "identity_rank": 144
   },
   "High Noon": {
@@ -11522,7 +11497,7 @@ const cards =
     ],
     "supercent": 12,
     "rank": 588,
-    "superrank": 289,
+    "superrank": 290,
     "identity_rank": 3
   },
   "High Tide": {
@@ -11544,8 +11519,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1137,
-    "superrank": 1112,
+    "rank": 1136,
+    "superrank": 1111,
     "identity_rank": 200
   },
   "High-Speed Hoverbike": {
@@ -11565,8 +11540,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 940,
-    "superrank": 1220,
+    "rank": 939,
+    "superrank": 1219,
     "identity_rank": 179
   },
   "Hoarding Broodlord": {
@@ -11609,7 +11584,7 @@ const cards =
       "Land"
     ],
     "supercent": 2,
-    "rank": 539,
+    "rank": 540,
     "superrank": 804,
     "identity_rank": 103
   },
@@ -11634,7 +11609,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 3,
-    "rank": 1104,
+    "rank": 1103,
     "superrank": 719,
     "identity_rank": 13
   },
@@ -11654,7 +11629,7 @@ const cards =
     ],
     "supercent": 1,
     "rank": 729,
-    "superrank": 1036,
+    "superrank": 1035,
     "identity_rank": 145
   },
   "Honor-Worn Shaku": {
@@ -11672,8 +11647,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1198,
-    "superrank": 1254,
+    "rank": 1197,
+    "superrank": 1253,
     "identity_rank": 208
   },
   "Hope of Ghirapur": {
@@ -11696,7 +11671,7 @@ const cards =
     ],
     "supercent": 1,
     "rank": 792,
-    "superrank": 1148,
+    "superrank": 1147,
     "identity_rank": 151
   },
   "Horizon Canopy": {
@@ -11717,8 +11692,8 @@ const cards =
       "Land"
     ],
     "supercent": 10,
-    "rank": 488,
-    "superrank": 317,
+    "rank": 489,
+    "superrank": 319,
     "identity_rank": 9
   },
   "Horizon of Progress": {
@@ -11736,7 +11711,7 @@ const cards =
       "Land"
     ],
     "supercent": 2,
-    "rank": 496,
+    "rank": 497,
     "superrank": 777,
     "identity_rank": 89
   },
@@ -11784,8 +11759,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 1033,
-    "superrank": 1052,
+    "rank": 1032,
+    "superrank": 1051,
     "identity_rank": 98
   },
   "Hushbringer": {
@@ -11809,8 +11784,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 986,
-    "superrank": 1015,
+    "rank": 985,
+    "superrank": 1014,
     "identity_rank": 95
   },
   "Hushwood Verge": {
@@ -11831,7 +11806,7 @@ const cards =
       "Land"
     ],
     "supercent": 3,
-    "rank": 972,
+    "rank": 971,
     "superrank": 674,
     "identity_rank": 18
   },
@@ -11850,8 +11825,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1235,
-    "superrank": 1172,
+    "rank": 1234,
+    "superrank": 1171,
     "identity_rank": 212
   },
   "Icatian Moneychanger": {
@@ -11875,8 +11850,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1105,
-    "superrank": 1097,
+    "rank": 1104,
+    "superrank": 1096,
     "identity_rank": 105
   },
   "Ifnir Deadlands": {
@@ -11896,9 +11871,9 @@ const cards =
       "Land"
     ],
     "supercent": 1,
-    "rank": 990,
-    "superrank": 1019,
-    "identity_rank": 133
+    "rank": 989,
+    "superrank": 1018,
+    "identity_rank": 132
   },
   "Ignite the Future": {
     "img": "https://cards.scryfall.io/large/front/5/a/5a9472e0-1a6d-47f7-91eb-9bdb000e1f1b.jpg?1783932806",
@@ -11946,7 +11921,7 @@ const cards =
       "Creature"
     ],
     "supercent": 78,
-    "rank": 224,
+    "rank": 225,
     "superrank": 54,
     "identity_rank": 1
   },
@@ -11969,9 +11944,9 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1004,
-    "superrank": 1037,
-    "identity_rank": 147
+    "rank": 1003,
+    "superrank": 1036,
+    "identity_rank": 146
   },
   "Imperial Recruiter": {
     "img": "https://cards.scryfall.io/large/front/1/c/1c473253-3992-4cc1-8b46-5d1da308c537.jpg?1783946106",
@@ -12042,8 +12017,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 17,
-    "rank": 189,
-    "superrank": 228,
+    "rank": 188,
+    "superrank": 229,
     "identity_rank": 48
   },
   "Impulse": {
@@ -12065,8 +12040,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1163,
-    "superrank": 1125,
+    "rank": 1162,
+    "superrank": 1124,
     "identity_rank": 206
   },
   "Impulsive Pilferer": {
@@ -12091,7 +12066,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 366,
-    "superrank": 350,
+    "superrank": 351,
     "identity_rank": 34
   },
   "Incubation Druid": {
@@ -12116,7 +12091,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 763,
-    "superrank": 599,
+    "superrank": 598,
     "identity_rank": 71
   },
   "Infernal Plunge": {
@@ -12138,8 +12113,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 10,
-    "rank": 318,
-    "superrank": 319,
+    "rank": 319,
+    "superrank": 321,
     "identity_rank": 25
   },
   "Ingenious Infiltrator": {
@@ -12165,7 +12140,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1065,
+    "rank": 1064,
     "superrank": 857,
     "identity_rank": 22
   },
@@ -12190,8 +12165,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1066,
-    "superrank": 1071,
+    "rank": 1065,
+    "superrank": 1070,
     "identity_rank": 179
   },
   "Ingot Chewer": {
@@ -12215,9 +12190,9 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 671,
-    "superrank": 644,
-    "identity_rank": 104
+    "rank": 670,
+    "superrank": 643,
+    "identity_rank": 103
   },
   "Inkmoth Nexus": {
     "img": "https://cards.scryfall.io/large/front/e/c/ec50c1c3-885e-47d3-ada7-cc0edbf09df1.jpg?1783941359",
@@ -12234,8 +12209,8 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1005,
-    "superrank": 1229,
+    "rank": 1004,
+    "superrank": 1228,
     "identity_rank": 185
   },
   "Innkeeper's Talent": {
@@ -12257,7 +12232,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 2,
-    "rank": 1121,
+    "rank": 1120,
     "superrank": 879,
     "identity_rank": 125
   },
@@ -12305,7 +12280,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 3,
-    "rank": 1122,
+    "rank": 1121,
     "superrank": 723,
     "identity_rank": 15
   },
@@ -12397,9 +12372,9 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 923,
-    "superrank": 973,
-    "identity_rank": 122
+    "rank": 922,
+    "superrank": 972,
+    "identity_rank": 121
   },
   "Intuition": {
     "img": "https://cards.scryfall.io/large/front/c/9/c99f6785-e5a1-4fdc-9fb5-e1a372e7e848.jpg?1783946654",
@@ -12439,8 +12414,8 @@ const cards =
       "Battle"
     ],
     "supercent": 0,
-    "rank": 1243,
-    "superrank": 1191,
+    "rank": 1242,
+    "superrank": 1190,
     "identity_rank": 141
   },
   "Inventors' Fair": {
@@ -12460,7 +12435,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 382,
-    "superrank": 586,
+    "superrank": 585,
     "identity_rank": 72
   },
   "Ioreth of the Healing House": {
@@ -12485,8 +12460,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1026,
-    "superrank": 1050,
+    "rank": 1025,
+    "superrank": 1049,
     "identity_rank": 171
   },
   "Ipnu Rivulet": {
@@ -12506,8 +12481,8 @@ const cards =
       "Land"
     ],
     "supercent": 1,
-    "rank": 1145,
-    "superrank": 1117,
+    "rank": 1144,
+    "superrank": 1116,
     "identity_rank": 205
   },
   "Island": {
@@ -12528,9 +12503,9 @@ const cards =
       "Land"
     ],
     "supercent": 35,
-    "rank": 105,
-    "superrank": 140,
-    "identity_rank": 22
+    "rank": 106,
+    "superrank": 141,
+    "identity_rank": 23
   },
   "Isochron Scepter": {
     "img": "https://cards.scryfall.io/large/front/8/7/878b0159-6917-45d3-b9ea-562ac49f0b8f.jpg?1783944517",
@@ -12547,9 +12522,9 @@ const cards =
       "Artifact"
     ],
     "supercent": 9,
-    "rank": 225,
-    "superrank": 332,
-    "identity_rank": 48
+    "rank": 226,
+    "superrank": 334,
+    "identity_rank": 49
   },
   "Izzet Signet": {
     "img": "https://cards.scryfall.io/large/front/a/b/ab29ff99-b246-49e8-bb77-c7906b502232.jpg?1783926553",
@@ -12570,7 +12545,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 396,
-    "superrank": 297,
+    "superrank": 298,
     "identity_rank": 8
   },
   "Jaxis, the Troublemaker": {
@@ -12595,9 +12570,9 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 646,
-    "superrank": 630,
-    "identity_rank": 98
+    "rank": 645,
+    "superrank": 629,
+    "identity_rank": 97
   },
   "Jeska's Will": {
     "img": "https://cards.scryfall.io/large/front/e/6/e6b4d78f-af3e-4210-8886-231a40a6bd98.jpg?1783928610",
@@ -12637,9 +12612,9 @@ const cards =
       "Artifact"
     ],
     "supercent": 5,
-    "rank": 327,
-    "superrank": 505,
-    "identity_rank": 61
+    "rank": 328,
+    "superrank": 506,
+    "identity_rank": 62
   },
   "Jeweled Amulet": {
     "img": "https://cards.scryfall.io/large/front/d/3/d3656079-0b27-4169-a792-2629eff8ea56.jpg?1785759368",
@@ -12684,8 +12659,8 @@ const cards =
       "Creature"
     ],
     "supercent": 4,
-    "rank": 1221,
-    "superrank": 607,
+    "rank": 1220,
+    "superrank": 606,
     "identity_rank": 12
   },
   "Joraga Treespeaker": {
@@ -12709,7 +12684,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1151,
+    "rank": 1150,
     "superrank": 890,
     "identity_rank": 130
   },
@@ -12735,8 +12710,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1222,
-    "superrank": 1160,
+    "rank": 1221,
+    "superrank": 1159,
     "identity_rank": 180
   },
   "K'rrik, Son of Yawgmoth": {
@@ -12761,8 +12736,8 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 672,
-    "superrank": 645,
+    "rank": 671,
+    "superrank": 644,
     "identity_rank": 94
   },
   "Kaito, Bane of Nightmares": {
@@ -12787,7 +12762,7 @@ const cards =
       "Planeswalker"
     ],
     "supercent": 2,
-    "rank": 1067,
+    "rank": 1066,
     "superrank": 858,
     "identity_rank": 23
   },
@@ -12813,7 +12788,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 376,
-    "superrank": 355,
+    "superrank": 356,
     "identity_rank": 30
   },
   "Karn, the Great Creator": {
@@ -12832,8 +12807,8 @@ const cards =
       "Planeswalker"
     ],
     "supercent": 1,
-    "rank": 686,
-    "superrank": 983,
+    "rank": 685,
+    "superrank": 982,
     "identity_rank": 135
   },
   "Karplusan Forest": {
@@ -12855,7 +12830,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 847,
-    "superrank": 558,
+    "superrank": 557,
     "identity_rank": 11
   },
   "Kataki, War's Wage": {
@@ -12880,8 +12855,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 973,
-    "superrank": 1008,
+    "rank": 972,
+    "superrank": 1007,
     "identity_rank": 89
   },
   "Katilda, Dawnhart Prime": {
@@ -12933,9 +12908,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1044,
-    "superrank": 1059,
-    "identity_rank": 154
+    "rank": 1043,
+    "superrank": 1058,
+    "identity_rank": 153
   },
   "Kediss, Emberclaw Familiar": {
     "img": "https://cards.scryfall.io/large/front/f/6/f606ebf1-483d-4331-b16a-9fb6f591a39f.jpg?1783928811",
@@ -12982,7 +12957,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 2,
-    "rank": 936,
+    "rank": 935,
     "superrank": 796,
     "identity_rank": 96
   },
@@ -13005,7 +12980,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 2,
-    "rank": 987,
+    "rank": 986,
     "superrank": 830,
     "identity_rank": 105
   },
@@ -13030,8 +13005,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1045,
-    "superrank": 1060,
+    "rank": 1044,
+    "superrank": 1059,
     "identity_rank": 159
   },
   "Kiki-Jiki, Mirror Breaker": {
@@ -13057,7 +13032,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 377,
-    "superrank": 356,
+    "superrank": 357,
     "identity_rank": 37
   },
   "Kinnan, Bonder Prodigy": {
@@ -13110,7 +13085,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 619,
+    "rank": 618,
     "superrank": 747,
     "identity_rank": 117
   },
@@ -13137,7 +13112,7 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 1106,
+    "rank": 1105,
     "superrank": 720,
     "identity_rank": 26
   },
@@ -13164,7 +13139,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 705,
-    "superrank": 579,
+    "superrank": 578,
     "identity_rank": 64
   },
   "Kozilek, Butcher of Truth": {
@@ -13185,8 +13160,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1152,
-    "superrank": 1245,
+    "rank": 1151,
+    "superrank": 1244,
     "identity_rank": 199
   },
   "Krark's Thumb": {
@@ -13205,8 +13180,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1168,
-    "superrank": 1247,
+    "rank": 1167,
+    "superrank": 1246,
     "identity_rank": 201
   },
   "Krark-Clan Ironworks": {
@@ -13224,8 +13199,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1199,
-    "superrank": 1255,
+    "rank": 1198,
+    "superrank": 1254,
     "identity_rank": 209
   },
   "Krosan Wayfarer": {
@@ -13249,7 +13224,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1184,
+    "rank": 1183,
     "superrank": 898,
     "identity_rank": 136
   },
@@ -13346,8 +13321,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 974,
-    "superrank": 1009,
+    "rank": 973,
+    "superrank": 1008,
     "identity_rank": 90
   },
   "Last Chance": {
@@ -13441,8 +13416,8 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 486,
-    "superrank": 625,
+    "rank": 487,
+    "superrank": 624,
     "identity_rank": 98
   },
   "Legion Loyalist": {
@@ -13466,8 +13441,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1223,
-    "superrank": 1161,
+    "rank": 1222,
+    "superrank": 1160,
     "identity_rank": 181
   },
   "Legion Warboss": {
@@ -13491,8 +13466,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1211,
-    "superrank": 1149,
+    "rank": 1210,
+    "superrank": 1148,
     "identity_rank": 178
   },
   "Legolas's Quick Reflexes": {
@@ -13540,8 +13515,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1212,
-    "superrank": 1150,
+    "rank": 1211,
+    "superrank": 1149,
     "identity_rank": 111
   },
   "Leonin Arbiter": {
@@ -13565,8 +13540,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 975,
-    "superrank": 1010,
+    "rank": 974,
+    "superrank": 1009,
     "identity_rank": 91
   },
   "Leonin Relic-Warder": {
@@ -13590,8 +13565,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 960,
-    "superrank": 1003,
+    "rank": 959,
+    "superrank": 1002,
     "identity_rank": 86
   },
   "Leyline of Abundance": {
@@ -13613,7 +13588,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 2,
-    "rank": 1107,
+    "rank": 1106,
     "superrank": 871,
     "identity_rank": 117
   },
@@ -13661,8 +13636,8 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 540,
-    "superrank": 522,
+    "rank": 541,
+    "superrank": 523,
     "identity_rank": 79
   },
   "Life from the Loam": {
@@ -13685,7 +13660,7 @@ const cards =
     ],
     "supercent": 8,
     "rank": 412,
-    "superrank": 369,
+    "superrank": 370,
     "identity_rank": 45
   },
   "Life's Legacy": {
@@ -13708,7 +13683,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 748,
-    "superrank": 597,
+    "superrank": 596,
     "identity_rank": 69
   },
   "Lifecraft Engine": {
@@ -13728,7 +13703,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 2,
-    "rank": 541,
+    "rank": 542,
     "superrank": 805,
     "identity_rank": 104
   },
@@ -13751,8 +13726,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 1164,
-    "superrank": 1126,
+    "rank": 1163,
+    "superrank": 1125,
     "identity_rank": 165
   },
   "Lightning Bolt": {
@@ -13825,8 +13800,8 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 503,
-    "superrank": 500,
+    "rank": 504,
+    "superrank": 501,
     "identity_rank": 44
   },
   "Lion's Eye Diamond": {
@@ -13863,7 +13838,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 2,
-    "rank": 542,
+    "rank": 543,
     "superrank": 806,
     "identity_rank": 105
   },
@@ -13911,7 +13886,7 @@ const cards =
       "Creature"
     ],
     "supercent": 29,
-    "rank": 185,
+    "rank": 184,
     "superrank": 166,
     "identity_rank": 21
   },
@@ -13933,7 +13908,7 @@ const cards =
       "Land"
     ],
     "supercent": 3,
-    "rank": 1153,
+    "rank": 1152,
     "superrank": 728,
     "identity_rank": 17
   },
@@ -13956,9 +13931,9 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1023,
-    "superrank": 1049,
-    "identity_rank": 153
+    "rank": 1022,
+    "superrank": 1048,
+    "identity_rank": 152
   },
   "Loran of the Third Path": {
     "img": "https://cards.scryfall.io/large/front/f/3/f35a0fc1-790e-4f47-b756-a6b4b298e299.jpg?1783919989",
@@ -13982,8 +13957,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 956,
-    "superrank": 1001,
+    "rank": 955,
+    "superrank": 1000,
     "identity_rank": 85
   },
   "Lotho, Corrupt Shirriff": {
@@ -14010,7 +13985,7 @@ const cards =
       "Creature"
     ],
     "supercent": 82,
-    "rank": 97,
+    "rank": 96,
     "superrank": 45,
     "identity_rank": 2
   },
@@ -14054,8 +14029,8 @@ const cards =
       "Creature"
     ],
     "supercent": 4,
-    "rank": 653,
-    "superrank": 565,
+    "rank": 652,
+    "superrank": 564,
     "identity_rank": 59
   },
   "Lotus Field": {
@@ -14074,7 +14049,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 869,
-    "superrank": 1192,
+    "superrank": 1191,
     "identity_rank": 165
   },
   "Lotus Petal": {
@@ -14115,8 +14090,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1015,
-    "superrank": 1046,
+    "rank": 1014,
+    "superrank": 1045,
     "identity_rank": 168
   },
   "Loyal Apprentice": {
@@ -14140,9 +14115,9 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 618,
+    "rank": 617,
     "superrank": 553,
-    "identity_rank": 90
+    "identity_rank": 89
   },
   "Lumra, Bellow of the Woods": {
     "img": "https://cards.scryfall.io/large/front/b/4/b43b3c33-aa44-4001-87ff-695bf04f51be.jpg?1783910756",
@@ -14166,7 +14141,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1185,
+    "rank": 1184,
     "superrank": 899,
     "identity_rank": 137
   },
@@ -14194,7 +14169,7 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 636,
+    "rank": 635,
     "superrank": 491,
     "identity_rank": 7
   },
@@ -14216,8 +14191,8 @@ const cards =
       "Land"
     ],
     "supercent": 10,
-    "rank": 489,
-    "superrank": 318,
+    "rank": 490,
+    "superrank": 320,
     "identity_rank": 10
   },
   "Luxury Suite": {
@@ -14282,8 +14257,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1142,
-    "superrank": 1115,
+    "rank": 1141,
+    "superrank": 1114,
     "identity_rank": 203
   },
   "Magda, Brazen Outlaw": {
@@ -14308,8 +14283,8 @@ const cards =
       "Creature"
     ],
     "supercent": 9,
-    "rank": 342,
-    "superrank": 337,
+    "rank": 343,
+    "superrank": 338,
     "identity_rank": 29
   },
   "Magda, the Hoardmaster": {
@@ -14335,7 +14310,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 371,
-    "superrank": 351,
+    "superrank": 352,
     "identity_rank": 35
   },
   "Magnetic Theft": {
@@ -14357,8 +14332,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1200,
-    "superrank": 1142,
+    "rank": 1199,
+    "superrank": 1141,
     "identity_rank": 174
   },
   "Magus of the Moon": {
@@ -14382,8 +14357,8 @@ const cards =
       "Creature"
     ],
     "supercent": 10,
-    "rank": 330,
-    "superrank": 326,
+    "rank": 331,
+    "superrank": 328,
     "identity_rank": 28
   },
   "Malakir Rebirth": {
@@ -14403,9 +14378,9 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1260,
-    "superrank": 1228,
-    "identity_rank": 178
+    "rank": 1259,
+    "superrank": 1227,
+    "identity_rank": 177
   },
   "Malevolent Hermit": {
     "img": "https://cards.scryfall.io/large/front/e/7/e79269af-63eb-43d2-afee-c38fa14a0c5b.jpg?1783925642",
@@ -14422,8 +14397,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1240,
-    "superrank": 1177,
+    "rank": 1239,
+    "superrank": 1176,
     "identity_rank": 214
   },
   "Malevolent Rumble": {
@@ -14446,7 +14421,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 743,
-    "superrank": 594,
+    "superrank": 593,
     "identity_rank": 66
   },
   "Mana Confluence": {
@@ -14554,8 +14529,8 @@ const cards =
       "Instant"
     ],
     "supercent": 9,
-    "rank": 629,
-    "superrank": 338,
+    "rank": 628,
+    "superrank": 339,
     "identity_rank": 6
   },
   "Manglehorn": {
@@ -14580,7 +14555,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 693,
-    "superrank": 576,
+    "superrank": 575,
     "identity_rank": 62
   },
   "Manifold Key": {
@@ -14622,7 +14597,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 243,
-    "superrank": 294,
+    "superrank": 295,
     "identity_rank": 61
   },
   "Marsh Flats": {
@@ -14682,7 +14657,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 2,
-    "rank": 543,
+    "rank": 544,
     "superrank": 807,
     "identity_rank": 106
   },
@@ -14705,8 +14680,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 3,
-    "rank": 640,
-    "superrank": 624,
+    "rank": 639,
+    "superrank": 623,
     "identity_rank": 90
   },
   "Master of Dark Rites": {
@@ -14730,9 +14705,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 924,
-    "superrank": 974,
-    "identity_rank": 123
+    "rank": 923,
+    "superrank": 973,
+    "identity_rank": 122
   },
   "Mastermind's Acquisition": {
     "img": "https://cards.scryfall.io/large/front/2/f/2f00f09b-a113-460e-ac2f-d3988a83179e.jpg?1783935310",
@@ -14754,7 +14729,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 581,
-    "superrank": 587,
+    "superrank": 586,
     "identity_rank": 82
   },
   "Mausoleum Wanderer": {
@@ -14778,8 +14753,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1057,
-    "superrank": 1065,
+    "rank": 1056,
+    "superrank": 1064,
     "identity_rank": 177
   },
   "Mayhem Devil": {
@@ -14827,8 +14802,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1058,
-    "superrank": 1238,
+    "rank": 1057,
+    "superrank": 1237,
     "identity_rank": 193
   },
   "Mental Misstep": {
@@ -14851,7 +14826,7 @@ const cards =
     ],
     "supercent": 98,
     "rank": 16,
-    "superrank": 6,
+    "superrank": 5,
     "identity_rank": 1
   },
   "Merchant Scroll": {
@@ -14873,7 +14848,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 7,
-    "rank": 317,
+    "rank": 318,
     "superrank": 397,
     "identity_rank": 76
   },
@@ -14898,8 +14873,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1059,
-    "superrank": 1066,
+    "rank": 1058,
+    "superrank": 1065,
     "identity_rank": 178
   },
   "Metallic Mimic": {
@@ -14920,7 +14895,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 544,
+    "rank": 545,
     "superrank": 808,
     "identity_rank": 107
   },
@@ -14942,8 +14917,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1201,
-    "superrank": 1256,
+    "rank": 1200,
+    "superrank": 1255,
     "identity_rank": 210
   },
   "Metamorphosis": {
@@ -14965,7 +14940,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 6,
-    "rank": 492,
+    "rank": 493,
     "superrank": 439,
     "identity_rank": 50
   },
@@ -14990,8 +14965,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1123,
-    "superrank": 1101,
+    "rank": 1122,
+    "superrank": 1100,
     "identity_rank": 108
   },
   "Meticulous Archive": {
@@ -15035,8 +15010,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1165,
-    "superrank": 1127,
+    "rank": 1164,
+    "superrank": 1126,
     "identity_rank": 166
   },
   "Minamo, School at Water's Edge": {
@@ -15103,8 +15078,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 1035,
-    "superrank": 1054,
+    "rank": 1034,
+    "superrank": 1053,
     "identity_rank": 172
   },
   "Mind Stone": {
@@ -15123,7 +15098,7 @@ const cards =
     ],
     "supercent": 1,
     "rank": 720,
-    "superrank": 1020,
+    "superrank": 1019,
     "identity_rank": 142
   },
   "Mindbreak Trap": {
@@ -15168,8 +15143,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1091,
-    "superrank": 1091,
+    "rank": 1090,
+    "superrank": 1090,
     "identity_rank": 193
   },
   "Minsc & Boo, Timeless Heroes": {
@@ -15195,7 +15170,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 776,
-    "superrank": 362,
+    "superrank": 363,
     "identity_rank": 9
   },
   "Mirage Mirror": {
@@ -15236,7 +15211,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 23,
-    "rank": 149,
+    "rank": 148,
     "superrank": 192,
     "identity_rank": 35
   },
@@ -15256,7 +15231,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 871,
-    "superrank": 1193,
+    "superrank": 1192,
     "identity_rank": 166
   },
   "Miscast": {
@@ -15278,7 +15253,7 @@ const cards =
       "Instant"
     ],
     "supercent": 15,
-    "rank": 203,
+    "rank": 204,
     "superrank": 253,
     "identity_rank": 53
   },
@@ -15320,7 +15295,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 3,
-    "rank": 464,
+    "rank": 465,
     "superrank": 716,
     "identity_rank": 83
   },
@@ -15340,7 +15315,7 @@ const cards =
     ],
     "supercent": 1,
     "rank": 725,
-    "superrank": 1024,
+    "superrank": 1023,
     "identity_rank": 143
   },
   "Mishra's Workshop": {
@@ -15359,7 +15334,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 372,
-    "superrank": 573,
+    "superrank": 572,
     "identity_rank": 69
   },
   "Mistblade Shinobi": {
@@ -15383,8 +15358,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1068,
-    "superrank": 1072,
+    "rank": 1067,
+    "superrank": 1071,
     "identity_rank": 180
   },
   "Misthollow Griffin": {
@@ -15471,8 +15446,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 965,
-    "superrank": 1004,
+    "rank": 964,
+    "superrank": 1003,
     "identity_rank": 156
   },
   "Mnemonic Betrayal": {
@@ -15517,8 +15492,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 1,
-    "rank": 690,
-    "superrank": 986,
+    "rank": 689,
+    "superrank": 985,
     "identity_rank": 136
   },
   "Mockingbird": {
@@ -15543,7 +15518,7 @@ const cards =
     ],
     "supercent": 39,
     "rank": 93,
-    "superrank": 134,
+    "superrank": 133,
     "identity_rank": 20
   },
   "Mogg Salvage": {
@@ -15567,7 +15542,7 @@ const cards =
     "supercent": 5,
     "rank": 604,
     "superrank": 549,
-    "identity_rank": 89
+    "identity_rank": 88
   },
   "Molt Tender": {
     "img": "https://cards.scryfall.io/large/front/f/8/f800bf4e-4bfb-45b6-950b-c76952f52bb1.jpg?1783907868",
@@ -15660,8 +15635,8 @@ const cards =
       "Instant"
     ],
     "supercent": 5,
-    "rank": 661,
-    "superrank": 499,
+    "rank": 660,
+    "superrank": 500,
     "identity_rank": 11
   },
   "Monologue Tax": {
@@ -15683,8 +15658,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 1032,
-    "superrank": 1051,
+    "rank": 1031,
+    "superrank": 1050,
     "identity_rank": 97
   },
   "Moon-Circuit Hacker": {
@@ -15709,8 +15684,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1069,
-    "superrank": 1073,
+    "rank": 1068,
+    "superrank": 1072,
     "identity_rank": 181
   },
   "Moonsilver Key": {
@@ -15728,7 +15703,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 2,
-    "rank": 493,
+    "rank": 494,
     "superrank": 768,
     "identity_rank": 87
   },
@@ -15744,14 +15719,14 @@ const cards =
       "U"
     ],
     "name": "Morphic Pool",
-    "count": 19,
-    "percent": 17,
+    "count": 18,
+    "percent": 16,
     "types": [
       "Land"
     ],
-    "supercent": 41,
-    "rank": 140,
-    "superrank": 127,
+    "supercent": 39,
+    "rank": 149,
+    "superrank": 134,
     "identity_rank": 5
   },
   "Mothdust Changeling": {
@@ -15800,8 +15775,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1213,
-    "superrank": 1151,
+    "rank": 1212,
+    "superrank": 1150,
     "identity_rank": 112
   },
   "Mount Doom": {
@@ -15866,7 +15841,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 872,
-    "superrank": 1194,
+    "superrank": 1193,
     "identity_rank": 167
   },
   "Mox Amber": {
@@ -15947,7 +15922,7 @@ const cards =
       "Instant"
     ],
     "supercent": 15,
-    "rank": 200,
+    "rank": 201,
     "superrank": 249,
     "identity_rank": 51
   },
@@ -15967,7 +15942,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 373,
-    "superrank": 574,
+    "superrank": 573,
     "identity_rank": 70
   },
   "Myr Moonvessel": {
@@ -15988,8 +15963,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 925,
-    "superrank": 1216,
+    "rank": 924,
+    "superrank": 1215,
     "identity_rank": 178
   },
   "Myrel, Shield of Argive": {
@@ -16014,8 +15989,8 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 627,
-    "superrank": 612,
+    "rank": 626,
+    "superrank": 611,
     "identity_rank": 54
   },
   "Mystic Remora": {
@@ -16038,7 +16013,7 @@ const cards =
     ],
     "supercent": 97,
     "rank": 17,
-    "superrank": 9,
+    "superrank": 8,
     "identity_rank": 2
   },
   "Mystic Sanctuary": {
@@ -16058,8 +16033,8 @@ const cards =
       "Land"
     ],
     "supercent": 1,
-    "rank": 1138,
-    "superrank": 1113,
+    "rank": 1137,
+    "superrank": 1112,
     "identity_rank": 201
   },
   "Mystical Tutor": {
@@ -16137,8 +16112,8 @@ const cards =
       "Creature"
     ],
     "supercent": 11,
-    "rank": 1027,
-    "superrank": 308,
+    "rank": 1026,
+    "superrank": 309,
     "identity_rank": 1
   },
   "Nanogene Conversion": {
@@ -16160,8 +16135,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 1070,
-    "superrank": 1074,
+    "rank": 1069,
+    "superrank": 1073,
     "identity_rank": 182
   },
   "Narset's Reversal": {
@@ -16183,8 +16158,8 @@ const cards =
       "Instant"
     ],
     "supercent": 3,
-    "rank": 519,
-    "superrank": 658,
+    "rank": 520,
+    "superrank": 657,
     "identity_rank": 103
   },
   "Narset, Parter of Veils": {
@@ -16279,7 +16254,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 2,
-    "rank": 1108,
+    "rank": 1107,
     "superrank": 872,
     "identity_rank": 118
   },
@@ -16302,7 +16277,7 @@ const cards =
       "Instant"
     ],
     "supercent": 2,
-    "rank": 1095,
+    "rank": 1094,
     "superrank": 867,
     "identity_rank": 114
   },
@@ -16350,7 +16325,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 304,
-    "superrank": 333,
+    "superrank": 335,
     "identity_rank": 39
   },
   "Necromancy": {
@@ -16443,8 +16418,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 1186,
-    "superrank": 1139,
+    "rank": 1185,
+    "superrank": 1138,
     "identity_rank": 171
   },
   "Needleverge Pathway": {
@@ -16465,8 +16440,8 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1263,
-    "superrank": 1262,
+    "rank": 1262,
+    "superrank": 1261,
     "identity_rank": 14
   },
   "Neoform": {
@@ -16491,7 +16466,7 @@ const cards =
     ],
     "supercent": 41,
     "rank": 180,
-    "superrank": 130,
+    "superrank": 129,
     "identity_rank": 4
   },
   "Nested Shambler": {
@@ -16515,9 +16490,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1006,
-    "superrank": 1038,
-    "identity_rank": 148
+    "rank": 1005,
+    "superrank": 1037,
+    "identity_rank": 147
   },
   "Nezahal, Primal Tide": {
     "img": "https://cards.scryfall.io/large/front/4/8/48eba418-94ab-46a3-958c-4d5058fc2bcd.jpg?1783935322",
@@ -16542,7 +16517,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 280,
-    "superrank": 334,
+    "superrank": 336,
     "identity_rank": 68
   },
   "Nicol Bolas, Dragon-God": {
@@ -16569,7 +16544,7 @@ const cards =
       "Planeswalker"
     ],
     "supercent": 5,
-    "rank": 1016,
+    "rank": 1015,
     "superrank": 542,
     "identity_rank": 1
   },
@@ -16594,9 +16569,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 929,
-    "superrank": 978,
-    "identity_rank": 127
+    "rank": 928,
+    "superrank": 977,
+    "identity_rank": 126
   },
   "Ninja of the Deep Hours": {
     "img": "https://cards.scryfall.io/large/front/2/1/2101b32f-2a7f-4cfa-80a4-fdae3756a7f1.jpg?1787740935",
@@ -16619,8 +16594,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1071,
-    "superrank": 1075,
+    "rank": 1070,
+    "superrank": 1074,
     "identity_rank": 183
   },
   "Nissa, Resurgent Animist": {
@@ -16645,8 +16620,8 @@ const cards =
       "Creature"
     ],
     "supercent": 4,
-    "rank": 654,
-    "superrank": 566,
+    "rank": 653,
+    "superrank": 565,
     "identity_rank": 60
   },
   "Niv-Mizzet, Parun": {
@@ -16673,7 +16648,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1169,
+    "rank": 1168,
     "superrank": 895,
     "identity_rank": 15
   },
@@ -16720,7 +16695,7 @@ const cards =
     ],
     "supercent": 1,
     "rank": 759,
-    "superrank": 1092,
+    "superrank": 1091,
     "identity_rank": 148
   },
   "Noose Constrictor": {
@@ -16744,7 +16719,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1154,
+    "rank": 1153,
     "superrank": 891,
     "identity_rank": 131
   },
@@ -16794,7 +16769,7 @@ const cards =
       "Creature"
     ],
     "supercent": 6,
-    "rank": 471,
+    "rank": 472,
     "superrank": 430,
     "identity_rank": 11
   },
@@ -16817,9 +16792,9 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 991,
-    "superrank": 1021,
-    "identity_rank": 134
+    "rank": 990,
+    "superrank": 1020,
+    "identity_rank": 133
   },
   "Noxious Revival": {
     "img": "https://cards.scryfall.io/large/front/1/b/1bdd1243-1d14-496a-9b7a-0c5b34461361.jpg?1783941300",
@@ -16863,9 +16838,9 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 933,
-    "superrank": 981,
-    "identity_rank": 130
+    "rank": 932,
+    "superrank": 980,
+    "identity_rank": 129
   },
   "Null Rod": {
     "img": "https://cards.scryfall.io/large/front/b/c/bc45f2cb-c256-4a0f-879a-c7db5b1a0b94.jpg?1783946713",
@@ -16883,7 +16858,7 @@ const cards =
     ],
     "supercent": 1,
     "rank": 706,
-    "superrank": 1011,
+    "superrank": 1010,
     "identity_rank": 139
   },
   "Nurturing Peatland": {
@@ -16999,9 +16974,9 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 1155,
-    "superrank": 1120,
-    "identity_rank": 169
+    "rank": 1154,
+    "superrank": 1119,
+    "identity_rank": 168
   },
   "Oboro Breezecaller": {
     "img": "https://cards.scryfall.io/large/front/a/3/a382a9b8-0b19-46c2-a547-a22d6e23d0ac.jpg?1783944162",
@@ -17024,8 +16999,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1052,
-    "superrank": 1063,
+    "rank": 1051,
+    "superrank": 1062,
     "identity_rank": 175
   },
   "Oboro, Palace in the Clouds": {
@@ -17096,9 +17071,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 930,
-    "superrank": 979,
-    "identity_rank": 128
+    "rank": 929,
+    "superrank": 978,
+    "identity_rank": 127
   },
   "Ominous Cemetery": {
     "img": "https://cards.scryfall.io/large/front/e/7/e742df7f-cf92-4749-8c33-d88e5987b4c6.jpg?1783914374",
@@ -17116,7 +17091,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 873,
-    "superrank": 1195,
+    "superrank": 1194,
     "identity_rank": 168
   },
   "Ophidian Eye": {
@@ -17186,8 +17161,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1166,
-    "superrank": 1128,
+    "rank": 1165,
+    "superrank": 1127,
     "identity_rank": 207
   },
   "Orcish Bowmasters": {
@@ -17304,7 +17279,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 504,
+    "rank": 505,
     "superrank": 789,
     "identity_rank": 94
   },
@@ -17349,8 +17324,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1072,
-    "superrank": 1076,
+    "rank": 1071,
+    "superrank": 1075,
     "identity_rank": 184
   },
   "Out of Time": {
@@ -17397,9 +17372,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 997,
-    "superrank": 1029,
-    "identity_rank": 140
+    "rank": 996,
+    "superrank": 1028,
+    "identity_rank": 139
   },
   "Overgrown Tomb": {
     "img": "https://cards.scryfall.io/large/front/1/5/15c1114f-5f7c-4ecf-8aac-e48853df008b.jpg?1783913179",
@@ -17491,9 +17466,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 931,
-    "superrank": 980,
-    "identity_rank": 129
+    "rank": 930,
+    "superrank": 979,
+    "identity_rank": 128
   },
   "Pact of Negation": {
     "img": "https://cards.scryfall.io/large/front/c/c/cca467a2-a2b3-4bdf-9d60-62979f675347.jpg?1783943120",
@@ -17534,7 +17509,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 848,
-    "superrank": 1180,
+    "superrank": 1179,
     "identity_rank": 155
   },
   "Paradise Mantle": {
@@ -17553,7 +17528,7 @@ const cards =
     ],
     "supercent": 1,
     "rank": 781,
-    "superrank": 1135,
+    "superrank": 1134,
     "identity_rank": 149
   },
   "Parting Gust": {
@@ -17575,8 +17550,8 @@ const cards =
       "Instant"
     ],
     "supercent": 3,
-    "rank": 658,
-    "superrank": 633,
+    "rank": 657,
+    "superrank": 632,
     "identity_rank": 57
   },
   "Party Thrasher": {
@@ -17669,7 +17644,7 @@ const cards =
       "Instant"
     ],
     "supercent": 22,
-    "rank": 199,
+    "rank": 200,
     "superrank": 201,
     "identity_rank": 13
   },
@@ -17694,9 +17669,9 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 673,
-    "superrank": 646,
-    "identity_rank": 105
+    "rank": 672,
+    "superrank": 645,
+    "identity_rank": 104
   },
   "Pattern of Rebirth": {
     "img": "https://cards.scryfall.io/large/front/9/f/9f23c4f4-a191-4225-a3b7-dab5b1462922.jpg?1783946060",
@@ -17718,7 +17693,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 697,
-    "superrank": 577,
+    "superrank": 576,
     "identity_rank": 63
   },
   "Peat Bog": {
@@ -17739,7 +17714,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 571,
-    "superrank": 578,
+    "superrank": 577,
     "identity_rank": 76
   },
   "Peer into the Abyss": {
@@ -17806,8 +17781,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 944,
-    "superrank": 992,
+    "rank": 943,
+    "superrank": 991,
     "identity_rank": 157
   },
   "Personal Tutor": {
@@ -17830,7 +17805,7 @@ const cards =
     ],
     "supercent": 5,
     "rank": 407,
-    "superrank": 494,
+    "superrank": 495,
     "identity_rank": 89
   },
   "Pest Control": {
@@ -17854,7 +17829,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 2,
-    "rank": 1036,
+    "rank": 1035,
     "superrank": 845,
     "identity_rank": 13
   },
@@ -17929,7 +17904,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 350,
-    "superrank": 344,
+    "superrank": 345,
     "identity_rank": 28
   },
   "Phyrexian Altar": {
@@ -17948,7 +17923,7 @@ const cards =
     ],
     "supercent": 3,
     "rank": 418,
-    "superrank": 647,
+    "superrank": 646,
     "identity_rank": 75
   },
   "Phyrexian Censor": {
@@ -17994,8 +17969,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1174,
-    "superrank": 1248,
+    "rank": 1173,
+    "superrank": 1247,
     "identity_rank": 202
   },
   "Phyrexian Metamorph": {
@@ -18043,7 +18018,7 @@ const cards =
     ],
     "supercent": 1,
     "rank": 793,
-    "superrank": 1152,
+    "superrank": 1151,
     "identity_rank": 152
   },
   "Phyrexian Tower": {
@@ -18086,9 +18061,9 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 323,
-    "superrank": 498,
-    "identity_rank": 60
+    "rank": 324,
+    "superrank": 499,
+    "identity_rank": 61
   },
   "Pia and Kiran Nalaar": {
     "img": "https://cards.scryfall.io/large/front/0/d/0dcafa9e-3637-42ca-bdb2-45a2b5da7294.jpg?1783938327",
@@ -18112,8 +18087,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1224,
-    "superrank": 1162,
+    "rank": 1223,
+    "superrank": 1161,
     "identity_rank": 182
   },
   "Pick Your Poison": {
@@ -18135,7 +18110,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 2,
-    "rank": 976,
+    "rank": 975,
     "superrank": 828,
     "identity_rank": 103
   },
@@ -18154,8 +18129,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1252,
-    "superrank": 1213,
+    "rank": 1251,
+    "superrank": 1212,
     "identity_rank": 188
   },
   "Pirate's Pillage": {
@@ -18197,7 +18172,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 874,
-    "superrank": 1196,
+    "superrank": 1195,
     "identity_rank": 169
   },
   "Plains": {
@@ -18218,7 +18193,7 @@ const cards =
       "Land"
     ],
     "supercent": 22,
-    "rank": 204,
+    "rank": 205,
     "superrank": 203,
     "identity_rank": 14
   },
@@ -18241,7 +18216,7 @@ const cards =
     ],
     "supercent": 96,
     "rank": 119,
-    "superrank": 18,
+    "superrank": 17,
     "identity_rank": 1
   },
   "Plaza of Heroes": {
@@ -18260,7 +18235,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 369,
-    "superrank": 571,
+    "superrank": 570,
     "identity_rank": 68
   },
   "Plundering Barbarian": {
@@ -18284,8 +18259,8 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 545,
-    "superrank": 523,
+    "rank": 546,
+    "superrank": 524,
     "identity_rank": 80
   },
   "Plunge into Darkness": {
@@ -18351,7 +18326,7 @@ const cards =
       "Creature"
     ],
     "supercent": 14,
-    "rank": 212,
+    "rank": 213,
     "superrank": 261,
     "identity_rank": 56
   },
@@ -18443,8 +18418,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 3,
-    "rank": 628,
-    "superrank": 614,
+    "rank": 627,
+    "superrank": 613,
     "identity_rank": 55
   },
   "Portal to Phyrexia": {
@@ -18462,7 +18437,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 2,
-    "rank": 546,
+    "rank": 547,
     "superrank": 809,
     "identity_rank": 108
   },
@@ -18485,7 +18460,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 3,
-    "rank": 614,
+    "rank": 613,
     "superrank": 726,
     "identity_rank": 116
   },
@@ -18508,8 +18483,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 5,
-    "rank": 512,
-    "superrank": 506,
+    "rank": 513,
+    "superrank": 507,
     "identity_rank": 65
   },
   "Poxwalkers": {
@@ -18533,8 +18508,8 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 674,
-    "superrank": 648,
+    "rank": 673,
+    "superrank": 647,
     "identity_rank": 95
   },
   "Praetor's Grasp": {
@@ -18632,7 +18607,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 961,
+    "rank": 960,
     "superrank": 822,
     "identity_rank": 12
   },
@@ -18682,8 +18657,8 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 509,
-    "superrank": 503,
+    "rank": 510,
+    "superrank": 504,
     "identity_rank": 63
   },
   "Prismatic Vista": {
@@ -18720,7 +18695,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 2,
-    "rank": 474,
+    "rank": 475,
     "superrank": 755,
     "identity_rank": 85
   },
@@ -18768,8 +18743,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 949,
-    "superrank": 996,
+    "rank": 948,
+    "superrank": 995,
     "identity_rank": 160
   },
   "Prosper, Tome-Bound": {
@@ -18796,7 +18771,7 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 1046,
+    "rank": 1045,
     "superrank": 707,
     "identity_rank": 14
   },
@@ -18821,8 +18796,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1073,
-    "superrank": 1077,
+    "rank": 1072,
+    "superrank": 1076,
     "identity_rank": 185
   },
   "Protean Hulk": {
@@ -18846,7 +18821,7 @@ const cards =
       "Creature"
     ],
     "supercent": 6,
-    "rank": 483,
+    "rank": 484,
     "superrank": 435,
     "identity_rank": 49
   },
@@ -18919,8 +18894,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1109,
-    "superrank": 1098,
+    "rank": 1108,
+    "superrank": 1097,
     "identity_rank": 106
   },
   "Putrid Imp": {
@@ -18944,9 +18919,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1156,
-    "superrank": 1121,
-    "identity_rank": 170
+    "rank": 1155,
+    "superrank": 1120,
+    "identity_rank": 169
   },
   "Pyretic Ritual": {
     "img": "https://cards.scryfall.io/large/front/1/e/1e577638-a7ed-4bcc-90fb-0cffe87d5a28.jpg?1783941802",
@@ -19061,7 +19036,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1110,
+    "rank": 1109,
     "superrank": 873,
     "identity_rank": 119
   },
@@ -19110,7 +19085,7 @@ const cards =
       "Instant"
     ],
     "supercent": 16,
-    "rank": 208,
+    "rank": 209,
     "superrank": 233,
     "identity_rank": 23
   },
@@ -19132,7 +19107,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 6,
-    "rank": 663,
+    "rank": 662,
     "superrank": 443,
     "identity_rank": 11
   },
@@ -19161,7 +19136,7 @@ const cards =
     ],
     "supercent": 3,
     "rank": 808,
-    "superrank": 615,
+    "superrank": 614,
     "identity_rank": 13
   },
   "Ramunap Excavator": {
@@ -19185,7 +19160,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1157,
+    "rank": 1156,
     "superrank": 892,
     "identity_rank": 132
   },
@@ -19206,8 +19181,8 @@ const cards =
       "Land"
     ],
     "supercent": 1,
-    "rank": 941,
-    "superrank": 989,
+    "rank": 940,
+    "superrank": 988,
     "identity_rank": 154
   },
   "Ranger-Captain of Eos": {
@@ -19254,8 +19229,8 @@ const cards =
       "Instant"
     ],
     "supercent": 3,
-    "rank": 515,
-    "superrank": 656,
+    "rank": 516,
+    "superrank": 655,
     "identity_rank": 102
   },
   "Raucous Theater": {
@@ -19276,7 +19251,7 @@ const cards =
       "Land"
     ],
     "supercent": 3,
-    "rank": 1179,
+    "rank": 1178,
     "superrank": 736,
     "identity_rank": 16
   },
@@ -19303,7 +19278,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 307,
-    "superrank": 335,
+    "superrank": 337,
     "identity_rank": 40
   },
   "Razorgrass Ambush": {
@@ -19323,8 +19298,8 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1264,
-    "superrank": 1263,
+    "rank": 1263,
+    "superrank": 1262,
     "identity_rank": 122
   },
   "Razorkin Needlehead": {
@@ -19348,7 +19323,7 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 480,
+    "rank": 481,
     "superrank": 488,
     "identity_rank": 58
   },
@@ -19370,7 +19345,7 @@ const cards =
       "Land"
     ],
     "supercent": 3,
-    "rank": 977,
+    "rank": 976,
     "superrank": 676,
     "identity_rank": 19
   },
@@ -19443,9 +19418,9 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 633,
-    "superrank": 619,
-    "identity_rank": 94
+    "rank": 632,
+    "superrank": 618,
+    "identity_rank": 93
   },
   "Reckless Handling": {
     "img": "https://cards.scryfall.io/large/front/7/2/72c41c82-937e-483a-97bf-58a14401bf11.jpg?1783916472",
@@ -19466,8 +19441,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 1012,
-    "superrank": 1044,
+    "rank": 1011,
+    "superrank": 1043,
     "identity_rank": 157
   },
   "Recruiter of the Guard": {
@@ -19491,7 +19466,7 @@ const cards =
       "Creature"
     ],
     "supercent": 7,
-    "rank": 467,
+    "rank": 468,
     "superrank": 429,
     "identity_rank": 40
   },
@@ -19542,8 +19517,8 @@ const cards =
       "Creature"
     ],
     "supercent": 4,
-    "rank": 1024,
-    "superrank": 591,
+    "rank": 1023,
+    "superrank": 590,
     "identity_rank": 15
   },
   "Refocus": {
@@ -19606,9 +19581,9 @@ const cards =
       "Artifact"
     ],
     "supercent": 10,
-    "rank": 215,
-    "superrank": 310,
-    "identity_rank": 44
+    "rank": 216,
+    "superrank": 312,
+    "identity_rank": 45
   },
   "Reliquary Tower": {
     "img": "https://cards.scryfall.io/large/front/f/c/fcc31eb5-d0aa-4b4d-8908-cad1bba7348a.jpg?1783919644",
@@ -19626,7 +19601,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 894,
-    "superrank": 1205,
+    "superrank": 1204,
     "identity_rank": 177
   },
   "Rending Volley": {
@@ -19694,7 +19669,7 @@ const cards =
       "Instant"
     ],
     "supercent": 7,
-    "rank": 328,
+    "rank": 329,
     "superrank": 412,
     "identity_rank": 77
   },
@@ -19718,7 +19693,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 279,
-    "superrank": 327,
+    "superrank": 329,
     "identity_rank": 67
   },
   "Rest in Peace": {
@@ -19763,8 +19738,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 950,
-    "superrank": 997,
+    "rank": 949,
+    "superrank": 996,
     "identity_rank": 161
   },
   "Retraction Helix": {
@@ -19786,7 +19761,7 @@ const cards =
       "Instant"
     ],
     "supercent": 14,
-    "rank": 209,
+    "rank": 210,
     "superrank": 260,
     "identity_rank": 55
   },
@@ -19803,15 +19778,15 @@ const cards =
       "R"
     ],
     "name": "Return the Favor",
-    "count": 3,
-    "percent": 2,
+    "count": 2,
+    "percent": 1,
     "types": [
       "Instant"
     ],
-    "supercent": 5,
-    "rank": 547,
-    "superrank": 524,
-    "identity_rank": 81
+    "supercent": 3,
+    "rank": 691,
+    "superrank": 664,
+    "identity_rank": 110
   },
   "Reverent Mantra": {
     "img": "https://cards.scryfall.io/large/front/4/8/48364e19-a3ea-4980-925f-7918e57315f1.jpg?1783945974",
@@ -19832,8 +19807,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 978,
-    "superrank": 1012,
+    "rank": 977,
+    "superrank": 1011,
     "identity_rank": 92
   },
   "Reverent Silence": {
@@ -19879,7 +19854,7 @@ const cards =
     ],
     "supercent": 96,
     "rank": 21,
-    "superrank": 16,
+    "superrank": 15,
     "identity_rank": 5
   },
   "Ricochet Trap": {
@@ -19901,8 +19876,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1202,
-    "superrank": 1143,
+    "rank": 1201,
+    "superrank": 1142,
     "identity_rank": 175
   },
   "Rings of Brighthearth": {
@@ -19920,7 +19895,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 2,
-    "rank": 615,
+    "rank": 614,
     "superrank": 883,
     "identity_rank": 124
   },
@@ -19946,9 +19921,9 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 647,
-    "superrank": 631,
-    "identity_rank": 99
+    "rank": 646,
+    "superrank": 630,
+    "identity_rank": 98
   },
   "Riptide Laboratory": {
     "img": "https://cards.scryfall.io/large/front/d/9/d993c973-2eb6-423c-8ee9-10749a751524.jpg?1783945028",
@@ -19994,7 +19969,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 764,
-    "superrank": 600,
+    "superrank": 599,
     "identity_rank": 72
   },
   "Rite of Flame": {
@@ -20039,8 +20014,8 @@ const cards =
     ],
     "supercent": 8,
     "rank": 569,
-    "superrank": 372,
-    "identity_rank": 9
+    "superrank": 373,
+    "identity_rank": 10
   },
   "Roaming Throne": {
     "img": "https://cards.scryfall.io/large/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg?1783913723",
@@ -20060,9 +20035,9 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 319,
-    "superrank": 496,
-    "identity_rank": 59
+    "rank": 320,
+    "superrank": 497,
+    "identity_rank": 60
   },
   "Roiling Vortex": {
     "img": "https://cards.scryfall.io/large/front/b/6/b64940bb-c92f-4c2f-aef6-927cdc070b13.jpg?1783929265",
@@ -20106,7 +20081,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 5,
-    "rank": 481,
+    "rank": 482,
     "superrank": 489,
     "identity_rank": 59
   },
@@ -20127,8 +20102,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1230,
-    "superrank": 1167,
+    "rank": 1229,
+    "superrank": 1166,
     "identity_rank": 26
   },
   "Root Maze": {
@@ -20151,7 +20126,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 708,
-    "superrank": 580,
+    "superrank": 579,
     "identity_rank": 65
   },
   "Rootpath Purifier": {
@@ -20201,8 +20176,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1124,
-    "superrank": 1102,
+    "rank": 1123,
+    "superrank": 1101,
     "identity_rank": 109
   },
   "Ruby Medallion": {
@@ -20220,8 +20195,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1203,
-    "superrank": 1257,
+    "rank": 1202,
+    "superrank": 1256,
     "identity_rank": 211
   },
   "Ruby, Daring Tracker": {
@@ -20324,8 +20299,8 @@ const cards =
       "Creature"
     ],
     "supercent": 4,
-    "rank": 1187,
-    "superrank": 605,
+    "rank": 1186,
+    "superrank": 604,
     "identity_rank": 17
   },
   "Sacred Foundry": {
@@ -20371,8 +20346,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1088,
-    "superrank": 1090,
+    "rank": 1087,
+    "superrank": 1089,
     "identity_rank": 101
   },
   "Sacrifice": {
@@ -20417,9 +20392,9 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 1125,
-    "superrank": 1103,
-    "identity_rank": 164
+    "rank": 1124,
+    "superrank": 1102,
+    "identity_rank": 163
   },
   "Saheeli Rai": {
     "img": "https://cards.scryfall.io/large/front/9/4/94b38464-39cd-4ee6-b9bf-a0bc1e128d9a.jpg?1783937167",
@@ -20469,7 +20444,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 687,
+    "rank": 686,
     "superrank": 795,
     "identity_rank": 122
   },
@@ -20523,7 +20498,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 740,
-    "superrank": 359,
+    "superrank": 360,
     "identity_rank": 8
   },
   "Samut, Voice of Dissent": {
@@ -20551,7 +20526,7 @@ const cards =
       "Creature"
     ],
     "supercent": 7,
-    "rank": 1028,
+    "rank": 1027,
     "superrank": 425,
     "identity_rank": 1
   },
@@ -20631,7 +20606,7 @@ const cards =
     ],
     "supercent": 8,
     "rank": 441,
-    "superrank": 373,
+    "superrank": 374,
     "identity_rank": 46
   },
   "Sanctum of Eternity": {
@@ -20650,7 +20625,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 876,
-    "superrank": 1197,
+    "superrank": 1196,
     "identity_rank": 170
   },
   "Sandstone Needle": {
@@ -20670,9 +20645,9 @@ const cards =
       "Land"
     ],
     "supercent": 3,
-    "rank": 634,
-    "superrank": 620,
-    "identity_rank": 95
+    "rank": 633,
+    "superrank": 619,
+    "identity_rank": 94
   },
   "Sapphire Medallion": {
     "img": "https://cards.scryfall.io/large/front/3/a/3ab1e253-47cb-4089-87d5-0f998025d98c.jpg?1783946601",
@@ -20689,7 +20664,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 2,
-    "rank": 616,
+    "rank": 615,
     "superrank": 884,
     "identity_rank": 125
   },
@@ -20738,7 +20713,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1074,
+    "rank": 1073,
     "superrank": 859,
     "identity_rank": 24
   },
@@ -20754,14 +20729,14 @@ const cards =
       "W"
     ],
     "name": "Savannah",
-    "count": 28,
-    "percent": 26,
+    "count": 27,
+    "percent": 25,
     "types": [
       "Land"
     ],
-    "supercent": 100,
-    "rank": 102,
-    "superrank": 2,
+    "supercent": 96,
+    "rank": 105,
+    "superrank": 18,
     "identity_rank": 1
   },
   "Saw in Half": {
@@ -20855,7 +20830,7 @@ const cards =
       "Creature"
     ],
     "supercent": 7,
-    "rank": 500,
+    "rank": 501,
     "superrank": 402,
     "identity_rank": 10
   },
@@ -20878,7 +20853,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 7,
-    "rank": 345,
+    "rank": 346,
     "superrank": 391,
     "identity_rank": 44
   },
@@ -20903,8 +20878,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1131,
-    "superrank": 1107,
+    "rank": 1130,
+    "superrank": 1106,
     "identity_rank": 195
   },
   "Scholar of the Lost Trove": {
@@ -20928,8 +20903,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 953,
-    "superrank": 999,
+    "rank": 952,
+    "superrank": 998,
     "identity_rank": 163
   },
   "Scorched Rusalka": {
@@ -20953,8 +20928,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1172,
-    "superrank": 1131,
+    "rank": 1171,
+    "superrank": 1130,
     "identity_rank": 167
   },
   "Scrawling Crawler": {
@@ -20975,8 +20950,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1047,
-    "superrank": 1234,
+    "rank": 1046,
+    "superrank": 1233,
     "identity_rank": 190
   },
   "Scroll Rack": {
@@ -20994,8 +20969,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1094,
-    "superrank": 1239,
+    "rank": 1093,
+    "superrank": 1238,
     "identity_rank": 194
   },
   "Scroll of Fate": {
@@ -21013,8 +20988,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1111,
-    "superrank": 1240,
+    "rank": 1110,
+    "superrank": 1239,
     "identity_rank": 195
   },
   "Scrubland": {
@@ -21036,7 +21011,7 @@ const cards =
     ],
     "supercent": 97,
     "rank": 83,
-    "superrank": 12,
+    "superrank": 11,
     "identity_rank": 1
   },
   "Scryb Ranger": {
@@ -21060,7 +21035,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1112,
+    "rank": 1111,
     "superrank": 874,
     "identity_rank": 120
   },
@@ -21080,7 +21055,7 @@ const cards =
     ],
     "supercent": 3,
     "rank": 428,
-    "superrank": 663,
+    "superrank": 662,
     "identity_rank": 79
   },
   "Sea Gate Restoration": {
@@ -21100,8 +21075,8 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1236,
-    "superrank": 1173,
+    "rank": 1235,
+    "superrank": 1172,
     "identity_rank": 213
   },
   "Sea of Clouds": {
@@ -21122,7 +21097,7 @@ const cards =
       "Land"
     ],
     "supercent": 27,
-    "rank": 211,
+    "rank": 212,
     "superrank": 174,
     "identity_rank": 5
   },
@@ -21284,7 +21259,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 5,
-    "rank": 475,
+    "rank": 476,
     "superrank": 482,
     "identity_rank": 55
   },
@@ -21311,7 +21286,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 355,
-    "superrank": 320,
+    "superrank": 322,
     "identity_rank": 38
   },
   "Sensei's Divining Top": {
@@ -21329,9 +21304,9 @@ const cards =
       "Artifact"
     ],
     "supercent": 10,
-    "rank": 217,
-    "superrank": 312,
-    "identity_rank": 46
+    "rank": 218,
+    "superrank": 314,
+    "identity_rank": 47
   },
   "Sephiroth, Fabled SOLDIER": {
     "img": "https://cards.scryfall.io/large/front/f/1/f150d6e9-3da6-4655-9c63-dd34525d08a1.jpg?1783906514",
@@ -21349,9 +21324,9 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1255,
-    "superrank": 1217,
-    "identity_rank": 177
+    "rank": 1254,
+    "superrank": 1216,
+    "identity_rank": 176
   },
   "Serra Ascendant": {
     "img": "https://cards.scryfall.io/large/front/f/b/fb519463-bff8-455b-840e-e1bc606b5391.jpg?1783924720",
@@ -21421,7 +21396,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 988,
+    "rank": 987,
     "superrank": 831,
     "identity_rank": 106
   },
@@ -21469,9 +21444,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1075,
-    "superrank": 1078,
-    "identity_rank": 159
+    "rank": 1074,
+    "superrank": 1077,
+    "identity_rank": 158
   },
   "Shadowy Backstreet": {
     "img": "https://cards.scryfall.io/large/front/6/9/69c1b656-1d67-499c-bf0f-417682a86c7d.jpg?1783912827",
@@ -21518,7 +21493,7 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 1029,
+    "rank": 1028,
     "superrank": 697,
     "identity_rank": 23
   },
@@ -21541,8 +21516,8 @@ const cards =
       "Instant"
     ],
     "supercent": 9,
-    "rank": 334,
-    "superrank": 357,
+    "rank": 335,
+    "superrank": 358,
     "identity_rank": 43
   },
   "Shaman of Forgotten Ways": {
@@ -21566,7 +21541,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1175,
+    "rank": 1174,
     "superrank": 897,
     "identity_rank": 135
   },
@@ -21614,8 +21589,8 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 675,
-    "superrank": 649,
+    "rank": 674,
+    "superrank": 648,
     "identity_rank": 96
   },
   "Sharuum the Hegemon": {
@@ -21646,7 +21621,7 @@ const cards =
     ],
     "supercent": 3,
     "rank": 800,
-    "superrank": 609,
+    "superrank": 608,
     "identity_rank": 2
   },
   "Shatterskull Smashing": {
@@ -21666,8 +21641,8 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1237,
-    "superrank": 1174,
+    "rank": 1236,
+    "superrank": 1173,
     "identity_rank": 185
   },
   "Sheoldred's Edict": {
@@ -21689,9 +21664,9 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 934,
-    "superrank": 984,
-    "identity_rank": 131
+    "rank": 933,
+    "superrank": 983,
+    "identity_rank": 130
   },
   "Sheoldred, the Apocalypse": {
     "img": "https://cards.scryfall.io/large/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.jpg?1783921241",
@@ -21716,7 +21691,7 @@ const cards =
     ],
     "supercent": 12,
     "rank": 277,
-    "superrank": 287,
+    "superrank": 288,
     "identity_rank": 35
   },
   "Shield Mate": {
@@ -21740,8 +21715,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1096,
-    "superrank": 1094,
+    "rank": 1095,
+    "superrank": 1093,
     "identity_rank": 102
   },
   "Shield Sphere": {
@@ -21762,7 +21737,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 501,
+    "rank": 502,
     "superrank": 786,
     "identity_rank": 92
   },
@@ -21807,7 +21782,7 @@ const cards =
     "supercent": 5,
     "rank": 548,
     "superrank": 525,
-    "identity_rank": 82
+    "identity_rank": 81
   },
   "Shivan Reef": {
     "img": "https://cards.scryfall.io/large/front/c/3/c3403143-2b4e-4408-b138-c856bbc1e9a5.jpg?1783945322",
@@ -21850,7 +21825,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 582,
-    "superrank": 588,
+    "superrank": 587,
     "identity_rank": 83
   },
   "Shore Up": {
@@ -21920,8 +21895,8 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 676,
-    "superrank": 650,
+    "rank": 675,
+    "superrank": 649,
     "identity_rank": 97
   },
   "Sidisi, Undead Vizier": {
@@ -21946,9 +21921,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 998,
-    "superrank": 1030,
-    "identity_rank": 141
+    "rank": 997,
+    "superrank": 1029,
+    "identity_rank": 140
   },
   "Siege Smash": {
     "img": "https://cards.scryfall.io/large/front/f/3/f33e3b25-76f5-4263-a309-9ea97f2d8248.jpg?1783911266",
@@ -21971,7 +21946,7 @@ const cards =
     "supercent": 5,
     "rank": 549,
     "superrank": 526,
-    "identity_rank": 83
+    "identity_rank": 82
   },
   "Sigarda, Font of Blessings": {
     "img": "https://cards.scryfall.io/large/front/d/e/dedfd30b-24eb-4b2c-a1de-3f7e1f2a5cb2.jpg?1783916415",
@@ -21997,7 +21972,7 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 979,
+    "rank": 978,
     "superrank": 678,
     "identity_rank": 20
   },
@@ -22020,7 +21995,7 @@ const cards =
     ],
     "supercent": 1,
     "rank": 794,
-    "superrank": 1153,
+    "superrank": 1152,
     "identity_rank": 153
   },
   "Silence": {
@@ -22064,7 +22039,7 @@ const cards =
       "Land"
     ],
     "supercent": 2,
-    "rank": 1040,
+    "rank": 1039,
     "superrank": 847,
     "identity_rank": 15
   },
@@ -22090,8 +22065,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1076,
-    "superrank": 1079,
+    "rank": 1075,
+    "superrank": 1078,
     "identity_rank": 186
   },
   "Silver-Fur Master": {
@@ -22117,7 +22092,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1077,
+    "rank": 1076,
     "superrank": 860,
     "identity_rank": 25
   },
@@ -22165,7 +22140,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 430,
-    "superrank": 301,
+    "superrank": 302,
     "identity_rank": 8
   },
   "Sink into Stupor": {
@@ -22185,8 +22160,8 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1231,
-    "superrank": 1168,
+    "rank": 1230,
+    "superrank": 1167,
     "identity_rank": 211
   },
   "Siren Stormtamer": {
@@ -22236,7 +22211,7 @@ const cards =
       "Creature"
     ],
     "supercent": 12,
-    "rank": 320,
+    "rank": 321,
     "superrank": 284,
     "identity_rank": 35
   },
@@ -22286,9 +22261,9 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 677,
-    "superrank": 651,
-    "identity_rank": 106
+    "rank": 676,
+    "superrank": 650,
+    "identity_rank": 105
   },
   "Skittering Precursor": {
     "img": "https://cards.scryfall.io/large/front/a/3/a3a3b943-7b38-4316-87d9-15e0c08abea5.jpg?1783911266",
@@ -22309,9 +22284,9 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 678,
-    "superrank": 652,
-    "identity_rank": 107
+    "rank": 677,
+    "superrank": 651,
+    "identity_rank": 106
   },
   "Skrelv, Defector Mite": {
     "img": "https://cards.scryfall.io/large/front/6/0/60b565da-a49b-479c-b0c4-8ff3dd20cc0b.jpg?1783918072",
@@ -22356,7 +22331,7 @@ const cards =
     ],
     "supercent": 1,
     "rank": 736,
-    "superrank": 1053,
+    "superrank": 1052,
     "identity_rank": 146
   },
   "Skullsnatcher": {
@@ -22380,9 +22355,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1078,
-    "superrank": 1080,
-    "identity_rank": 160
+    "rank": 1077,
+    "superrank": 1079,
+    "identity_rank": 159
   },
   "Skyclave Apparition": {
     "img": "https://cards.scryfall.io/large/front/b/c/bc4b938f-a600-4d10-8030-ed60cf6ade56.jpg?1783929279",
@@ -22449,8 +22424,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1265,
-    "superrank": 1264,
+    "rank": 1264,
+    "superrank": 1263,
     "identity_rank": 192
   },
   "Slip Out the Back": {
@@ -22472,8 +22447,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1092,
-    "superrank": 1093,
+    "rank": 1091,
+    "superrank": 1092,
     "identity_rank": 194
   },
   "Smothering Tithe": {
@@ -22496,7 +22471,7 @@ const cards =
     ],
     "supercent": 64,
     "rank": 84,
-    "superrank": 76,
+    "superrank": 75,
     "identity_rank": 7
   },
   "Smuggler's Copter": {
@@ -22539,7 +22514,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 2,
-    "rank": 937,
+    "rank": 936,
     "superrank": 797,
     "identity_rank": 97
   },
@@ -22585,7 +22560,7 @@ const cards =
       "Instant"
     ],
     "supercent": 6,
-    "rank": 343,
+    "rank": 344,
     "superrank": 433,
     "identity_rank": 79
   },
@@ -22610,8 +22585,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1041,
-    "superrank": 1057,
+    "rank": 1040,
+    "superrank": 1056,
     "identity_rank": 174
   },
   "Snow-Covered Forest": {
@@ -22633,7 +22608,7 @@ const cards =
       "Land"
     ],
     "supercent": 12,
-    "rank": 321,
+    "rank": 322,
     "superrank": 285,
     "identity_rank": 36
   },
@@ -22656,7 +22631,7 @@ const cards =
       "Land"
     ],
     "supercent": 15,
-    "rank": 205,
+    "rank": 206,
     "superrank": 258,
     "identity_rank": 54
   },
@@ -22679,8 +22654,8 @@ const cards =
       "Land"
     ],
     "supercent": 3,
-    "rank": 659,
-    "superrank": 634,
+    "rank": 658,
+    "superrank": 633,
     "identity_rank": 58
   },
   "Snow-Covered Swamp": {
@@ -22703,7 +22678,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 298,
-    "superrank": 324,
+    "superrank": 326,
     "identity_rank": 38
   },
   "Snuff Out": {
@@ -22748,7 +22723,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 374,
-    "superrank": 352,
+    "superrank": 353,
     "identity_rank": 36
   },
   "Sol Ring": {
@@ -22767,7 +22742,7 @@ const cards =
     ],
     "supercent": 99,
     "rank": 1,
-    "superrank": 5,
+    "superrank": 4,
     "identity_rank": 1
   },
   "Soldevi Adnate": {
@@ -22791,9 +22766,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 999,
-    "superrank": 1031,
-    "identity_rank": 142
+    "rank": 998,
+    "superrank": 1030,
+    "identity_rank": 141
   },
   "Solitude": {
     "img": "https://cards.scryfall.io/large/front/b/b/bbc46960-fdf1-4227-93b8-3fd778be896b.jpg?1783911473",
@@ -22817,7 +22792,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 309,
-    "superrank": 295,
+    "superrank": 296,
     "identity_rank": 22
   },
   "Solve the Equation": {
@@ -22912,8 +22887,8 @@ const cards =
       "Instant"
     ],
     "supercent": 3,
-    "rank": 679,
-    "superrank": 653,
+    "rank": 678,
+    "superrank": 652,
     "identity_rank": 98
   },
   "Soul Exchange": {
@@ -22935,9 +22910,9 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 1007,
-    "superrank": 1039,
-    "identity_rank": 149
+    "rank": 1006,
+    "superrank": 1038,
+    "identity_rank": 148
   },
   "Soul Partition": {
     "img": "https://cards.scryfall.io/large/front/8/7/8798bdb6-a04e-4dce-bd4a-f54b907b9f36.jpg?1783919988",
@@ -22980,7 +22955,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 502,
+    "rank": 503,
     "superrank": 787,
     "identity_rank": 93
   },
@@ -23004,7 +22979,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 744,
-    "superrank": 595,
+    "superrank": 594,
     "identity_rank": 67
   },
   "Spark Mage": {
@@ -23030,7 +23005,7 @@ const cards =
     "supercent": 5,
     "rank": 551,
     "superrank": 527,
-    "identity_rank": 84
+    "identity_rank": 83
   },
   "Spectator Seating": {
     "img": "https://cards.scryfall.io/large/front/b/1/b16e9306-79bc-451a-9046-6a0f8d4b9606.jpg?1783928595",
@@ -23051,7 +23026,7 @@ const cards =
     ],
     "supercent": 12,
     "rank": 602,
-    "superrank": 291,
+    "superrank": 292,
     "identity_rank": 5
   },
   "Spectral Sailor": {
@@ -23076,7 +23051,7 @@ const cards =
     ],
     "supercent": 5,
     "rank": 406,
-    "superrank": 493,
+    "superrank": 494,
     "identity_rank": 88
   },
   "Spell Pierce": {
@@ -23099,7 +23074,7 @@ const cards =
     ],
     "supercent": 13,
     "rank": 239,
-    "superrank": 276,
+    "superrank": 275,
     "identity_rank": 59
   },
   "Spell Snare": {
@@ -23121,7 +23096,7 @@ const cards =
       "Instant"
     ],
     "supercent": 2,
-    "rank": 635,
+    "rank": 634,
     "superrank": 757,
     "identity_rank": 118
   },
@@ -23170,8 +23145,8 @@ const cards =
       "Creature"
     ],
     "supercent": 17,
-    "rank": 187,
-    "superrank": 226,
+    "rank": 186,
+    "superrank": 227,
     "identity_rank": 46
   },
   "Spelunking": {
@@ -23216,7 +23191,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 849,
-    "superrank": 559,
+    "superrank": 558,
     "identity_rank": 12
   },
   "Spire of Industry": {
@@ -23228,15 +23203,15 @@ const cards =
     "type_line": "Land",
     "color_identity": [],
     "name": "Spire of Industry",
-    "count": 14,
-    "percent": 13,
+    "count": 13,
+    "percent": 12,
     "types": [
       "Land"
     ],
-    "supercent": 13,
-    "rank": 184,
-    "superrank": 275,
-    "identity_rank": 40
+    "supercent": 12,
+    "rank": 198,
+    "superrank": 287,
+    "identity_rank": 43
   },
   "Spirebluff Canal": {
     "img": "https://cards.scryfall.io/large/front/4/e/4e587ea7-0632-4789-ba75-3c410da2bb96.jpg?1783937143",
@@ -23256,7 +23231,7 @@ const cards =
       "Land"
     ],
     "supercent": 2,
-    "rank": 1093,
+    "rank": 1092,
     "superrank": 866,
     "identity_rank": 14
   },
@@ -23331,8 +23306,8 @@ const cards =
       "Creature"
     ],
     "supercent": 4,
-    "rank": 655,
-    "superrank": 567,
+    "rank": 654,
+    "superrank": 566,
     "identity_rank": 61
   },
   "Springleaf Drum": {
@@ -23350,7 +23325,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 16,
-    "rank": 147,
+    "rank": 146,
     "superrank": 234,
     "identity_rank": 35
   },
@@ -23403,7 +23378,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 3,
-    "rank": 1188,
+    "rank": 1187,
     "superrank": 740,
     "identity_rank": 19
   },
@@ -23429,8 +23404,8 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 494,
-    "superrank": 497,
+    "rank": 495,
+    "superrank": 498,
     "identity_rank": 61
   },
   "Staff of Compleation": {
@@ -23448,7 +23423,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 1,
-    "rank": 656,
+    "rank": 655,
     "superrank": 938,
     "identity_rank": 133
   },
@@ -23468,7 +23443,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 879,
-    "superrank": 1198,
+    "superrank": 1197,
     "identity_rank": 171
   },
   "Starting Town": {
@@ -23480,15 +23455,15 @@ const cards =
     "type_line": "Land \u2014 Town",
     "color_identity": [],
     "name": "Starting Town",
-    "count": 10,
-    "percent": 9,
+    "count": 13,
+    "percent": 12,
     "types": [
       "Land"
     ],
-    "supercent": 9,
-    "rank": 229,
-    "superrank": 336,
-    "identity_rank": 49
+    "supercent": 12,
+    "rank": 189,
+    "superrank": 276,
+    "identity_rank": 40
   },
   "Static Orb": {
     "img": "https://cards.scryfall.io/large/front/b/6/b69e0877-c792-45f2-9cc3-d86eaa90d85c.jpg?1783945381",
@@ -23505,8 +23480,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1139,
-    "superrank": 1242,
+    "rank": 1138,
+    "superrank": 1241,
     "identity_rank": 196
   },
   "Static Prison": {
@@ -23528,7 +23503,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 5,
-    "rank": 476,
+    "rank": 477,
     "superrank": 483,
     "identity_rank": 42
   },
@@ -23596,7 +23571,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 5,
-    "rank": 465,
+    "rank": 466,
     "superrank": 550,
     "identity_rank": 96
   },
@@ -23662,8 +23637,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1204,
-    "superrank": 1258,
+    "rank": 1203,
+    "superrank": 1257,
     "identity_rank": 212
   },
   "Stitcher's Supplier": {
@@ -23687,9 +23662,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1180,
-    "superrank": 1136,
-    "identity_rank": 171
+    "rank": 1179,
+    "superrank": 1135,
+    "identity_rank": 170
   },
   "Stock Up": {
     "img": "https://cards.scryfall.io/large/front/0/a/0a786855-6eb4-42c0-a528-4842db46809d.jpg?1783907902",
@@ -23710,8 +23685,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 1037,
-    "superrank": 1055,
+    "rank": 1036,
+    "superrank": 1054,
     "identity_rank": 173
   },
   "Stomping Ground": {
@@ -23754,8 +23729,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 951,
-    "superrank": 1223,
+    "rank": 950,
+    "superrank": 1222,
     "identity_rank": 182
   },
   "Stony Silence": {
@@ -23802,8 +23777,8 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 510,
-    "superrank": 504,
+    "rank": 511,
+    "superrank": 505,
     "identity_rank": 64
   },
   "Strangleroot Geist": {
@@ -23827,7 +23802,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1113,
+    "rank": 1112,
     "superrank": 875,
     "identity_rank": 121
   },
@@ -23852,9 +23827,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1079,
-    "superrank": 1081,
-    "identity_rank": 161
+    "rank": 1078,
+    "superrank": 1080,
+    "identity_rank": 160
   },
   "Strike It Rich": {
     "img": "https://cards.scryfall.io/large/front/2/0/2099f819-d504-447a-a390-75267d8a7e55.jpg?1783911473",
@@ -23895,7 +23870,7 @@ const cards =
     ],
     "supercent": 3,
     "rank": 387,
-    "superrank": 613,
+    "superrank": 612,
     "identity_rank": 74
   },
   "Strix Serenade": {
@@ -23917,7 +23892,7 @@ const cards =
       "Instant"
     ],
     "supercent": 13,
-    "rank": 227,
+    "rank": 228,
     "superrank": 268,
     "identity_rank": 57
   },
@@ -23964,7 +23939,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 249,
-    "superrank": 298,
+    "superrank": 299,
     "identity_rank": 63
   },
   "Subtlety": {
@@ -23988,7 +23963,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 683,
+    "rank": 682,
     "superrank": 793,
     "identity_rank": 121
   },
@@ -24013,7 +23988,7 @@ const cards =
     "supercent": 5,
     "rank": 552,
     "superrank": 528,
-    "identity_rank": 85
+    "identity_rank": 84
   },
   "Sulfurous Springs": {
     "img": "https://cards.scryfall.io/large/front/2/f/2fdeab50-b45f-412b-85a3-c6cf009ce567.jpg?1783947450",
@@ -24057,7 +24032,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 385,
-    "superrank": 331,
+    "superrank": 333,
     "identity_rank": 40
   },
   "Sunbaked Canyon": {
@@ -24099,8 +24074,8 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1257,
-    "superrank": 1219,
+    "rank": 1256,
+    "superrank": 1218,
     "identity_rank": 191
   },
   "Sunken Ruins": {
@@ -24121,7 +24096,7 @@ const cards =
       "Land"
     ],
     "supercent": 2,
-    "rank": 1060,
+    "rank": 1059,
     "superrank": 855,
     "identity_rank": 21
   },
@@ -24141,7 +24116,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 880,
-    "superrank": 1199,
+    "superrank": 1198,
     "identity_rank": 172
   },
   "Suppression Field": {
@@ -24211,8 +24186,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 989,
-    "superrank": 1016,
+    "rank": 988,
+    "superrank": 1015,
     "identity_rank": 96
   },
   "Survival of the Fittest": {
@@ -24415,7 +24390,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 2,
-    "rank": 1158,
+    "rank": 1157,
     "superrank": 893,
     "identity_rank": 133
   },
@@ -24438,8 +24413,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 4,
-    "rank": 648,
-    "superrank": 560,
+    "rank": 647,
+    "superrank": 559,
     "identity_rank": 56
   },
   "Taiga": {
@@ -24461,7 +24436,7 @@ const cards =
     ],
     "supercent": 100,
     "rank": 134,
-    "superrank": 3,
+    "superrank": 2,
     "identity_rank": 1
   },
   "Tainted Pact": {
@@ -24556,7 +24531,7 @@ const cards =
     ],
     "supercent": 8,
     "rank": 730,
-    "superrank": 374,
+    "superrank": 375,
     "identity_rank": 6
   },
   "Talisman of Creativity": {
@@ -24578,7 +24553,7 @@ const cards =
     ],
     "supercent": 40,
     "rank": 179,
-    "superrank": 133,
+    "superrank": 132,
     "identity_rank": 3
   },
   "Talisman of Curiosity": {
@@ -24643,8 +24618,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 8,
-    "rank": 470,
-    "superrank": 363,
+    "rank": 471,
+    "superrank": 364,
     "identity_rank": 4
   },
   "Talisman of Impulse": {
@@ -24666,7 +24641,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 850,
-    "superrank": 561,
+    "superrank": 560,
     "identity_rank": 13
   },
   "Talisman of Indulgence": {
@@ -24688,7 +24663,7 @@ const cards =
     ],
     "supercent": 41,
     "rank": 192,
-    "superrank": 128,
+    "superrank": 127,
     "identity_rank": 3
   },
   "Talisman of Progress": {
@@ -24771,8 +24746,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1229,
-    "superrank": 1166,
+    "rank": 1228,
+    "superrank": 1165,
     "identity_rank": 15
   },
   "Tandem Lookout": {
@@ -24816,7 +24791,7 @@ const cards =
     ],
     "supercent": 1,
     "rank": 692,
-    "superrank": 990,
+    "superrank": 989,
     "identity_rank": 137
   },
   "Tarnished Citadel": {
@@ -24860,8 +24835,8 @@ const cards =
       "Creature"
     ],
     "supercent": 9,
-    "rank": 346,
-    "superrank": 340,
+    "rank": 347,
+    "superrank": 341,
     "identity_rank": 27
   },
   "Tavern Scoundrel": {
@@ -24911,7 +24886,7 @@ const cards =
       "Planeswalker"
     ],
     "supercent": 2,
-    "rank": 1030,
+    "rank": 1029,
     "superrank": 840,
     "identity_rank": 16
   },
@@ -24963,7 +24938,7 @@ const cards =
       "Planeswalker"
     ],
     "supercent": 2,
-    "rank": 1031,
+    "rank": 1030,
     "superrank": 841,
     "identity_rank": 17
   },
@@ -24986,7 +24961,7 @@ const cards =
     ],
     "supercent": 35,
     "rank": 237,
-    "superrank": 143,
+    "superrank": 144,
     "identity_rank": 5
   },
   "Temporal Trespass": {
@@ -25008,8 +24983,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 1080,
-    "superrank": 1082,
+    "rank": 1079,
+    "superrank": 1081,
     "identity_rank": 187
   },
   "Tempt with Discovery": {
@@ -25031,7 +25006,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 2,
-    "rank": 1053,
+    "rank": 1052,
     "superrank": 850,
     "identity_rank": 111
   },
@@ -25080,8 +25055,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1081,
-    "superrank": 1083,
+    "rank": 1080,
+    "superrank": 1082,
     "identity_rank": 188
   },
   "Tezzeret the Seeker": {
@@ -25105,7 +25080,7 @@ const cards =
     ],
     "supercent": 17,
     "rank": 190,
-    "superrank": 229,
+    "superrank": 230,
     "identity_rank": 49
   },
   "Thalia, Guardian of Thraben": {
@@ -25156,8 +25131,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1225,
-    "superrank": 1163,
+    "rank": 1224,
+    "superrank": 1162,
     "identity_rank": 118
   },
   "Thassa's Oracle": {
@@ -25252,7 +25227,7 @@ const cards =
       "Land"
     ],
     "supercent": 2,
-    "rank": 497,
+    "rank": 498,
     "superrank": 782,
     "identity_rank": 90
   },
@@ -25265,15 +25240,15 @@ const cards =
     "type_line": "Legendary Artifact",
     "color_identity": [],
     "name": "The One Ring",
-    "count": 69,
-    "percent": 64,
+    "count": 68,
+    "percent": 63,
     "types": [
       "Legendary",
       "Artifact"
     ],
-    "supercent": 64,
+    "supercent": 63,
     "rank": 27,
-    "superrank": 74,
+    "superrank": 76,
     "identity_rank": 20
   },
   "The Sibsig Ceremony": {
@@ -25296,9 +25271,9 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 1000,
-    "superrank": 1032,
-    "identity_rank": 143
+    "rank": 999,
+    "superrank": 1031,
+    "identity_rank": 142
   },
   "The Speed Demon": {
     "img": "https://cards.scryfall.io/large/front/d/a/da8a7c1f-9d05-4a4c-bdf2-cd9ee7ed18a5.jpg?1783907781",
@@ -25322,9 +25297,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 994,
-    "superrank": 1025,
-    "identity_rank": 137
+    "rank": 993,
+    "superrank": 1024,
+    "identity_rank": 136
   },
   "The Tabernacle at Pendrell Vale": {
     "img": "https://cards.scryfall.io/large/front/6/4/64bc9b1d-5818-4d9e-b771-e49af4ff9a5c.jpg?1783948022",
@@ -25342,7 +25317,7 @@ const cards =
       "Land"
     ],
     "supercent": 2,
-    "rank": 498,
+    "rank": 499,
     "superrank": 783,
     "identity_rank": 91
   },
@@ -25368,8 +25343,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1226,
-    "superrank": 1164,
+    "rank": 1225,
+    "superrank": 1163,
     "identity_rank": 119
   },
   "This Town Ain't Big Enough": {
@@ -25391,8 +25366,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1054,
-    "superrank": 1064,
+    "rank": 1053,
+    "superrank": 1063,
     "identity_rank": 176
   },
   "Thorn Mammoth": {
@@ -25416,7 +25391,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 946,
+    "rank": 945,
     "superrank": 818,
     "identity_rank": 98
   },
@@ -25435,8 +25410,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1227,
-    "superrank": 1265,
+    "rank": 1226,
+    "superrank": 1264,
     "identity_rank": 216
   },
   "Thought Lash": {
@@ -25458,8 +25433,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 1014,
-    "superrank": 1045,
+    "rank": 1013,
+    "superrank": 1044,
     "identity_rank": 167
   },
   "Thought Scour": {
@@ -25481,8 +25456,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1167,
-    "superrank": 1129,
+    "rank": 1166,
+    "superrank": 1128,
     "identity_rank": 208
   },
   "Thought Vessel": {
@@ -25500,8 +25475,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 1,
-    "rank": 684,
-    "superrank": 982,
+    "rank": 683,
+    "superrank": 981,
     "identity_rank": 134
   },
   "Thoughtseize": {
@@ -25523,9 +25498,9 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 1008,
-    "superrank": 1040,
-    "identity_rank": 150
+    "rank": 1007,
+    "superrank": 1039,
+    "identity_rank": 149
   },
   "Thousand-Faced Shadow": {
     "img": "https://cards.scryfall.io/large/front/a/4/a48c2751-fd12-42f2-b8c1-eaf78c5e29eb.jpg?1783923791",
@@ -25590,8 +25565,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1205,
-    "superrank": 1259,
+    "rank": 1204,
+    "superrank": 1258,
     "identity_rank": 213
   },
   "Thrasios, Triton Hero": {
@@ -25619,7 +25594,7 @@ const cards =
     ],
     "supercent": 8,
     "rank": 562,
-    "superrank": 371,
+    "superrank": 372,
     "identity_rank": 12
   },
   "Three Tree Mascot": {
@@ -25660,8 +25635,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1206,
-    "superrank": 1260,
+    "rank": 1205,
+    "superrank": 1259,
     "identity_rank": 214
   },
   "Thunderclap": {
@@ -25706,7 +25681,7 @@ const cards =
     ],
     "supercent": 17,
     "rank": 312,
-    "superrank": 230,
+    "superrank": 231,
     "identity_rank": 7
   },
   "Thunderscape Familiar": {
@@ -25730,9 +25705,9 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 680,
-    "superrank": 654,
-    "identity_rank": 108
+    "rank": 679,
+    "superrank": 653,
+    "identity_rank": 107
   },
   "Thundertrap Trainer": {
     "img": "https://cards.scryfall.io/large/front/9/c/9cf3af94-b7c8-415c-a5a1-d89967fd0bba.jpg?1783910839",
@@ -25755,7 +25730,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 660,
+    "rank": 659,
     "superrank": 788,
     "identity_rank": 120
   },
@@ -25779,7 +25754,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 354,
-    "superrank": 347,
+    "superrank": 348,
     "identity_rank": 32
   },
   "Tidal Barracuda": {
@@ -25803,8 +25778,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 954,
-    "superrank": 1000,
+    "rank": 953,
+    "superrank": 999,
     "identity_rank": 164
   },
   "Tidal Bore": {
@@ -25852,7 +25827,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 258,
-    "superrank": 302,
+    "superrank": 303,
     "identity_rank": 65
   },
   "Tiller Engine": {
@@ -25874,7 +25849,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 881,
-    "superrank": 1200,
+    "superrank": 1199,
     "identity_rank": 173
   },
   "Time Sieve": {
@@ -25921,8 +25896,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 1140,
-    "superrank": 1114,
+    "rank": 1139,
+    "superrank": 1113,
     "identity_rank": 202
   },
   "Timeless Witness": {
@@ -25969,8 +25944,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 17,
-    "rank": 188,
-    "superrank": 227,
+    "rank": 187,
+    "superrank": 228,
     "identity_rank": 47
   },
   "Tinder Wall": {
@@ -26044,7 +26019,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1189,
+    "rank": 1188,
     "superrank": 900,
     "identity_rank": 138
   },
@@ -26069,8 +26044,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 935,
-    "superrank": 985,
+    "rank": 934,
+    "superrank": 984,
     "identity_rank": 156
   },
   "Tithe": {
@@ -26117,8 +26092,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1038,
-    "superrank": 1056,
+    "rank": 1037,
+    "superrank": 1055,
     "identity_rank": 99
   },
   "Torch the Tower": {
@@ -26140,8 +26115,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1181,
-    "superrank": 1137,
+    "rank": 1180,
+    "superrank": 1136,
     "identity_rank": 170
   },
   "Torgal, A Fine Hound": {
@@ -26166,7 +26141,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1017,
+    "rank": 1016,
     "superrank": 836,
     "identity_rank": 107
   },
@@ -26209,7 +26184,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 383,
-    "superrank": 589,
+    "superrank": 588,
     "identity_rank": 73
   },
   "Torpor Orb": {
@@ -26228,7 +26203,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 375,
-    "superrank": 575,
+    "superrank": 574,
     "identity_rank": 71
   },
   "Touch the Spirit Realm": {
@@ -26273,7 +26248,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 15,
-    "rank": 228,
+    "rank": 229,
     "superrank": 245,
     "identity_rank": 26
   },
@@ -26300,7 +26275,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 955,
+    "rank": 954,
     "superrank": 819,
     "identity_rank": 19
   },
@@ -26322,7 +26297,7 @@ const cards =
       "Land"
     ],
     "supercent": 31,
-    "rank": 218,
+    "rank": 219,
     "superrank": 157,
     "identity_rank": 4
   },
@@ -26346,7 +26321,7 @@ const cards =
     ],
     "supercent": 9,
     "rank": 288,
-    "superrank": 343,
+    "superrank": 344,
     "identity_rank": 70
   },
   "Transit Mage": {
@@ -26370,7 +26345,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 641,
+    "rank": 640,
     "superrank": 764,
     "identity_rank": 119
   },
@@ -26438,9 +26413,9 @@ const cards =
       "Land"
     ],
     "supercent": 5,
-    "rank": 331,
+    "rank": 332,
     "superrank": 529,
-    "identity_rank": 62
+    "identity_rank": 63
   },
   "Trickbind": {
     "img": "https://cards.scryfall.io/large/front/f/2/f2e58ff2-dea3-42b3-8c22-3e6202a7d433.jpg?1783943238",
@@ -26461,8 +26436,8 @@ const cards =
       "Instant"
     ],
     "supercent": 3,
-    "rank": 505,
-    "superrank": 635,
+    "rank": 506,
+    "superrank": 634,
     "identity_rank": 101
   },
   "Trinisphere": {
@@ -26528,7 +26503,7 @@ const cards =
     ],
     "supercent": 97,
     "rank": 86,
-    "superrank": 10,
+    "superrank": 9,
     "identity_rank": 1
   },
   "Trouble in Pairs": {
@@ -26550,7 +26525,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 5,
-    "rank": 477,
+    "rank": 478,
     "superrank": 484,
     "identity_rank": 43
   },
@@ -26620,7 +26595,7 @@ const cards =
       "Instant"
     ],
     "supercent": 2,
-    "rank": 962,
+    "rank": 961,
     "superrank": 823,
     "identity_rank": 101
   },
@@ -26641,8 +26616,8 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1242,
-    "superrank": 1181,
+    "rank": 1241,
+    "superrank": 1180,
     "identity_rank": 140
   },
   "Twinflame": {
@@ -26692,7 +26667,7 @@ const cards =
     "supercent": 5,
     "rank": 555,
     "superrank": 530,
-    "identity_rank": 86
+    "identity_rank": 85
   },
   "Twisted Fealty": {
     "img": "https://cards.scryfall.io/large/front/3/8/382d6085-79b9-48f7-8949-9f44dde2c753.jpg?1783915087",
@@ -26781,8 +26756,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 980,
-    "superrank": 1227,
+    "rank": 979,
+    "superrank": 1226,
     "identity_rank": 184
   },
   "Ulamog, the Infinite Gyre": {
@@ -26803,8 +26778,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1159,
-    "superrank": 1246,
+    "rank": 1158,
+    "superrank": 1245,
     "identity_rank": 200
   },
   "Ulcerate": {
@@ -26826,9 +26801,9 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 995,
-    "superrank": 1026,
-    "identity_rank": 138
+    "rank": 994,
+    "superrank": 1025,
+    "identity_rank": 137
   },
   "Undercity Sewers": {
     "img": "https://cards.scryfall.io/large/front/3/2/3239a1e5-a002-4389-b9a7-049b1d60e2ac.jpg?1783912798",
@@ -26870,7 +26845,7 @@ const cards =
       "Land"
     ],
     "supercent": 3,
-    "rank": 1182,
+    "rank": 1181,
     "superrank": 739,
     "identity_rank": 18
   },
@@ -26915,7 +26890,7 @@ const cards =
     ],
     "supercent": 97,
     "rank": 57,
-    "superrank": 11,
+    "superrank": 10,
     "identity_rank": 1
   },
   "Undergrowth Stadium": {
@@ -26936,8 +26911,8 @@ const cards =
       "Land"
     ],
     "supercent": 9,
-    "rank": 611,
-    "superrank": 361,
+    "rank": 610,
+    "superrank": 362,
     "identity_rank": 10
   },
   "Underworld Breach": {
@@ -26982,9 +26957,9 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1009,
-    "superrank": 1041,
-    "identity_rank": 151
+    "rank": 1008,
+    "superrank": 1040,
+    "identity_rank": 150
   },
   "Unearth": {
     "img": "https://cards.scryfall.io/large/front/b/6/b6cb2549-e485-44d6-9d65-7605c568909e.jpg?1783946237",
@@ -27005,8 +26980,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 4,
-    "rank": 513,
-    "superrank": 570,
+    "rank": 514,
+    "superrank": 569,
     "identity_rank": 75
   },
   "Universal Automaton": {
@@ -27094,8 +27069,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 1,
-    "rank": 1048,
-    "superrank": 1061,
+    "rank": 1047,
+    "superrank": 1060,
     "identity_rank": 160
   },
   "Unstoppable Plan": {
@@ -27140,8 +27115,8 @@ const cards =
       "Instant"
     ],
     "supercent": 10,
-    "rank": 325,
-    "superrank": 321,
+    "rank": 326,
+    "superrank": 323,
     "identity_rank": 26
   },
   "Unwanted Remake": {
@@ -27202,8 +27177,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1253,
-    "superrank": 1214,
+    "rank": 1252,
+    "superrank": 1213,
     "identity_rank": 189
   },
   "Urborg": {
@@ -27224,9 +27199,9 @@ const cards =
       "Land"
     ],
     "supercent": 1,
-    "rank": 992,
-    "superrank": 1022,
-    "identity_rank": 135
+    "rank": 991,
+    "superrank": 1021,
+    "identity_rank": 134
   },
   "Urborg, Tomb of Yawgmoth": {
     "img": "https://cards.scryfall.io/large/front/1/9/19e1224f-82cb-4f41-8739-f880cba61bbb.jpg?1783943133",
@@ -27263,7 +27238,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 2,
-    "rank": 617,
+    "rank": 616,
     "superrank": 885,
     "identity_rank": 126
   },
@@ -27283,7 +27258,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 356,
-    "superrank": 568,
+    "superrank": 567,
     "identity_rank": 67
   },
   "Urza's Saga": {
@@ -27352,7 +27327,7 @@ const cards =
     ],
     "supercent": 8,
     "rank": 404,
-    "superrank": 365,
+    "superrank": 366,
     "identity_rank": 42
   },
   "Valakut Awakening": {
@@ -27372,8 +27347,8 @@ const cards =
       "Land"
     ],
     "supercent": 0,
-    "rank": 1254,
-    "superrank": 1215,
+    "rank": 1253,
+    "superrank": 1214,
     "identity_rank": 190
   },
   "Valki, God of Lies": {
@@ -27393,8 +27368,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1239,
-    "superrank": 1176,
+    "rank": 1238,
+    "superrank": 1175,
     "identity_rank": 17
   },
   "Valley Floodcaller": {
@@ -27442,7 +27417,7 @@ const cards =
     ],
     "supercent": 96,
     "rank": 33,
-    "superrank": 17,
+    "superrank": 16,
     "identity_rank": 1
   },
   "Vanishing Verse": {
@@ -27511,7 +27486,7 @@ const cards =
       "Land"
     ],
     "supercent": 5,
-    "rank": 622,
+    "rank": 621,
     "superrank": 478,
     "identity_rank": 6
   },
@@ -27533,8 +27508,8 @@ const cards =
       "Land"
     ],
     "supercent": 4,
-    "rank": 507,
-    "superrank": 569,
+    "rank": 508,
+    "superrank": 568,
     "identity_rank": 74
   },
   "Vedalken Aethermage": {
@@ -27581,7 +27556,7 @@ const cards =
       "Instant"
     ],
     "supercent": 54,
-    "rank": 112,
+    "rank": 113,
     "superrank": 98,
     "identity_rank": 11
   },
@@ -27600,8 +27575,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1207,
-    "superrank": 1261,
+    "rank": 1206,
+    "superrank": 1260,
     "identity_rank": 215
   },
   "Vengeful Possession": {
@@ -27665,8 +27640,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 1,
-    "rank": 1132,
-    "superrank": 1108,
+    "rank": 1131,
+    "superrank": 1107,
     "identity_rank": 196
   },
   "Vesuva": {
@@ -27685,7 +27660,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 883,
-    "superrank": 1201,
+    "superrank": 1200,
     "identity_rank": 174
   },
   "Vexing Bauble": {
@@ -27703,9 +27678,9 @@ const cards =
       "Artifact"
     ],
     "supercent": 10,
-    "rank": 223,
-    "superrank": 325,
-    "identity_rank": 47
+    "rank": 224,
+    "superrank": 327,
+    "identity_rank": 48
   },
   "Vexing Shusher": {
     "img": "https://cards.scryfall.io/large/front/a/e/ae04d776-c9e3-4ff7-998d-d264754d61db.jpg?1783942719",
@@ -27731,7 +27706,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 852,
-    "superrank": 562,
+    "superrank": 561,
     "identity_rank": 14
   },
   "Veyran, Voice of Duality": {
@@ -27781,9 +27756,9 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 1010,
-    "superrank": 1042,
-    "identity_rank": 152
+    "rank": 1009,
+    "superrank": 1041,
+    "identity_rank": 151
   },
   "Vile Entomber": {
     "img": "https://cards.scryfall.io/large/front/3/6/36590526-2f1b-4959-ba9e-55f3ebcffd1e.jpg?1787739210",
@@ -27903,16 +27878,16 @@ const cards =
     "power": "0",
     "toughness": "3",
     "name": "Vivi Ornitier",
-    "count": 3,
-    "percent": 2,
+    "count": 4,
+    "percent": 3,
     "types": [
       "Legendary",
       "Creature"
     ],
-    "supercent": 8,
-    "rank": 608,
-    "superrank": 376,
-    "identity_rank": 10
+    "supercent": 11,
+    "rank": 464,
+    "superrank": 310,
+    "identity_rank": 9
   },
   "Vivien on the Hunt": {
     "img": "https://cards.scryfall.io/large/front/a/c/ac63c976-a6cd-42b4-b799-8624a9da4d32.jpg?1783922972",
@@ -27935,7 +27910,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 378,
-    "superrank": 328,
+    "superrank": 330,
     "identity_rank": 39
   },
   "Vohar, Vodalian Desecrator": {
@@ -28010,8 +27985,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 1,
-    "rank": 1170,
-    "superrank": 1130,
+    "rank": 1169,
+    "superrank": 1129,
     "identity_rank": 209
   },
   "Void Winnower": {
@@ -28032,7 +28007,7 @@ const cards =
     ],
     "supercent": 1,
     "rank": 695,
-    "superrank": 993,
+    "superrank": 992,
     "identity_rank": 138
   },
   "Volatile Fault": {
@@ -28075,8 +28050,8 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 487,
-    "superrank": 626,
+    "rank": 488,
+    "superrank": 625,
     "identity_rank": 99
   },
   "Volcanic Island": {
@@ -28098,7 +28073,7 @@ const cards =
     ],
     "supercent": 100,
     "rank": 79,
-    "superrank": 4,
+    "superrank": 3,
     "identity_rank": 1
   },
   "Voltage Surge": {
@@ -28120,8 +28095,8 @@ const cards =
       "Instant"
     ],
     "supercent": 1,
-    "rank": 938,
-    "superrank": 987,
+    "rank": 937,
+    "superrank": 986,
     "identity_rank": 152
   },
   "Voltaic Key": {
@@ -28139,9 +28114,9 @@ const cards =
       "Artifact"
     ],
     "supercent": 5,
-    "rank": 339,
+    "rank": 340,
     "superrank": 545,
-    "identity_rank": 64
+    "identity_rank": 65
   },
   "Vraska Joins Up": {
     "img": "https://cards.scryfall.io/large/front/4/3/43579701-c89a-4455-8f6a-0589af0c6bd3.jpg?1783911735",
@@ -28165,7 +28140,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 3,
-    "rank": 1114,
+    "rank": 1113,
     "superrank": 721,
     "identity_rank": 14
   },
@@ -28187,7 +28162,7 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 620,
+    "rank": 619,
     "superrank": 901,
     "identity_rank": 127
   },
@@ -28212,7 +28187,7 @@ const cards =
       "Creature"
     ],
     "supercent": 8,
-    "rank": 466,
+    "rank": 467,
     "superrank": 377,
     "identity_rank": 48
   },
@@ -28229,8 +28204,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1232,
-    "superrank": 1169,
+    "rank": 1231,
+    "superrank": 1168,
     "identity_rank": 217
   },
   "War Priest of Thune": {
@@ -28254,8 +28229,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 981,
-    "superrank": 1013,
+    "rank": 980,
+    "superrank": 1012,
     "identity_rank": 93
   },
   "Warden of the Grove": {
@@ -28279,7 +28254,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1126,
+    "rank": 1125,
     "superrank": 880,
     "identity_rank": 126
   },
@@ -28307,7 +28282,7 @@ const cards =
     ],
     "supercent": 5,
     "rank": 830,
-    "superrank": 492,
+    "superrank": 493,
     "identity_rank": 3
   },
   "Warping Wail": {
@@ -28325,8 +28300,8 @@ const cards =
       "Instant"
     ],
     "supercent": 0,
-    "rank": 942,
-    "superrank": 1221,
+    "rank": 941,
+    "superrank": 1220,
     "identity_rank": 180
   },
   "Warren Soultrader": {
@@ -28351,7 +28326,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 286,
-    "superrank": 315,
+    "superrank": 317,
     "identity_rank": 36
   },
   "Warrior's Oath": {
@@ -28392,7 +28367,7 @@ const cards =
       "Land"
     ],
     "supercent": 1,
-    "rank": 623,
+    "rank": 622,
     "superrank": 902,
     "identity_rank": 128
   },
@@ -28417,7 +28392,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1127,
+    "rank": 1126,
     "superrank": 881,
     "identity_rank": 127
   },
@@ -28488,7 +28463,7 @@ const cards =
       "Instant"
     ],
     "supercent": 3,
-    "rank": 1097,
+    "rank": 1096,
     "superrank": 717,
     "identity_rank": 24
   },
@@ -28507,7 +28482,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 2,
-    "rank": 516,
+    "rank": 517,
     "superrank": 794,
     "identity_rank": 96
   },
@@ -28551,8 +28526,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1143,
-    "superrank": 1244,
+    "rank": 1142,
+    "superrank": 1243,
     "identity_rank": 198
   },
   "Wheel of Fortune": {
@@ -28575,7 +28550,7 @@ const cards =
     ],
     "supercent": 41,
     "rank": 122,
-    "superrank": 129,
+    "superrank": 128,
     "identity_rank": 11
   },
   "Wheel of Misfortune": {
@@ -28621,7 +28596,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 245,
-    "superrank": 296,
+    "superrank": 297,
     "identity_rank": 62
   },
   "White Plume Adventurer": {
@@ -28645,8 +28620,8 @@ const cards =
       "Creature"
     ],
     "supercent": 5,
-    "rank": 506,
-    "superrank": 501,
+    "rank": 507,
+    "superrank": 502,
     "identity_rank": 45
   },
   "Wild Growth": {
@@ -28691,9 +28666,9 @@ const cards =
       "Sorcery"
     ],
     "supercent": 3,
-    "rank": 664,
-    "superrank": 637,
-    "identity_rank": 100
+    "rank": 663,
+    "superrank": 636,
+    "identity_rank": 99
   },
   "Will of the Sultai": {
     "img": "https://cards.scryfall.io/large/front/3/7/37155f69-1d72-4fcb-80b3-548b7d78f9ec.jpg?1783907165",
@@ -28757,7 +28732,7 @@ const cards =
     ],
     "supercent": 1,
     "rank": 716,
-    "superrank": 1017,
+    "superrank": 1016,
     "identity_rank": 140
   },
   "Winds of Abandon": {
@@ -28779,8 +28754,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 3,
-    "rank": 662,
-    "superrank": 636,
+    "rank": 661,
+    "superrank": 635,
     "identity_rank": 59
   },
   "Windswept Heath": {
@@ -28823,8 +28798,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1082,
-    "superrank": 1084,
+    "rank": 1081,
+    "superrank": 1083,
     "identity_rank": 189
   },
   "Winter Orb": {
@@ -28842,8 +28817,8 @@ const cards =
       "Artifact"
     ],
     "supercent": 0,
-    "rank": 1141,
-    "superrank": 1243,
+    "rank": 1140,
+    "superrank": 1242,
     "identity_rank": 197
   },
   "Wirewood Symbiote": {
@@ -28868,7 +28843,7 @@ const cards =
     ],
     "supercent": 4,
     "rank": 780,
-    "superrank": 604,
+    "superrank": 603,
     "identity_rank": 75
   },
   "Wishclaw Talisman": {
@@ -28891,7 +28866,7 @@ const cards =
     ],
     "supercent": 64,
     "rank": 61,
-    "superrank": 75,
+    "superrank": 74,
     "identity_rank": 8
   },
   "Witch Enchanter": {
@@ -28909,8 +28884,8 @@ const cards =
       "Creature"
     ],
     "supercent": 0,
-    "rank": 1244,
-    "superrank": 1203,
+    "rank": 1243,
+    "superrank": 1202,
     "identity_rank": 120
   },
   "Witherbloom Apprentice": {
@@ -28936,7 +28911,7 @@ const cards =
       "Creature"
     ],
     "supercent": 3,
-    "rank": 1190,
+    "rank": 1189,
     "superrank": 741,
     "identity_rank": 20
   },
@@ -28961,8 +28936,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1083,
-    "superrank": 1085,
+    "rank": 1082,
+    "superrank": 1084,
     "identity_rank": 190
   },
   "Wooded Foothills": {
@@ -29030,7 +29005,7 @@ const cards =
     "supercent": 5,
     "rank": 559,
     "superrank": 531,
-    "identity_rank": 87
+    "identity_rank": 86
   },
   "Yahenni's Expertise": {
     "img": "https://cards.scryfall.io/large/front/f/2/f2f28735-122c-45ba-bde5-decfd9b11b32.jpg?1783936760",
@@ -29051,8 +29026,8 @@ const cards =
       "Sorcery"
     ],
     "supercent": 3,
-    "rank": 685,
-    "superrank": 657,
+    "rank": 684,
+    "superrank": 656,
     "identity_rank": 100
   },
   "Yasharn, Implacable Earth": {
@@ -29102,7 +29077,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 432,
-    "superrank": 303,
+    "superrank": 304,
     "identity_rank": 9
   },
   "Yavimaya, Cradle of Growth": {
@@ -29144,7 +29119,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 27,
-    "rank": 148,
+    "rank": 147,
     "superrank": 172,
     "identity_rank": 20
   },
@@ -29170,9 +29145,9 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1128,
-    "superrank": 1104,
-    "identity_rank": 165
+    "rank": 1127,
+    "superrank": 1103,
+    "identity_rank": 164
   },
   "Yisan, the Wanderer Bard": {
     "img": "https://cards.scryfall.io/large/front/6/5/65cd97cd-6d6e-4512-a050-6851b7527567.jpg?1783939160",
@@ -29196,7 +29171,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1089,
+    "rank": 1088,
     "superrank": 861,
     "identity_rank": 113
   },
@@ -29221,7 +29196,7 @@ const cards =
       "Creature"
     ],
     "supercent": 2,
-    "rank": 1115,
+    "rank": 1114,
     "superrank": 876,
     "identity_rank": 122
   },
@@ -29287,7 +29262,7 @@ const cards =
     ],
     "supercent": 0,
     "rank": 885,
-    "superrank": 1202,
+    "superrank": 1201,
     "identity_rank": 175
   },
   "Zurzoth, Chaos Rider": {
@@ -29312,8 +29287,8 @@ const cards =
       "Creature"
     ],
     "supercent": 1,
-    "rank": 1228,
-    "superrank": 1165,
+    "rank": 1227,
+    "superrank": 1164,
     "identity_rank": 183
   },
   "_____ Goblin": {
