@@ -187,7 +187,7 @@ const cards =
     ],
     "supercent": 47,
     "rank": 89,
-    "superrank": 113,
+    "superrank": 112,
     "identity_rank": 13
   },
   "Adaptive Automaton": {
@@ -4016,7 +4016,7 @@ const cards =
       "Instant"
     ],
     "supercent": 41,
-    "rank": 141,
+    "rank": 140,
     "superrank": 130,
     "identity_rank": 12
   },
@@ -5063,13 +5063,13 @@ const cards =
       "B"
     ],
     "name": "Culling the Weak",
-    "count": 34,
-    "percent": 31,
+    "count": 35,
+    "percent": 32,
     "types": [
       "Instant"
     ],
-    "supercent": 52,
-    "rank": 82,
+    "supercent": 53,
+    "rank": 78,
     "superrank": 100,
     "identity_rank": 12
   },
@@ -6263,7 +6263,7 @@ const cards =
       "Creature"
     ],
     "supercent": 26,
-    "rank": 137,
+    "rank": 136,
     "superrank": 181,
     "identity_rank": 32
   },
@@ -6606,7 +6606,7 @@ const cards =
     ],
     "supercent": 49,
     "rank": 113,
-    "superrank": 112,
+    "superrank": 111,
     "identity_rank": 9
   },
   "Dread Return": {
@@ -9111,7 +9111,7 @@ const cards =
       "Land"
     ],
     "supercent": 18,
-    "rank": 143,
+    "rank": 142,
     "superrank": 225,
     "identity_rank": 34
   },
@@ -10695,7 +10695,7 @@ const cards =
     ],
     "supercent": 47,
     "rank": 45,
-    "superrank": 114,
+    "superrank": 113,
     "identity_rank": 28
   },
   "Grim Tutor": {
@@ -12299,7 +12299,7 @@ const cards =
       "Instant"
     ],
     "supercent": 46,
-    "rank": 78,
+    "rank": 79,
     "superrank": 118,
     "identity_rank": 19
   },
@@ -15397,7 +15397,7 @@ const cards =
       "Land"
     ],
     "supercent": 26,
-    "rank": 138,
+    "rank": 137,
     "superrank": 182,
     "identity_rank": 33
   },
@@ -16319,7 +16319,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 41,
-    "rank": 142,
+    "rank": 141,
     "superrank": 131,
     "identity_rank": 13
   },
@@ -19437,7 +19437,7 @@ const cards =
       "Instant"
     ],
     "supercent": 63,
-    "rank": 79,
+    "rank": 80,
     "superrank": 77,
     "identity_rank": 7
   },
@@ -23069,7 +23069,7 @@ const cards =
       "Creature"
     ],
     "supercent": 26,
-    "rank": 140,
+    "rank": 139,
     "superrank": 183,
     "identity_rank": 34
   },
@@ -23468,7 +23468,7 @@ const cards =
       "Land"
     ],
     "supercent": 57,
-    "rank": 139,
+    "rank": 138,
     "superrank": 87,
     "identity_rank": 2
   },
@@ -24598,14 +24598,14 @@ const cards =
       "W"
     ],
     "name": "Talisman of Progress",
-    "count": 20,
-    "percent": 18,
+    "count": 19,
+    "percent": 17,
     "types": [
       "Artifact"
     ],
-    "supercent": 50,
-    "rank": 136,
-    "superrank": 111,
+    "supercent": 47,
+    "rank": 143,
+    "superrank": 114,
     "identity_rank": 3
   },
   "Talisman of Resilience": {
@@ -27948,7 +27948,7 @@ const cards =
       "Land"
     ],
     "supercent": 100,
-    "rank": 80,
+    "rank": 81,
     "superrank": 3,
     "identity_rank": 1
   },
@@ -28857,7 +28857,7 @@ const cards =
       "Instant"
     ],
     "supercent": 72,
-    "rank": 81,
+    "rank": 82,
     "superrank": 58,
     "identity_rank": 4
   },
