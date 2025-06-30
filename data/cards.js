@@ -383,9 +383,9 @@ const cards =
       "Artifact"
     ],
     "supercent": 13,
-    "rank": 176,
-    "superrank": 266,
-    "identity_rank": 39
+    "rank": 177,
+    "superrank": 267,
+    "identity_rank": 40
   },
   "Alchemist's Retrieval": {
     "img": "https://cards.scryfall.io/large/front/e/d/edbf9d4f-6027-40b8-81c1-7f001a9119dd.jpg?1783924901",
@@ -4505,7 +4505,7 @@ const cards =
       "Instant"
     ],
     "supercent": 18,
-    "rank": 180,
+    "rank": 181,
     "superrank": 220,
     "identity_rank": 45
   },
@@ -7402,7 +7402,7 @@ const cards =
     ],
     "supercent": 14,
     "rank": 405,
-    "superrank": 263,
+    "superrank": 264,
     "identity_rank": 7
   },
   "Emperor of Bones": {
@@ -8846,7 +8846,7 @@ const cards =
       "Creature"
     ],
     "supercent": 19,
-    "rank": 173,
+    "rank": 174,
     "superrank": 217,
     "identity_rank": 42
   },
@@ -11919,7 +11919,7 @@ const cards =
       "Creature"
     ],
     "supercent": 27,
-    "rank": 169,
+    "rank": 170,
     "superrank": 176,
     "identity_rank": 13
   },
@@ -11967,7 +11967,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 18,
-    "rank": 177,
+    "rank": 178,
     "superrank": 218,
     "identity_rank": 43
   },
@@ -13722,7 +13722,7 @@ const cards =
       "Instant"
     ],
     "supercent": 27,
-    "rank": 171,
+    "rank": 172,
     "superrank": 179,
     "identity_rank": 15
   },
@@ -15582,7 +15582,7 @@ const cards =
     ],
     "supercent": 14,
     "rank": 265,
-    "superrank": 261,
+    "superrank": 262,
     "identity_rank": 19
   },
   "Molten Psyche": {
@@ -15916,7 +15916,7 @@ const cards =
     ],
     "supercent": 14,
     "rank": 215,
-    "superrank": 262,
+    "superrank": 263,
     "identity_rank": 55
   },
   "Mutavault": {
@@ -16834,7 +16834,7 @@ const cards =
       "Instant"
     ],
     "supercent": 31,
-    "rank": 172,
+    "rank": 173,
     "superrank": 157,
     "identity_rank": 17
   },
@@ -17388,7 +17388,7 @@ const cards =
       "Land"
     ],
     "supercent": 43,
-    "rank": 178,
+    "rank": 179,
     "superrank": 121,
     "identity_rank": 6
   },
@@ -18296,7 +18296,7 @@ const cards =
     ],
     "supercent": 13,
     "rank": 227,
-    "superrank": 269,
+    "superrank": 270,
     "identity_rank": 57
   },
   "Polymorph": {
@@ -18689,7 +18689,7 @@ const cards =
       "Creature"
     ],
     "supercent": 27,
-    "rank": 170,
+    "rank": 171,
     "superrank": 177,
     "identity_rank": 14
   },
@@ -22771,7 +22771,7 @@ const cards =
     ],
     "supercent": 14,
     "rank": 745,
-    "superrank": 265,
+    "superrank": 266,
     "identity_rank": 1
   },
   "Song of the Dryads": {
@@ -23379,15 +23379,15 @@ const cards =
     "type_line": "Land \u2014 Town",
     "color_identity": [],
     "name": "Starting Town",
-    "count": 14,
-    "percent": 13,
+    "count": 15,
+    "percent": 14,
     "types": [
       "Land"
     ],
-    "supercent": 13,
-    "rank": 181,
-    "superrank": 270,
-    "identity_rank": 40
+    "supercent": 14,
+    "rank": 169,
+    "superrank": 261,
+    "identity_rank": 39
   },
   "Static Orb": {
     "img": "https://cards.scryfall.io/large/front/b/6/b69e0877-c792-45f2-9cc3-d86eaa90d85c.jpg?1783945381",
@@ -23817,7 +23817,7 @@ const cards =
     ],
     "supercent": 13,
     "rank": 226,
-    "superrank": 267,
+    "superrank": 268,
     "identity_rank": 56
   },
   "Stubborn Denial": {
@@ -24133,7 +24133,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 31,
-    "rank": 175,
+    "rank": 176,
     "superrank": 158,
     "identity_rank": 18
   },
@@ -24174,7 +24174,7 @@ const cards =
       "Land"
     ],
     "supercent": 23,
-    "rank": 174,
+    "rank": 175,
     "superrank": 196,
     "identity_rank": 22
   },
@@ -24433,7 +24433,7 @@ const cards =
     ],
     "supercent": 13,
     "rank": 309,
-    "superrank": 268,
+    "superrank": 269,
     "identity_rank": 9
   },
   "Talisman of Conviction": {
@@ -26520,7 +26520,7 @@ const cards =
     ],
     "supercent": 14,
     "rank": 274,
-    "superrank": 264,
+    "superrank": 265,
     "identity_rank": 20
   },
   "Twinshot Sniper": {
@@ -28595,7 +28595,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 18,
-    "rank": 179,
+    "rank": 180,
     "superrank": 219,
     "identity_rank": 44
   },
