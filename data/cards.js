@@ -1264,7 +1264,7 @@ const cards =
     ],
     "supercent": 28,
     "rank": 259,
-    "superrank": 170,
+    "superrank": 169,
     "identity_rank": 7
   },
   "Aura Shards": {
@@ -1597,7 +1597,7 @@ const cards =
       "Land"
     ],
     "supercent": 90,
-    "rank": 100,
+    "rank": 101,
     "superrank": 31,
     "identity_rank": 1
   },
@@ -3546,7 +3546,7 @@ const cards =
     ],
     "supercent": 35,
     "rank": 72,
-    "superrank": 138,
+    "superrank": 139,
     "identity_rank": 30
   },
   "Centaur Garden": {
@@ -3587,7 +3587,7 @@ const cards =
       "Land"
     ],
     "supercent": 17,
-    "rank": 193,
+    "rank": 192,
     "superrank": 233,
     "identity_rank": 50
   },
@@ -4190,7 +4190,7 @@ const cards =
       "Creature"
     ],
     "supercent": 17,
-    "rank": 187,
+    "rank": 186,
     "superrank": 228,
     "identity_rank": 46
   },
@@ -4735,7 +4735,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 17,
-    "rank": 191,
+    "rank": 190,
     "superrank": 232,
     "identity_rank": 49
   },
@@ -4943,7 +4943,7 @@ const cards =
       "Instant"
     ],
     "supercent": 56,
-    "rank": 101,
+    "rank": 102,
     "superrank": 89,
     "identity_rank": 7
   },
@@ -7309,9 +7309,9 @@ const cards =
       "Creature"
     ],
     "supercent": 27,
-    "rank": 194,
-    "superrank": 181,
-    "identity_rank": 22
+    "rank": 193,
+    "superrank": 180,
+    "identity_rank": 21
   },
   "Elvish Reclaimer": {
     "img": "https://cards.scryfall.io/large/front/3/9/39c431d7-d94b-46c4-bb89-f3db56214ab4.jpg?1783932966",
@@ -8069,14 +8069,14 @@ const cards =
     "power": "2",
     "toughness": "1",
     "name": "Faerie Mastermind",
-    "count": 27,
-    "percent": 25,
+    "count": 28,
+    "percent": 26,
     "types": [
       "Creature"
     ],
-    "supercent": 35,
-    "rank": 102,
-    "superrank": 139,
+    "supercent": 36,
+    "rank": 100,
+    "superrank": 138,
     "identity_rank": 21
   },
   "Faerie Seer": {
@@ -8408,7 +8408,7 @@ const cards =
     ],
     "supercent": 28,
     "rank": 233,
-    "superrank": 168,
+    "superrank": 167,
     "identity_rank": 5
   },
   "Filter Out": {
@@ -9801,7 +9801,7 @@ const cards =
     ],
     "supercent": 28,
     "rank": 126,
-    "superrank": 169,
+    "superrank": 168,
     "identity_rank": 27
   },
   "Giver of Runes": {
@@ -10121,7 +10121,7 @@ const cards =
     ],
     "supercent": 28,
     "rank": 226,
-    "superrank": 165,
+    "superrank": 164,
     "identity_rank": 3
   },
   "Gogo, Mysterious Mime": {
@@ -11899,7 +11899,7 @@ const cards =
     ],
     "supercent": 27,
     "rank": 170,
-    "superrank": 176,
+    "superrank": 175,
     "identity_rank": 13
   },
   "Imperial Seal": {
@@ -12325,7 +12325,7 @@ const cards =
     ],
     "supercent": 27,
     "rank": 133,
-    "superrank": 178,
+    "superrank": 177,
     "identity_rank": 30
   },
   "Invasion of Ikoria": {
@@ -13182,7 +13182,7 @@ const cards =
     ],
     "supercent": 28,
     "rank": 278,
-    "superrank": 171,
+    "superrank": 170,
     "identity_rank": 6
   },
   "Laboratory Maniac": {
@@ -13677,7 +13677,7 @@ const cards =
     ],
     "supercent": 27,
     "rank": 172,
-    "superrank": 179,
+    "superrank": 178,
     "identity_rank": 15
   },
   "Lightning, Army of One": {
@@ -14418,7 +14418,7 @@ const cards =
     ],
     "supercent": 27,
     "rank": 131,
-    "superrank": 174,
+    "superrank": 173,
     "identity_rank": 29
   },
   "Mana Vault": {
@@ -15380,7 +15380,7 @@ const cards =
     ],
     "supercent": 27,
     "rank": 135,
-    "superrank": 180,
+    "superrank": 179,
     "identity_rank": 31
   },
   "Misty Rainforest": {
@@ -15772,7 +15772,7 @@ const cards =
       "Land"
     ],
     "supercent": 23,
-    "rank": 192,
+    "rank": 191,
     "superrank": 195,
     "identity_rank": 16
   },
@@ -18672,7 +18672,7 @@ const cards =
     ],
     "supercent": 27,
     "rank": 171,
-    "superrank": 177,
+    "superrank": 176,
     "identity_rank": 14
   },
   "Prophet of Distortion": {
@@ -21031,7 +21031,7 @@ const cards =
     ],
     "supercent": 27,
     "rank": 209,
-    "superrank": 175,
+    "superrank": 174,
     "identity_rank": 5
   },
   "Searing Touch": {
@@ -23007,7 +23007,7 @@ const cards =
       "Creature"
     ],
     "supercent": 17,
-    "rank": 188,
+    "rank": 187,
     "superrank": 229,
     "identity_rank": 47
   },
@@ -24063,15 +24063,15 @@ const cards =
       "G"
     ],
     "name": "Survival of the Fittest",
-    "count": 14,
-    "percent": 13,
+    "count": 13,
+    "percent": 12,
     "types": [
       "Enchantment"
     ],
-    "supercent": 29,
-    "rank": 186,
-    "superrank": 164,
-    "identity_rank": 21
+    "supercent": 27,
+    "rank": 194,
+    "superrank": 181,
+    "identity_rank": 22
   },
   "Survivors' Encampment": {
     "img": "https://cards.scryfall.io/large/front/c/7/c7b0404e-0f42-456b-91ce-f960195c4951.jpg?1783935993",
@@ -24522,7 +24522,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 41,
-    "rank": 190,
+    "rank": 189,
     "superrank": 128,
     "identity_rank": 3
   },
@@ -25741,7 +25741,7 @@ const cards =
       "Sorcery"
     ],
     "supercent": 17,
-    "rank": 189,
+    "rank": 188,
     "superrank": 230,
     "identity_rank": 48
   },
@@ -26023,7 +26023,7 @@ const cards =
     ],
     "supercent": 28,
     "rank": 169,
-    "superrank": 167,
+    "superrank": 166,
     "identity_rank": 12
   },
   "Toxic Deluge": {
@@ -26166,7 +26166,7 @@ const cards =
     ],
     "supercent": 27,
     "rank": 128,
-    "superrank": 172,
+    "superrank": 171,
     "identity_rank": 28
   },
   "Treasonous Ogre": {
@@ -27075,7 +27075,7 @@ const cards =
     ],
     "supercent": 28,
     "rank": 92,
-    "superrank": 166,
+    "superrank": 165,
     "identity_rank": 32
   },
   "Urza, Lord High Artificer": {
@@ -28968,7 +28968,7 @@ const cards =
     ],
     "supercent": 27,
     "rank": 148,
-    "superrank": 173,
+    "superrank": 172,
     "identity_rank": 20
   },
   "Yawgmoth, Thran Physician": {
