@@ -10353,6 +10353,7 @@ const decks =
       "An Offer You Can't Refuse",
       "Ancient Tomb",
       "Arcane Signet",
+      "Arid Mesa",
       "Badlands",
       "Bayou",
       "Birds of Paradise",
@@ -10389,7 +10390,6 @@ const decks =
       "Gemstone Caverns",
       "Grand Abolisher",
       "Hermit Druid",
-      "Ignoble Hierarch",
       "Imperial Seal",
       "Into the Flood Maw",
       "Intuition",
@@ -11211,6 +11211,7 @@ const decks =
       "Flooded Strand",
       "Food Chain",
       "Fury",
+      "Fyndhorn Elves",
       "Gaea's Cradle",
       "Gemstone Caverns",
       "Grand Abolisher",
@@ -11225,7 +11226,6 @@ const decks =
       "Last Chance",
       "Lazotep Quarry",
       "Lion's Eye Diamond",
-      "Llanowar Elves",
       "Lotus Petal",
       "Lush Portico",
       "Malevolent Rumble",
@@ -11919,6 +11919,7 @@ const decks =
     "mainboard": [
       "Ad Nauseam",
       "Aftermath Analyst",
+      "Amulet of Vigor",
       "Ancient Tomb",
       "Animate Dead",
       "Arid Mesa",
@@ -11940,7 +11941,6 @@ const decks =
       "Culling Ritual",
       "Culling the Weak",
       "Dark Ritual",
-      "Defense Grid",
       "Deflecting Swat",
       "Delighted Halfling",
       "Demonic Tutor",
@@ -12021,7 +12021,8 @@ const decks =
       "Windswept Heath",
       "Wooded Foothills",
       "Worldly Tutor",
-      "Yavimaya, Cradle of Growth"
+      "Yavimaya, Cradle of Growth",
+      "Zuran Orb"
     ],
     "commanders": [
       "Korvold, Fae-Cursed King"
