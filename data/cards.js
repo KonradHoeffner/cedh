@@ -358,7 +358,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 206,
-    "superrank": 322,
+    "superrank": 323,
     "identity_rank": 44
   },
   "Ainok Strike Leader": {
@@ -959,7 +959,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 336,
-    "superrank": 302,
+    "superrank": 303,
     "identity_rank": 44
   },
   "Archive Trap": {
@@ -1056,7 +1056,7 @@ const cards =
       "Creature"
     ],
     "supercent": 14,
-    "rank": 284,
+    "rank": 285,
     "superrank": 257,
     "identity_rank": 20
   },
@@ -2606,15 +2606,15 @@ const cards =
     "power": "1",
     "toughness": "1",
     "name": "Blood Pet",
-    "count": 8,
-    "percent": 6,
+    "count": 9,
+    "percent": 7,
     "types": [
       "Creature"
     ],
-    "supercent": 10,
-    "rank": 295,
-    "superrank": 332,
-    "identity_rank": 37
+    "supercent": 12,
+    "rank": 283,
+    "superrank": 298,
+    "identity_rank": 36
   },
   "Bloodchief Ascension": {
     "img": "https://cards.scryfall.io/large/front/a/a/aa213dbb-c52a-4084-92aa-d0b5d97a97d9.jpg?1783942156",
@@ -3008,7 +3008,7 @@ const cards =
     ],
     "supercent": 12,
     "rank": 480,
-    "superrank": 298,
+    "superrank": 299,
     "identity_rank": 8
   },
   "Bovine Intervention": {
@@ -4475,7 +4475,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 355,
-    "superrank": 312,
+    "superrank": 313,
     "identity_rank": 47
   },
   "Collector's Cage": {
@@ -4934,8 +4934,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 10,
-    "rank": 292,
-    "superrank": 325,
+    "rank": 293,
+    "superrank": 326,
     "identity_rank": 67
   },
   "Counterspell": {
@@ -5107,7 +5107,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 209,
-    "superrank": 330,
+    "superrank": 331,
     "identity_rank": 45
   },
   "Culling Ritual": {
@@ -6653,7 +6653,7 @@ const cards =
       "Creature"
     ],
     "supercent": 15,
-    "rank": 287,
+    "rank": 288,
     "superrank": 244,
     "identity_rank": 37
   },
@@ -6926,7 +6926,7 @@ const cards =
       "Creature"
     ],
     "supercent": 15,
-    "rank": 288,
+    "rank": 289,
     "superrank": 245,
     "identity_rank": 38
   },
@@ -7311,7 +7311,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 321,
-    "superrank": 329,
+    "superrank": 330,
     "identity_rank": 22
   },
   "Eladamri's Call": {
@@ -8642,12 +8642,12 @@ const cards =
     "type_line": "Artifact",
     "color_identity": [],
     "name": "Fellwar Stone",
-    "count": 59,
-    "percent": 49,
+    "count": 58,
+    "percent": 48,
     "types": [
       "Artifact"
     ],
-    "supercent": 49,
+    "supercent": 48,
     "rank": 44,
     "superrank": 106,
     "identity_rank": 26
@@ -10588,7 +10588,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 310,
-    "superrank": 318,
+    "superrank": 319,
     "identity_rank": 28
   },
   "God-Pharaoh's Statue": {
@@ -10826,7 +10826,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 189,
-    "superrank": 308,
+    "superrank": 309,
     "identity_rank": 43
   },
   "Grand Abolisher": {
@@ -11388,7 +11388,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 302,
-    "superrank": 315,
+    "superrank": 316,
     "identity_rank": 25
   },
   "Hallowed Fountain": {
@@ -11497,7 +11497,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 303,
-    "superrank": 316,
+    "superrank": 317,
     "identity_rank": 26
   },
   "Harried Dronesmith": {
@@ -11978,8 +11978,8 @@ const cards =
       "Creature"
     ],
     "supercent": 10,
-    "rank": 291,
-    "superrank": 324,
+    "rank": 292,
+    "superrank": 325,
     "identity_rank": 66
   },
   "High Market": {
@@ -12451,7 +12451,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 337,
-    "superrank": 303,
+    "superrank": 304,
     "identity_rank": 45
   },
   "Ifnir Deadlands": {
@@ -12668,7 +12668,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 319,
-    "superrank": 327,
+    "superrank": 328,
     "identity_rank": 30
   },
   "Incubation Druid": {
@@ -14022,7 +14022,7 @@ const cards =
       "Creature"
     ],
     "supercent": 27,
-    "rank": 283,
+    "rank": 284,
     "superrank": 179,
     "identity_rank": 6
   },
@@ -14115,7 +14115,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 309,
-    "superrank": 317,
+    "superrank": 318,
     "identity_rank": 27
   },
   "Last March of the Ents": {
@@ -14207,7 +14207,7 @@ const cards =
       "Land"
     ],
     "supercent": 6,
-    "rank": 293,
+    "rank": 294,
     "superrank": 431,
     "identity_rank": 55
   },
@@ -14743,9 +14743,9 @@ const cards =
       "Sorcery"
     ],
     "supercent": 10,
-    "rank": 289,
-    "superrank": 320,
-    "identity_rank": 36
+    "rank": 290,
+    "superrank": 321,
+    "identity_rank": 37
   },
   "Llanowar Elves": {
     "img": "https://cards.scryfall.io/large/front/d/4/d4f1cc9e-4f99-4c26-ac1b-8ef069fa8ceb.jpg?1783948674",
@@ -15190,7 +15190,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 313,
-    "superrank": 321,
+    "superrank": 322,
     "identity_rank": 29
   },
   "Magda, the Hoardmaster": {
@@ -16354,7 +16354,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 280,
-    "superrank": 310,
+    "superrank": 311,
     "identity_rank": 63
   },
   "Misdirection": {
@@ -19543,8 +19543,8 @@ const cards =
       "Creature"
     ],
     "supercent": 10,
-    "rank": 290,
-    "superrank": 323,
+    "rank": 291,
+    "superrank": 324,
     "identity_rank": 65
   },
   "Polymorph": {
@@ -19613,7 +19613,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 281,
-    "superrank": 311,
+    "superrank": 312,
     "identity_rank": 64
   },
   "Popular Egotist": {
@@ -20164,8 +20164,8 @@ const cards =
       "Instant"
     ],
     "supercent": 11,
-    "rank": 285,
-    "superrank": 300,
+    "rank": 286,
+    "superrank": 301,
     "identity_rank": 24
   },
   "Pyroblast": {
@@ -20916,8 +20916,8 @@ const cards =
       "Instant"
     ],
     "supercent": 10,
-    "rank": 294,
-    "superrank": 326,
+    "rank": 295,
+    "superrank": 327,
     "identity_rank": 68
   },
   "Return the Favor": {
@@ -22701,7 +22701,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 378,
-    "superrank": 305,
+    "superrank": 306,
     "identity_rank": 5
   },
   "Shalai, Voice of Plenty": {
@@ -23796,7 +23796,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 338,
-    "superrank": 304,
+    "superrank": 305,
     "identity_rank": 46
   },
   "Snow-Covered Island": {
@@ -24052,7 +24052,7 @@ const cards =
     ],
     "supercent": 12,
     "rank": 844,
-    "superrank": 299,
+    "superrank": 300,
     "identity_rank": 1
   },
   "Song of the Dryads": {
@@ -24144,7 +24144,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 311,
-    "superrank": 319,
+    "superrank": 320,
     "identity_rank": 21
   },
   "Soulless Jailer": {
@@ -24236,7 +24236,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 504,
-    "superrank": 314,
+    "superrank": 315,
     "identity_rank": 5
   },
   "Spectral Arcanist": {
@@ -25129,7 +25129,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 274,
-    "superrank": 306,
+    "superrank": 307,
     "identity_rank": 62
   },
   "Stubborn Denial": {
@@ -25853,7 +25853,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 450,
-    "superrank": 309,
+    "superrank": 310,
     "identity_rank": 4
   },
   "Talisman of Creativity": {
@@ -27078,7 +27078,7 @@ const cards =
       "Land"
     ],
     "supercent": 19,
-    "rank": 286,
+    "rank": 287,
     "superrank": 216,
     "identity_rank": 7
   },
@@ -27152,7 +27152,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 324,
-    "superrank": 331,
+    "superrank": 332,
     "identity_rank": 32
   },
   "Tidal Barracuda": {
@@ -29156,7 +29156,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 383,
-    "superrank": 307,
+    "superrank": 308,
     "identity_rank": 6
   },
   "Vault of Whispers": {
@@ -29348,7 +29348,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 186,
-    "superrank": 301,
+    "superrank": 302,
     "identity_rank": 42
   },
   "Vexing Shusher": {
@@ -29604,7 +29604,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 365,
-    "superrank": 313,
+    "superrank": 314,
     "identity_rank": 48
   },
   "Voice of Victory": {
@@ -31131,7 +31131,7 @@ const cards =
     ],
     "supercent": 10,
     "rank": 320,
-    "superrank": 328,
+    "superrank": 329,
     "identity_rank": 31
   },
   "\u00c9omer, Marshal of Rohan": {
