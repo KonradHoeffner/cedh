@@ -733,9 +733,9 @@ const decks =
       "Wheel of Misfortune",
       "Will of the Jeskai",
       "Windfall",
+      "Witch's Mark",
       "Wooded Foothills",
       "Wrenn's Resolve",
-      "You Find Some Prisoners",
       "_____ Goblin"
     ],
     "commanders": [
@@ -12773,6 +12773,7 @@ const decks =
       "Crop Rotation",
       "Culling Ritual",
       "Culling the Weak",
+      "Curse of Opulence",
       "Dark Ritual",
       "Deathrite Shaman",
       "Defense Grid",
