@@ -566,6 +566,7 @@ const decks =
       "Gemstone Caverns",
       "Gifts Ungiven",
       "Gitaxian Probe",
+      "Gleaming Splendor",
       "Hexing Squelcher",
       "Infernal Plunge",
       "Intuition",
@@ -618,7 +619,6 @@ const decks =
       "Storm-Kiln Artist",
       "Strike It Rich",
       "Tarnished Citadel",
-      "Tataru Taru",
       "Timetwister",
       "Tundra",
       "Underworld Breach",
@@ -12740,7 +12740,6 @@ const decks =
   },
   "Korvold, the MAD King": {
     "mainboard": [
-      "Abrupt Decay",
       "Ad Nauseam",
       "Ancient Tomb",
       "Arcane Signet",
@@ -12786,7 +12785,6 @@ const decks =
       "Ignoble Hierarch",
       "Imperial Seal",
       "Impulsive Pilferer",
-      "Jeska's Will",
       "Knuckles the Echidna",
       "Last Chance",
       "Lion's Eye Diamond",
