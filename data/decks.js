@@ -3285,7 +3285,6 @@ const decks =
       "Gilded Drake",
       "Gleaming Splendor",
       "Godless Shrine",
-      "Golbez, Crystal Collector",
       "Grafdigger's Cage",
       "Grand Abolisher",
       "Hallowed Fountain",
@@ -3354,7 +3353,8 @@ const decks =
       "Watery Grave",
       "Weathered Wayfarer",
       "Whir of Invention",
-      "Wishclaw Talisman"
+      "Wishclaw Talisman",
+      "Wizard's Staff"
     ],
     "commanders": [
       "Tivit, Seller of Secrets"
@@ -7588,7 +7588,6 @@ const decks =
       "Gaea's Cradle",
       "Gemstone Caverns",
       "Gran-Gran",
-      "Green Sun's Zenith",
       "Ignoble Hierarch",
       "Imposter Mech",
       "Into the Flood Maw",
@@ -7615,6 +7614,7 @@ const decks =
       "Nicol Bolas, Dragon-God",
       "Noble Hierarch",
       "Oath of Teferi",
+      "Orcish Bowmasters",
       "Orim's Chant",
       "Otawara, Soaring City",
       "Plateau",
@@ -12338,6 +12338,7 @@ const decks =
       "Final Fortune",
       "Flare of Duplication",
       "Food Chain",
+      "Forbidden Orchard",
       "Gamble",
       "Gemstone Caverns",
       "Grim Monolith",
@@ -12372,11 +12373,9 @@ const decks =
       "Rain of Filth",
       "Reanimate",
       "Red Elemental Blast",
-      "Redirect Lightning",
       "Rite of Flame",
       "Scalding Tarn",
       "Scheming Symmetry",
-      "Shifting Woodland",
       "Simian Spirit Guide",
       "Skirk Prospector",
       "Sol Ring",
