@@ -415,6 +415,7 @@
       "Arcane Signet",
       "Barrels of Blasting Jelly",
       "Basalt Monolith",
+      "Bear Trap",
       "Bovine Intervention",
       "Candelabra of Tawnos",
       "Canoptek Scarab Swarm",
@@ -438,7 +439,6 @@
       "Gemstone Caverns",
       "Giant's Boulder",
       "Glass Casket",
-      "Glasses of Urza",
       "Grafdigger's Cage",
       "Grim Monolith",
       "Illusionist's Bracers",
@@ -3255,6 +3255,7 @@
   },
   "Tivit the Master of Ceremonies {Value Breach}": {
     "mainboard": [
+      "Alisaie Leveilleur",
       "Amphibian Downpour",
       "Ancient Tomb",
       "Arcane Signet",
@@ -3352,8 +3353,7 @@
       "Watery Grave",
       "Weathered Wayfarer",
       "Whir of Invention",
-      "Wishclaw Talisman",
-      "Wizard's Staff"
+      "Wishclaw Talisman"
     ],
     "commanders": [
       "Tivit, Seller of Secrets"
@@ -4447,6 +4447,7 @@
       "Fierce Guardianship",
       "Fiery Islet",
       "Final Fortune",
+      "Flashback",
       "Flooded Strand",
       "Flusterstorm",
       "Force of Negation",
@@ -4455,7 +4456,6 @@
       "Gamble",
       "Gemstone Caverns",
       "Gitaxian Probe",
-      "Gut Shot",
       "Hexing Squelcher",
       "Hidden Strings",
       "Hydroelectric Specimen // Hydroelectric Laboratory",
@@ -6481,7 +6481,6 @@
       "Mox Opal",
       "Mystic Remora",
       "Mystical Tutor",
-      "Nature's Rhythm",
       "Noble Hierarch",
       "Orcish Bowmasters",
       "Orim's Chant",
@@ -6514,6 +6513,7 @@
       "Vampiric Tutor",
       "Verdant Catacombs",
       "Wan Shi Tong, Librarian",
+      "Wandering Archaic // Explore the Vastlands",
       "Windswept Heath",
       "Wooded Foothills",
       "World War Hulk"
@@ -12333,6 +12333,7 @@
       "Dosan the Falling Leaf",
       "Elvish Spirit Guide",
       "Emergence Zone",
+      "Exotic Orchard",
       "Fellwar Stone",
       "Final Fortune",
       "Flare of Duplication",
@@ -12385,7 +12386,6 @@
       "Summoner's Pact",
       "Taiga",
       "Tainted Pact",
-      "Takenuma, Abandoned Mire",
       "The Cabbage Merchant",
       "Tinder Wall",
       "Torch the Tower",

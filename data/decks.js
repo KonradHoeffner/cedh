@@ -416,6 +416,7 @@ const decks =
       "Arcane Signet",
       "Barrels of Blasting Jelly",
       "Basalt Monolith",
+      "Bear Trap",
       "Bovine Intervention",
       "Candelabra of Tawnos",
       "Canoptek Scarab Swarm",
@@ -439,7 +440,6 @@ const decks =
       "Gemstone Caverns",
       "Giant's Boulder",
       "Glass Casket",
-      "Glasses of Urza",
       "Grafdigger's Cage",
       "Grim Monolith",
       "Illusionist's Bracers",
@@ -3256,6 +3256,7 @@ const decks =
   },
   "Tivit the Master of Ceremonies {Value Breach}": {
     "mainboard": [
+      "Alisaie Leveilleur",
       "Amphibian Downpour",
       "Ancient Tomb",
       "Arcane Signet",
@@ -3353,8 +3354,7 @@ const decks =
       "Watery Grave",
       "Weathered Wayfarer",
       "Whir of Invention",
-      "Wishclaw Talisman",
-      "Wizard's Staff"
+      "Wishclaw Talisman"
     ],
     "commanders": [
       "Tivit, Seller of Secrets"
@@ -4448,6 +4448,7 @@ const decks =
       "Fierce Guardianship",
       "Fiery Islet",
       "Final Fortune",
+      "Flashback",
       "Flooded Strand",
       "Flusterstorm",
       "Force of Negation",
@@ -4456,7 +4457,6 @@ const decks =
       "Gamble",
       "Gemstone Caverns",
       "Gitaxian Probe",
-      "Gut Shot",
       "Hexing Squelcher",
       "Hidden Strings",
       "Hydroelectric Specimen // Hydroelectric Laboratory",
@@ -6482,7 +6482,6 @@ const decks =
       "Mox Opal",
       "Mystic Remora",
       "Mystical Tutor",
-      "Nature's Rhythm",
       "Noble Hierarch",
       "Orcish Bowmasters",
       "Orim's Chant",
@@ -6515,6 +6514,7 @@ const decks =
       "Vampiric Tutor",
       "Verdant Catacombs",
       "Wan Shi Tong, Librarian",
+      "Wandering Archaic // Explore the Vastlands",
       "Windswept Heath",
       "Wooded Foothills",
       "World War Hulk"
@@ -12334,6 +12334,7 @@ const decks =
       "Dosan the Falling Leaf",
       "Elvish Spirit Guide",
       "Emergence Zone",
+      "Exotic Orchard",
       "Fellwar Stone",
       "Final Fortune",
       "Flare of Duplication",
@@ -12386,7 +12387,6 @@ const decks =
       "Summoner's Pact",
       "Taiga",
       "Tainted Pact",
-      "Takenuma, Abandoned Mire",
       "The Cabbage Merchant",
       "Tinder Wall",
       "Torch the Tower",
