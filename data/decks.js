@@ -3258,6 +3258,7 @@ const decks =
     "mainboard": [
       "Amphibian Downpour",
       "Ancient Tomb",
+      "Anthropological Mission",
       "Arcane Signet",
       "Bloodstained Mire",
       "Cavern of Souls",
@@ -3341,7 +3342,6 @@ const decks =
       "Time Sieve",
       "Touch the Spirit Realm",
       "Transmute Artifact",
-      "Treachery",
       "Tundra",
       "Underground Sea",
       "Urborg, Tomb of Yawgmoth",
@@ -9894,7 +9894,6 @@ const decks =
       "Demonic Tutor",
       "Devoted Druid",
       "Diabolic Intent",
-      "Dina's Guidance",
       "Drannith Magistrate",
       "Earthcraft",
       "Eladamri's Call",
@@ -9968,7 +9967,8 @@ const decks =
       "Wild Growth",
       "Windswept Heath",
       "Wooded Foothills",
-      "Worldly Tutor"
+      "Worldly Tutor",
+      "Yisan, the Wanderer Bard"
     ],
     "commanders": [
       "Tayam, Luminous Enigma"
@@ -12310,13 +12310,10 @@ const decks =
       "Bayou",
       "Beseech the Mirror",
       "Birds of Paradise",
-      "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
-      "Black Market Connections",
       "Blood Crypt",
       "Bloodstained Mire",
       "Boseiju, Who Endures",
       "Cabal Ritual",
-      "Carpet of Flowers",
       "Chain of Smog",
       "Chatterfang, Squirrel General",
       "Chrome Mox",
@@ -12349,6 +12346,7 @@ const decks =
       "Imperial Seal",
       "Impulsive Pilferer",
       "Jeska's Will",
+      "Knuckles the Echidna",
       "Last Chance",
       "Lion's Eye Diamond",
       "Lotus Petal",
@@ -12364,14 +12362,17 @@ const decks =
       "Noxious Revival",
       "Ominous Harvest",
       "Orcish Bowmasters",
+      "Orcish Lumberjack",
       "Overgrown Tomb",
       "Polluted Delta",
       "Praetor's Grasp",
+      "Professional Face-Breaker",
       "Pyroblast",
       "Ragavan, Nimble Pilferer",
       "Rain of Filth",
       "Reanimate",
       "Red Elemental Blast",
+      "Redirect Lightning",
       "Rite of Flame",
       "Scalding Tarn",
       "Shifting Woodland",
@@ -12392,7 +12393,6 @@ const decks =
       "Verdant Catacombs",
       "Vexing Bauble",
       "Warren Soultrader",
-      "Wheel of Fortune",
       "Windswept Heath",
       "Wishclaw Talisman",
       "Witherbloom Apprentice",
@@ -12697,8 +12697,8 @@ const decks =
       "Thousand-Year Elixir",
       "Tomb Trawler",
       "Transmute Artifact",
-      "Urza's Saga",
-      "Voltaic Servant"
+      "Ultron, Artificial Malevolence",
+      "Urza's Saga"
     ],
     "commanders": [
       "Arcum Dagsson"
