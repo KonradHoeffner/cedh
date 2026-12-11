@@ -173,7 +173,7 @@ const cards =
       "Instant"
     ],
     "supercent": 37,
-    "rank": 199,
+    "rank": 198,
     "superrank": 126,
     "identity_rank": 4
   },
@@ -1290,7 +1290,7 @@ const cards =
       "Creature"
     ],
     "supercent": 21,
-    "rank": 193,
+    "rank": 192,
     "superrank": 198,
     "identity_rank": 15
   },
@@ -4016,7 +4016,7 @@ const cards =
       "Instant"
     ],
     "supercent": 29,
-    "rank": 195,
+    "rank": 194,
     "superrank": 153,
     "identity_rank": 4
   },
@@ -4555,7 +4555,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 249,
-    "superrank": 281,
+    "superrank": 280,
     "identity_rank": 52
   },
   "Cerulean Wisps": {
@@ -7321,7 +7321,7 @@ const cards =
     ],
     "supercent": 25,
     "rank": 316,
-    "superrank": 177,
+    "superrank": 176,
     "identity_rank": 2
   },
   "Deserted Temple": {
@@ -7459,7 +7459,7 @@ const cards =
       "Creature"
     ],
     "supercent": 23,
-    "rank": 201,
+    "rank": 200,
     "superrank": 184,
     "identity_rank": 27
   },
@@ -7862,7 +7862,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 256,
-    "superrank": 284,
+    "superrank": 283,
     "identity_rank": 55
   },
   "Disruptor Flute": {
@@ -9035,7 +9035,7 @@ const cards =
       "Creature"
     ],
     "supercent": 35,
-    "rank": 202,
+    "rank": 201,
     "superrank": 130,
     "identity_rank": 5
   },
@@ -9319,7 +9319,7 @@ const cards =
       "Creature"
     ],
     "supercent": 35,
-    "rank": 147,
+    "rank": 146,
     "superrank": 134,
     "identity_rank": 16
   },
@@ -9581,8 +9581,8 @@ const cards =
       "Creature"
     ],
     "supercent": 25,
-    "rank": 191,
-    "superrank": 176,
+    "rank": 190,
+    "superrank": 175,
     "identity_rank": 25
   },
   "Ethersworn Canonist": {
@@ -10501,7 +10501,7 @@ const cards =
     ],
     "supercent": 25,
     "rank": 223,
-    "superrank": 178,
+    "superrank": 177,
     "identity_rank": 3
   },
   "Filigree Sages": {
@@ -11012,7 +11012,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 252,
-    "superrank": 282,
+    "superrank": 281,
     "identity_rank": 53
   },
   "Fleshwrither": {
@@ -14987,7 +14987,7 @@ const cards =
       "Creature"
     ],
     "supercent": 16,
-    "rank": 197,
+    "rank": 196,
     "superrank": 238,
     "identity_rank": 43
   },
@@ -15412,7 +15412,7 @@ const cards =
       "Artifact"
     ],
     "supercent": 16,
-    "rank": 198,
+    "rank": 197,
     "superrank": 239,
     "identity_rank": 44
   },
@@ -16291,14 +16291,14 @@ const cards =
     "type_line": "Artifact",
     "color_identity": [],
     "name": "Jeweled Amulet",
-    "count": 14,
-    "percent": 11,
+    "count": 13,
+    "percent": 10,
     "types": [
       "Artifact"
     ],
-    "supercent": 11,
-    "rank": 188,
-    "superrank": 280,
+    "supercent": 10,
+    "rank": 202,
+    "superrank": 287,
     "identity_rank": 42
   },
   "Jin-Gitaxias, Core Augur": {
@@ -16945,7 +16945,7 @@ const cards =
       "Creature"
     ],
     "supercent": 35,
-    "rank": 194,
+    "rank": 193,
     "superrank": 135,
     "identity_rank": 3
   },
@@ -19764,7 +19764,7 @@ const cards =
       "Enchantment"
     ],
     "supercent": 16,
-    "rank": 196,
+    "rank": 195,
     "superrank": 237,
     "identity_rank": 42
   },
@@ -22852,9 +22852,9 @@ const cards =
       "Land"
     ],
     "supercent": 25,
-    "rank": 145,
-    "superrank": 174,
-    "identity_rank": 20
+    "rank": 144,
+    "superrank": 173,
+    "identity_rank": 19
   },
   "Phyrexian Walker": {
     "img": "https://cards.scryfall.io/large/front/9/f/9f8a3979-2947-4692-8b2f-d4c07c534777.jpg?1783946973",
@@ -23390,15 +23390,15 @@ const cards =
       "B"
     ],
     "name": "Praetor's Grasp",
-    "count": 20,
-    "percent": 16,
+    "count": 19,
+    "percent": 15,
     "types": [
       "Sorcery"
     ],
-    "supercent": 25,
-    "rank": 144,
-    "superrank": 172,
-    "identity_rank": 19
+    "supercent": 24,
+    "rank": 147,
+    "superrank": 180,
+    "identity_rank": 20
   },
   "Preordain": {
     "img": "https://cards.scryfall.io/large/front/f/a/fa6a22a2-2c97-4279-a7c8-4033698ac108.jpg?1783919687",
@@ -25869,7 +25869,7 @@ const cards =
       "Instant"
     ],
     "supercent": 17,
-    "rank": 189,
+    "rank": 188,
     "superrank": 227,
     "identity_rank": 25
   },
@@ -27075,7 +27075,7 @@ const cards =
       "Land"
     ],
     "supercent": 35,
-    "rank": 146,
+    "rank": 145,
     "superrank": 132,
     "identity_rank": 15
   },
@@ -28086,7 +28086,7 @@ const cards =
     ],
     "supercent": 25,
     "rank": 139,
-    "superrank": 173,
+    "superrank": 172,
     "identity_rank": 28
   },
   "Snapcaster Mage": {
@@ -28157,7 +28157,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 255,
-    "superrank": 283,
+    "superrank": 282,
     "identity_rank": 54
   },
   "Snow-Covered Mountain": {
@@ -28626,7 +28626,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 463,
-    "superrank": 285,
+    "superrank": 284,
     "identity_rank": 4
   },
   "Spectral Arcanist": {
@@ -29646,7 +29646,7 @@ const cards =
       "Creature"
     ],
     "supercent": 18,
-    "rank": 190,
+    "rank": 189,
     "superrank": 219,
     "identity_rank": 19
   },
@@ -29924,7 +29924,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 258,
-    "superrank": 286,
+    "superrank": 285,
     "identity_rank": 56
   },
   "Sudden Shock": {
@@ -30337,8 +30337,8 @@ const cards =
       "Enchantment"
     ],
     "supercent": 25,
-    "rank": 200,
-    "superrank": 180,
+    "rank": 199,
+    "superrank": 179,
     "identity_rank": 26
   },
   "Survivor's Med Kit": {
@@ -30846,7 +30846,7 @@ const cards =
     ],
     "supercent": 25,
     "rank": 242,
-    "superrank": 179,
+    "superrank": 178,
     "identity_rank": 3
   },
   "Talisman of Resilience": {
@@ -31218,7 +31218,7 @@ const cards =
       "Land"
     ],
     "supercent": 36,
-    "rank": 192,
+    "rank": 191,
     "superrank": 129,
     "identity_rank": 2
   },
@@ -31653,7 +31653,7 @@ const cards =
     ],
     "supercent": 25,
     "rank": 101,
-    "superrank": 175,
+    "superrank": 174,
     "identity_rank": 34
   },
   "The Queen of Dale": {
@@ -35136,7 +35136,7 @@ const cards =
     ],
     "supercent": 11,
     "rank": 275,
-    "superrank": 287,
+    "superrank": 286,
     "identity_rank": 33
   },
   "Warrior's Oath": {
