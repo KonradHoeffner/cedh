@@ -5310,31 +5310,6 @@
     "superrank": 910,
     "identity_rank": 130
   },
-  "Dragonologist": {
-    "img": "https://cards.scryfall.io/large/front/9/7/97e8d7d3-7e80-4742-9951-eb6679a0aa66.jpg?1783907256",
-    "date": "2025-04-11",
-    "colors": [
-      "U"
-    ],
-    "mana_cost": "{2}{U}",
-    "cmc": 3,
-    "type_line": "Creature \u2014 Human Wizard",
-    "color_identity": [
-      "U"
-    ],
-    "power": "1",
-    "toughness": "3",
-    "name": "Dragonologist",
-    "count": 1,
-    "percent": 1,
-    "types": [
-      "Creature"
-    ],
-    "supercent": 2,
-    "rank": 805,
-    "superrank": 872,
-    "identity_rank": 140
-  },
   "Dramatic Reversal": {
     "img": "https://cards.scryfall.io/large/front/d/c/dcb59045-2743-48ae-8063-727e551b1c41.jpg?1783937222",
     "date": "2016-09-30",
@@ -6266,9 +6241,9 @@
       "Instant"
     ],
     "supercent": 2,
-    "rank": 806,
-    "superrank": 873,
-    "identity_rank": 141
+    "rank": 805,
+    "superrank": 872,
+    "identity_rank": 140
   },
   "Eternal Witness": {
     "img": "https://cards.scryfall.io/large/front/5/8/584dfb52-4a6c-4a33-9ae1-12227b938f9a.jpg?1787740135",
@@ -6386,9 +6361,9 @@
       "Creature"
     ],
     "supercent": 2,
-    "rank": 807,
-    "superrank": 874,
-    "identity_rank": 142
+    "rank": 806,
+    "superrank": 873,
+    "identity_rank": 141
   },
   "Exotic Orchard": {
     "img": "https://cards.scryfall.io/large/front/f/9/f9083583-6fa9-4b8a-86bb-59e51ad06b33.jpg?1783937280",
@@ -6575,6 +6550,31 @@
     "rank": 543,
     "superrank": 603,
     "identity_rank": 91
+  },
+  "Fatestitcher": {
+    "img": "https://cards.scryfall.io/large/front/1/3/13226541-a4dd-4b6e-a1b2-bf2a3b7e5d2c.jpg?1783906679",
+    "date": "2008-10-03",
+    "colors": [
+      "U"
+    ],
+    "mana_cost": "{3}{U}",
+    "cmc": 4,
+    "type_line": "Creature \u2014 Zombie Wizard",
+    "color_identity": [
+      "U"
+    ],
+    "power": "1",
+    "toughness": "2",
+    "name": "Fatestitcher",
+    "count": 1,
+    "percent": 1,
+    "types": [
+      "Creature"
+    ],
+    "supercent": 2,
+    "rank": 807,
+    "superrank": 874,
+    "identity_rank": 142
   },
   "Fblthp, Impossibly Lost": {
     "img": "https://cards.scryfall.io/large/front/a/3/a3a2edbb-d144-4670-acad-17316cea98d2.jpg?1789127697",
