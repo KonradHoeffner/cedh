@@ -2,4 +2,5 @@
 *.log
 *.aux
 *.svg
+*.mp4
 dist/data
