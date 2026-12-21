@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import re
 import sys
+from urllib.parse import urlparse
 
 LINKFOLDER = "./dist/data/"
 LINKFILE = "./dist/data/links.json"
@@ -31,16 +32,32 @@ except OSError:
         print("Error crawling " + URL + " and no existing linkfile. Aborting.")
         raise
 
-PREFIX = "https://www.moxfield.com/decks/"
+MOXFIELD_HOSTS = {"moxfield.com", "www.moxfield.com"}
 REPLACEMENT = "https://api.moxfield.com/v2/decks/all/"
+
+
+def moxfield_deck_id(link):
+    """Return the deck ID for a Moxfield deck URL, accepting www and non-www hosts."""
+    if not isinstance(link, str):
+        return None
+    parsed = urlparse(link.strip())
+    if parsed.scheme not in ("http", "https") or parsed.netloc.lower() not in MOXFIELD_HOSTS:
+        return None
+    parts = [part for part in parsed.path.split("/") if part]
+    if len(parts) < 2 or parts[0].lower() != "decks":
+        return None
+    return parts[1]
 
 
 def crawlDecks(links):
     decks = dict()
+    seen = set()
     for link in links:
-        if not PREFIX in link:
+        deck_id = moxfield_deck_id(link)
+        if not deck_id or deck_id in seen:
             continue
-        url = link.replace(PREFIX, REPLACEMENT)
+        seen.add(deck_id)
+        url = REPLACEMENT + deck_id
         try:
             fakeHeaders = {
                 "User-Agent": "Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2228.0 Safari/537.3"
@@ -69,7 +86,7 @@ DECKFILE = "./dist/data/decks.json"
 DECKFILE_ERROR = "./dist/data/decks_error.json"
 DECKFILE_JS = "./dist/data/decks.js"
 decks = crawlDecks(links)
-MIN_DECKS = 30
+MIN_DECKS = 100
 size = len(decks)
 
 if size < MIN_DECKS:

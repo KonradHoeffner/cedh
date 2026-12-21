@@ -1,6 +1,8 @@
 # Slightly modified copy the crawler.py from https://anonymous.4open.science/r/cEDH-DDB-Crawler-D2E6
 
 import logging
+from urllib.parse import urlparse
+
 import requests
 from bs4 import BeautifulSoup as bs
 
@@ -11,24 +13,19 @@ class Crawler:
         self.url = url
         self.links = []
 
-    # clean links
+    # clean links and keep only canonical Moxfield deck URLs
     def _filter_link(self, url):
         if url is None:
             return None
-        if "jpg" in url:
+        parsed = urlparse(url.strip())
+        if parsed.scheme not in ("http", "https"):
             return None
-        if "discord" in url:
+        if parsed.netloc.lower() not in ("moxfield.com", "www.moxfield.com"):
             return None
-        if "google" in url:
+        parts = [part for part in parsed.path.split("/") if part]
+        if len(parts) < 2 or parts[0].lower() != "decks":
             return None
-        # ignore internal hyperlinks
-        if "http" not in url:
-            return None
-        if "moxfield" in url and "primer" in url:
-            return url[: url.index("/primer")]
-        else:
-            # return None # Moxfield only
-            return url.strip()
+        return f"https://www.moxfield.com/decks/{parts[1]}"
 
     def _browse_deck_categories(self):
         html = requests.get(self.url).text
@@ -53,7 +50,7 @@ class Crawler:
                 # get all of the deck lists from that category
                 for link in li.find_all("a"):
                     link = self._filter_link(link.get("href"))
-                    if link:
+                    if link and link not in self.links:
                         self.links.append(link)
 
     def run(self):
