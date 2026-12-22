@@ -34,6 +34,7 @@ Examples:
 import argparse
 import colorsys
 import json
+import math
 import os
 import subprocess
 import sys
@@ -159,6 +160,122 @@ def make_color(index):
     sat = 0.55 if index % 2 == 0 else 0.70
     val = 0.98 if index % 2 == 0 else 0.88
     return colorsys.hsv_to_rgb(hue, sat, val)
+
+
+BLUE_SHADES = [
+    (0.72, 0.93, 1.00),
+    (0.45, 0.84, 0.98),
+    (0.25, 0.72, 0.95),
+    (0.18, 0.62, 0.90),
+    (0.10, 0.52, 0.84),
+    (0.32, 0.78, 0.95),
+    (0.06, 0.42, 0.75),
+    (0.40, 0.68, 0.96),
+    (0.20, 0.55, 0.82),
+    (0.55, 0.88, 1.00),
+    (0.08, 0.35, 0.68),
+    (0.28, 0.65, 0.92),
+    (0.00, 0.48, 0.78),
+    (0.48, 0.76, 0.98),
+    (0.15, 0.58, 0.88),
+    (0.35, 0.82, 0.95),
+    (0.05, 0.32, 0.60),
+    (0.60, 0.92, 1.00),
+    (0.12, 0.45, 0.72),
+    (0.25, 0.75, 0.90),
+]
+
+
+def make_blue_color(index):
+    """Blue-family bar colours for the classic blue card theme."""
+    return BLUE_SHADES[index % len(BLUE_SHADES)]
+
+
+def make_classic_blue_background(W, H):
+    """Paint an original classic blue-cardframe-inspired background."""
+    surface = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    ctx = cairo.Context(surface)
+
+    def rounded_rect(x, y, w, h, r):
+        ctx.new_sub_path()
+        ctx.arc(x + w - r, y + r, r, -math.pi / 2, 0)
+        ctx.arc(x + w - r, y + h - r, r, 0, math.pi / 2)
+        ctx.arc(x + r, y + h - r, r, math.pi / 2, math.pi)
+        ctx.arc(x + r, y + r, r, math.pi, 3 * math.pi / 2)
+        ctx.close_path()
+
+    scale = min(W / 1920.0, H / 1080.0)
+    ctx.set_source_rgb(0.018, 0.045, 0.072)
+    ctx.paint()
+
+    margin = max(8.0, 14.0 * scale)
+    radius = margin * 2.8
+    rounded_rect(margin, margin, W - 2 * margin, H - 2 * margin, radius)
+    ctx.set_source_rgb(0.018, 0.055, 0.090)
+    ctx.fill_preserve()
+    ctx.set_source_rgb(0.010, 0.030, 0.050)
+    ctx.set_line_width(margin * 1.15)
+    ctx.stroke()
+
+    inset = margin * 2.0
+    inner_w = W - 2 * inset
+    inner_h = H - 2 * inset
+    inner_r = radius * 0.62
+
+    ctx.save()
+    rounded_rect(inset, inset, inner_w, inner_h, inner_r)
+    ctx.clip()
+
+    grad = cairo.LinearGradient(0, inset, 0, H - inset)
+    grad.add_color_stop_rgb(0.0, 0.11, 0.38, 0.52)
+    grad.add_color_stop_rgb(0.42, 0.065, 0.27, 0.43)
+    grad.add_color_stop_rgb(1.0, 0.025, 0.14, 0.27)
+    ctx.set_source(grad)
+    ctx.paint()
+
+    # Deterministic mottled smokey/watery texture.
+    palettes = [
+        (0.025, 0.21, 0.34),
+        (0.07, 0.33, 0.51),
+        (0.20, 0.52, 0.64),
+        (0.045, 0.17, 0.29),
+        (0.14, 0.42, 0.56),
+    ]
+    for i in range(210):
+        fx = (math.sin(i * 12.9898 + 1.3) * 43758.5453) % 1.0
+        fy = (math.sin(i * 78.233 + 2.7) * 24634.6345) % 1.0
+        fr = (math.sin(i * 39.425 + 0.4) * 56445.2345) % 1.0
+        cx = inset + fx * inner_w
+        cy = inset + fy * inner_h
+        rx = inner_w * (0.035 + 0.15 * fr)
+        ry = rx * (0.30 + 0.42 * ((fr * 7.13) % 1.0))
+        cr, cg, cb = palettes[i % len(palettes)]
+        ctx.save()
+        ctx.translate(cx, cy)
+        ctx.rotate((fr - 0.5) * 2.2)
+        ctx.scale(rx, ry)
+        ctx.arc(0, 0, 1.0, 0, 2 * math.pi)
+        ctx.restore()
+        ctx.set_source_rgba(cr, cg, cb, 0.045 + 0.045 * ((i % 5) / 4.0))
+        ctx.fill()
+
+    radial = cairo.RadialGradient(
+        W * 0.5, H * 0.30, W * 0.04,
+        W * 0.5, H * 0.52, W * 0.72,
+    )
+    radial.add_color_stop_rgba(0.0, 0.45, 0.78, 0.90, 0.11)
+    radial.add_color_stop_rgba(0.55, 0.10, 0.35, 0.50, 0.02)
+    radial.add_color_stop_rgba(1.0, 0.008, 0.045, 0.085, 0.50)
+    ctx.set_source(radial)
+    ctx.paint()
+    ctx.restore()
+
+    rounded_rect(inset, inset, inner_w, inner_h, inner_r)
+    ctx.set_source_rgba(0.58, 0.84, 0.94, 0.22)
+    ctx.set_line_width(max(1.2, 1.8 * scale))
+    ctx.stroke()
+
+    return surface
 
 
 def identity_description(identity):
@@ -411,7 +528,25 @@ def render_video(frames, args):
         )
 
     all_names = sorted({item["name"] for fr in frames for item in fr["top"]})
-    colors = {name: make_color(i) for i, name in enumerate(all_names)}
+    theme = getattr(args, "theme", "dark")
+    if theme == "classic-blue":
+        colors = {name: make_blue_color(i) for i, name in enumerate(all_names)}
+        text_color = (0.97, 0.94, 0.83)
+        dim_color = (0.79, 0.88, 0.90)
+        grid_color = (0.48, 0.73, 0.82)
+        grid_alpha = 0.38
+        progress_color = (0.62, 0.91, 1.00)
+        track_color = (0.01, 0.07, 0.12, 0.42)
+        bg_surface = make_classic_blue_background(W, H)
+    else:
+        colors = {name: make_color(i) for i, name in enumerate(all_names)}
+        text_color = TEXT
+        dim_color = DIM
+        grid_color = GRID
+        grid_alpha = 0.9
+        progress_color = PROGRESS
+        track_color = (1.0, 1.0, 1.0, 0.035)
+        bg_surface = None
 
     # State for smooth vertical transitions
     positions = {}
@@ -434,11 +569,15 @@ def render_video(frames, args):
                 positions[name] = chart_top + rank * row_h + row_h * 1.6
 
     def draw_frame(frame, rank_of, progress):
-        ctx.set_source_rgb(*BG)
-        ctx.paint()
+        if bg_surface is not None:
+            ctx.set_source_surface(bg_surface, 0, 0)
+            ctx.paint()
+        else:
+            ctx.set_source_rgb(*BG)
+            ctx.paint()
 
         # Header
-        fitted_text(ctx, title, int(70 * sx), int(72 * sy), 42 * S, W - int(140 * sx), bold=True)
+        fitted_text(ctx, title, int(70 * sx), int(72 * sy), 42 * S, W - int(140 * sx), color=text_color, bold=True)
         fitted_text(
             ctx,
             subtitle,
@@ -446,7 +585,7 @@ def render_video(frames, args):
             int(108 * sy),
             20 * S,
             W - int(140 * sx),
-            color=DIM,
+            color=dim_color,
         )
         date_obj = datetime.strptime(frame["date"], "%Y-%m-%d")
         text(
@@ -455,6 +594,7 @@ def render_video(frames, args):
             W - int(70 * sx),
             int(76 * sy),
             46 * S,
+            color=text_color,
             bold=True,
             align="right",
         )
@@ -464,7 +604,7 @@ def render_video(frames, args):
             W - int(70 * sx),
             int(114 * sy),
             21 * S,
-            color=DIM,
+            color=dim_color,
             align="right",
         )
 
@@ -473,7 +613,7 @@ def render_video(frames, args):
             frac = tick / 10.0
             tick_value = xmax * frac
             gx = x0 + (x1 - x0) * frac
-            rgb(ctx, GRID, 0.9)
+            rgb(ctx, grid_color, grid_alpha)
             ctx.set_line_width(1.5 * S)
             ctx.move_to(gx, chart_top - int(24 * sy))
             ctx.line_to(gx, row_area_bottom + int(8 * sy))
@@ -485,7 +625,7 @@ def render_video(frames, args):
                 gx,
                 row_area_bottom + int(28 * sy),
                 18 * S,
-                color=DIM,
+                color=dim_color,
                 align="center",
             )
 
@@ -523,7 +663,8 @@ def render_video(frames, args):
             bw = (x1 - x0) * frac
 
             # track
-            ctx.set_source_rgba(1, 1, 1, 0.035 * alpha)
+            track_r, track_g, track_b, track_a = track_color
+            ctx.set_source_rgba(track_r, track_g, track_b, track_a * alpha)
             ctx.rectangle(x0, bar_y, x1 - x0, bar_h)
             ctx.fill()
 
@@ -540,7 +681,7 @@ def render_video(frames, args):
                     rank_x,
                     y + row_h / 2 + 7 * S,
                     19 * S,
-                    color=DIM,
+                    color=dim_color,
                     bold=True,
                     alpha=alpha,
                 )
@@ -553,6 +694,7 @@ def render_video(frames, args):
                 y + row_h / 2 + 8 * S,
                 22 * S,
                 name_max_w,
+                color=text_color,
                 bold=True,
                 align="right",
                 alpha=alpha,
@@ -566,6 +708,7 @@ def render_video(frames, args):
                 x0 + bw + 12 * S,
                 y + row_h / 2 + 8 * S,
                 22 * S,
+                color=text_color,
                 bold=True,
                 alpha=alpha,
             )
@@ -573,13 +716,13 @@ def render_video(frames, args):
 
         # Timeline
         ty = int(1034 * sy)
-        rgb(ctx, GRID, 1.0)
+        rgb(ctx, grid_color, 0.8)
         ctx.set_line_width(3 * S)
         ctx.move_to(x0, ty)
         ctx.line_to(x1, ty)
         ctx.stroke()
         px = x0 + (x1 - x0) * max(0.0, min(1.0, progress))
-        rgb(ctx, PROGRESS, 1.0)
+        rgb(ctx, progress_color, 1.0)
         ctx.set_line_width(4 * S)
         ctx.move_to(x0, ty)
         ctx.line_to(px, ty)
@@ -588,8 +731,8 @@ def render_video(frames, args):
         ctx.fill()
         start_text = datetime.strptime(frames[0]["date"], "%Y-%m-%d").strftime("%d %b %Y")
         end_text = datetime.strptime(frames[-1]["date"], "%Y-%m-%d").strftime("%d %b %Y")
-        text(ctx, start_text, x0, ty + 28 * sy, 18 * S, color=DIM)
-        text(ctx, end_text, x1, ty + 28 * sy, 18 * S, color=DIM, align="right")
+        text(ctx, start_text, x0, ty + 28 * sy, 18 * S, color=dim_color)
+        text(ctx, end_text, x1, ty + 28 * sy, 18 * S, color=dim_color, align="right")
 
     Path(output).parent.mkdir(parents=True, exist_ok=True)
     cmd = [
@@ -712,6 +855,12 @@ def build_parser():
     p.add_argument("--preset", default="medium", help="libx264 preset")
     p.add_argument("--xmax", type=float, help="Fixed x-axis max (default 100 for percent/supercent)")
     p.add_argument("--cache", help="Optional JSON frame cache path")
+    p.add_argument(
+        "--theme",
+        choices=("dark", "classic-blue"),
+        default="dark",
+        help="Visual theme for the video",
+    )
     return p
 
 
